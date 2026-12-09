@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:37:33.650Z",
+  "generatedAt": "2026-12-09T18:11:04.102Z",
   "fonts": [
     {
       "slug": "alegreya-kmk",
@@ -730,7 +730,7 @@
           "file": "/fonts/kmk-serif-5/KMKSerif5-Italic-Variable.ttf",
           "webFile": "/fonts/kmk-serif-5/KMKSerif5-Italic-Variable.woff2",
           "cssFamily": "kmk-kmk-serif-5-italic",
-          "bytes": 283068,
+          "bytes": 283064,
           "rebuilt": true,
           "changes": [
             "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
@@ -962,7 +962,7 @@
           "file": "/fonts/kmk-serif-7/KMKSerif7-Italic-Variable.ttf",
           "webFile": "/fonts/kmk-serif-7/KMKSerif7-Italic-Variable.woff2",
           "cssFamily": "kmk-kmk-serif-7-italic",
-          "bytes": 846220,
+          "bytes": 846216,
           "rebuilt": true,
           "changes": [
             "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
@@ -1067,7 +1067,7 @@
           "file": "/fonts/literata-kmk/LiterataKMK-Italic-Variable.ttf",
           "webFile": "/fonts/literata-kmk/LiterataKMK-Italic-Variable.woff2",
           "cssFamily": "kmk-literata-kmk-italic",
-          "bytes": 909064,
+          "bytes": 909060,
           "rebuilt": true,
           "changes": [
             "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
@@ -1469,7 +1469,7 @@
           "file": "/fonts/vollkorn-kmk/VollkornKMK-Italic-Variable.ttf",
           "webFile": "/fonts/vollkorn-kmk/VollkornKMK-Italic-Variable.woff2",
           "cssFamily": "kmk-vollkorn-kmk-italic",
-          "bytes": 441676,
+          "bytes": 441680,
           "rebuilt": true,
           "changes": [
             "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
@@ -2504,7 +2504,7 @@
           "file": "/fonts/noto-sans-kmk/NotoSansKMK-Italic-Variable.ttf",
           "webFile": "/fonts/noto-sans-kmk/NotoSansKMK-Italic-Variable.woff2",
           "cssFamily": "kmk-noto-sans-kmk-italic",
-          "bytes": 2338376,
+          "bytes": 2338372,
           "rebuilt": true,
           "changes": [
             "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
@@ -3979,15 +3979,17 @@
           "file": "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Italic-Variable.ttf",
           "webFile": "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Italic-Variable.woff2",
           "cssFamily": "kmk-noto-serif-display-kmk-italic",
-          "bytes": 1999412,
+          "bytes": 1999644,
           "rebuilt": true,
           "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
             "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
             "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
-            "Italic ѓ now shows the font's own Macedonian form by default.",
             "Family renamed to \"Noto Serif Display KMK\". Copyright, designer and licence details are unchanged."
           ],
-          "reconstructedLetters": [],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
           "macedonianItalic": "yes",
           "italicBe": "serbian-type"
         }

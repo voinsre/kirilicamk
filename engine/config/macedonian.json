@@ -1,5 +1,5 @@
 {
-  "configVersion": 6,
+  "configVersion": 7,
   "_about": "Target forms for Macedonian Cyrillic. This file is the single definition of 'correct Macedonian'. Change it and re-run; no code changes are needed. Sources: localfonts.eu/?p=2137 and typedrawers.com/discussion/comment/28689.",
 
   "language": { "openTypeTag": "MKD ", "bcp47": "mk", "script": "cyrl" },
@@ -65,9 +65,9 @@
     "insetInStems": 0.75,
     "geWidthInStems": 3.2,
     "acuteGapReduction": 0,
-    "minAcuteGap": 0.035,
-    "minAcuteGapInBars": 0.7,
-    "maxAcuteGapFloor": 0.07,
+    "minAcuteGap": 0.08,
+    "minAcuteGapInBars": 1.0,
+    "maxAcuteGapFloor": 0.10,
     "beFromDelta": true, "deFromLatinG": true, "deFromQAndJ": true,
     "beMinContrastRatio": 0.75
   },

@@ -1,6 +1,6 @@
 {
   "_about": "Reviewed verdicts for the reconstruction tier (tier 4). A reconstructed font goes into the library only if its family is listed here as 'pass' or 'pass with notes' AND the fixer's output reports library.eligible true. Judged on screen contact sheets (out/recon/) on 2026-12-09 by the engine's author, not by a type designer or a native reader. 'notes' is plain text suitable for a font page.",
-  "reviewedWith": "mkfont-prototype 0.1, configVersion 6 (italic д: g-like in cursive italics, printed in slanted uprights; italic ѓ: barred г plus acute in every cursive italic, accent clear of the bar at every master)",
+  "reviewedWith": "mkfont-prototype 0.1, configVersion 7 (italic д: g-like in cursive italics, printed in slanted uprights; italic ѓ: barred г plus acute in every cursive italic, at least 0.08 em of white between accent and letter at every master)",
   "families": {
     "Fira Sans": {
       "verdict": "pass",
@@ -77,7 +77,7 @@
     }
   },
   "gjeBuiltByDefaultFix": {
-    "_about": "Not reconstruction-tier fonts: these pass with the default fix, which composes a barred ѓ from the font's own barred г and its own acute, with the accent clear of the bar. The change log lists ѓ under 'reconstructed'. Accent placement was checked by eye (out/recon/gje-1.png to gje-3.png, and gje-zoom-1.png, gje-zoom-2.png at 260 px).",
+    "_about": "Not reconstruction-tier fonts: these pass with the default fix, which composes a barred ѓ from the font's own barred г and its own acute, with at least 0.08 em of white between the accent and the letter. The change log lists ѓ under 'reconstructed'. Checked by the render test (npm run test:gje: 15 px or more of white at 200 px in every file) and by eye (out/recon/gje-1.png to gje-3.png, gje-zoom-1.png, gje-zoom-2.png).",
     "ownGjeWasUnbarred": [
       "Spectral",
       "Vollkorn",
@@ -90,21 +90,20 @@
       "Noto Sans",
       "Lora"
     ],
-    "ownGjeTooCloseAtHeaviestMastersOnly": [
-      "Noto Serif",
-      "Open Sans",
-      "Raleway (with reconstruct)"
-    ],
-    "ownBarredGjeKept": [
-      "Noto Serif Display"
-    ],
+    "ownBarredGjeKept": [],
     "localTestOnly": [
       "Cambria",
       "Calibri",
       "Segoe UI",
       "Sitka"
     ],
-    "note": "For a font page: ѓ was composed by КирилицаМК from the font's own barred г and its own acute accent."
+    "note": "For a font page: ѓ was composed by КирилицаМК from the font's own barred г and its own acute accent.",
+    "ownGjeTooCloseAtSomeMaster": [
+      "Noto Serif",
+      "Open Sans",
+      "Noto Serif Display",
+      "Raleway (with reconstruct)"
+    ]
   },
   "localTestOnly": {
     "Times New Roman": {

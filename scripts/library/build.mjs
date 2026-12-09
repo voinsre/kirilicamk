@@ -693,6 +693,7 @@ function auditStyle(s) {
   return {
     file: s.file, label: s.sm.label, italic: s.sm.italic, decision: s.decision, fixError: s.fixError, de: s.deRecord,
     viaReconstruct: !!s.fixed?.viaReconstruct, reconstructed: s.fixed?.log.reconstructed ?? [], reconFaults: s.reconFaults,
+    warnings: s.fixed?.log.warnings ?? [],
     faultsBefore: s.faultsBefore, faultsAfter: s.faultsAfter,
     italicBe: s.be, macedonianItalic: s.italicKind,
     actions: (s.fixed?.log.actions ?? []).filter((a) => !['rename', 'drop-table'].includes(a.type)).map((a) => `${a.type}${a.char ? ' ' + a.char : ''}${a.source ? ' (' + a.source + ')' : ''}`),

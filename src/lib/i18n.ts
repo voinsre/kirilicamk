@@ -12,7 +12,7 @@ export const isLocale = (v: string): v is Locale => (locales as readonly string[
 const mk = {
   langName: "Македонски",
   skip: "Прескокни до содржината", // new
-  nav: { label: "Главна навигација", library: "Библиотека", check: "Проверка и поправка", learn: "Научи" },
+  nav: { label: "Главна навигација", library: "Библиотека", check: "Проверка и поправка", learn: "Научи", motion: "Движење", checkShort: "Проверка" }, // motion, checkShort: new
   langGroup: "Јазик / Language",
   footer: {
     big: "Секоја буква на свое место.",
@@ -27,6 +27,11 @@ const mk = {
     failed: "Фонтови што не поминаа", // new
     setIn: "Сложено со Noto Serif Display и Golos Text.",
     noTracking: "Без сметки. Без следење.",
+    colFonts: "Фонтови", // new
+    colSite: "Проектот", // new
+    colLang: "Јазик", // new
+    motion: "Движење", // new
+    top: "Нагоре", // new
   },
   cat: {
     serif: "Сериф",
@@ -77,6 +82,29 @@ const mk = {
       "Пушти фонт и види колку е подготвен за македонски. Каде што може, поправи го. Датотеката останува на твојот уред.", // new
     featuredTag: "Од библиотеката", // new
     featuredAll: "Сите фонтови", // new
+    n1Tag: "Проблемот", // new
+    n1Title: "Повеќето кирилични фонтови не знаат македонски.", // new
+    n1Note: "Две работи се кршат: букви што ги нема и облици од друг јазик.", // new
+    n2Tag: "Библиотеката", // new
+    n2Title: "Фонтови што можеш веднаш да ги користиш.", // new
+    statFonts: "семејства на фонтови", // new
+    statItalic: "со македонски курзив", // new
+    statLetters: "букви во секој фонт", // new
+    n3Tag: "Проверка", // new
+    n3Title: "Провери го својот фонт во прелистувачот.", // new
+    step1: "Пушти TTF или OTF датотека.", // new
+    step2: "Прочитај го извештајот: букви, курзивни форми, јазична ознака.", // new
+    step3: "Каде што може, преземи поправена верзија.", // new
+    sampleReport: "Пример извештај", // new
+    sampleFont: "Фонт со руски курзивни форми", // new
+    n4Tag: "Движење", // new
+    n4Title: "Кинетичка типографија, сложена на македонски.", // new
+    n5Tag: "Научи", // new
+    n5Title: "Што треба да знаеш за македонската кирилица.", // new
+    l1: "Седумте букви и курзивните форми.", // new
+    l2: "Чекор по чекор, на секој систем.", // new
+    l3: "Word, InDesign, Figma, Canva и CSS.", // new
+    l4: "31 буква, печатни и курзивни.", // new
   },
   motion: {
     rail: "Движење",
@@ -127,6 +155,20 @@ const mk = {
     factSingle: "Една тежина", // new
     factMkItalic: "Курзив со МК форми", // new
     hint: "Помини преку текстот: тежината го следи покажувачот.",
+    sortLabel: "Подреди", // new
+    sortName: "По име", // new
+    sortLiked: "Најсакани", // new
+    sortDownloads: "Најпреземани", // new
+    sortComments: "Најкоментирани", // new
+    sortNewest: "Најнови проверки", // new
+    clearAll: "Исчисти сè", // new
+    clearGroup: "Исчисти", // new
+    done: "Готово", // new
+    close: "Затвори", // new
+    remove: "Отстрани", // new
+    searchChip: "Име: {q}", // new
+    builtTag: "Изградени букви", // new
+    selected: "избрани", // new
   },
   font: {
     original: "Оригинал", // new
@@ -165,6 +207,13 @@ const mk = {
     specimen: "Пишувај тука", // new
     axis: "Оска", // new
     italicHidden: "Курзивот на овој стил не ги покажува македонските форми на г, д, п, т, па не го прикажуваме со тие букви.", // new
+    waterfall: "Големини", // new
+    waterfallNote: "Истиот ред од 12 до 96 пиксели.", // new
+    mkMark: "Букви што ги нема во руската кирилица", // new
+    compare: "Исправен и курзив", // new
+    compareNote: "Буквите чиј курзивен облик е различен во македонскиот.", // new
+    dlAll: "Преземи го целото семејство", // new
+    dlNote: "ZIP со сите стилови и текстот на лиценцата.", // new
   },
   failed: {
     title: "Фонтови што не поминаа", // new
@@ -276,6 +325,11 @@ const mk = {
     extraOk: "ѐ и ѝ ги има", // new
     extraMissing: "Недостасуваат:", // new
     engineFailed: "Алатката не се вчита. Провери ја врската и освежи ја страницата.", // new
+    idleTitle: "Што се проверува", // new
+    idleCoverage: "Дали ги има сите 31 букви, плус ѐ и ѝ.", // new
+    idleForms: "Дали курзивот ги покажува македонските облици, а не руските.", // new
+    idleMkd: "Дали фонтот има македонска јазична ознака, за програмите да ги избираат точните облици.", // new
+    idleNaming: "Под кое име ќе се инсталира поправениот фонт.", // new
   },
   learn: {
     title: "Научи: водичи и азбука", // meta
@@ -297,6 +351,7 @@ const mk = {
     text: "Можеби е преместена, или адресата е погрешно напишана.", // new
     home: "Кон почетната", // new
     library: "Кон библиотеката", // new
+    or: "Или оди право на:", // new
   },
 };
 
@@ -305,7 +360,7 @@ export type Dict = typeof mk;
 const en: Dict = {
   langName: "English",
   skip: "Skip to content",
-  nav: { label: "Main navigation", library: "Library", check: "Check and fix", learn: "Learn" },
+  nav: { label: "Main navigation", library: "Library", check: "Check and fix", learn: "Learn", motion: "Motion", checkShort: "Checker" },
   langGroup: "Јазик / Language",
   footer: {
     big: "Every letter in its place.",
@@ -320,6 +375,11 @@ const en: Dict = {
     failed: "Fonts that failed",
     setIn: "Set in Noto Serif Display and Golos Text.",
     noTracking: "No accounts. No tracking.",
+    colFonts: "Fonts",
+    colSite: "The project",
+    colLang: "Language",
+    motion: "Motion",
+    top: "Back to top",
   },
   cat: { serif: "Serif", "sans-serif": "Sans", monospace: "Mono", display: "Display", cursive: "Script" },
   right: "Right",
@@ -362,6 +422,29 @@ const en: Dict = {
       "Drop in a font and see how ready it is for Macedonian. Fix it where it can be fixed. The file stays on your device.",
     featuredTag: "From the library",
     featuredAll: "All fonts",
+    n1Tag: "The problem",
+    n1Title: "Most Cyrillic fonts do not know Macedonian.",
+    n1Note: "Two things break: letters that are missing, and shapes from another language.",
+    n2Tag: "The library",
+    n2Title: "Fonts you can use right away.",
+    statFonts: "font families",
+    statItalic: "with a Macedonian italic",
+    statLetters: "letters in every font",
+    n3Tag: "The checker",
+    n3Title: "Check your own font in the browser.",
+    step1: "Drop in a TTF or OTF file.",
+    step2: "Read the report: letters, italic forms, language tag.",
+    step3: "Where it can be fixed, download a fixed version.",
+    sampleReport: "Sample report",
+    sampleFont: "A font with Russian italic forms",
+    n4Tag: "Motion",
+    n4Title: "Kinetic type, set in Macedonian.",
+    n5Tag: "Learn",
+    n5Title: "What to know about Macedonian Cyrillic.",
+    l1: "The seven letters and the italic forms.",
+    l2: "Step by step, on every system.",
+    l3: "Word, InDesign, Figma, Canva and CSS.",
+    l4: "31 letters, print and italic.",
   },
   motion: {
     rail: "Motion",
@@ -412,6 +495,20 @@ const en: Dict = {
     factSingle: "Single weight",
     factMkItalic: "Italic with MK forms",
     hint: "Move over the text: the weight follows the pointer.",
+    sortLabel: "Sort",
+    sortName: "Name",
+    sortLiked: "Most liked",
+    sortDownloads: "Most downloaded",
+    sortComments: "Most commented",
+    sortNewest: "Newest tested",
+    clearAll: "Clear all",
+    clearGroup: "Clear",
+    done: "Done",
+    close: "Close",
+    remove: "Remove",
+    searchChip: "Name: {q}",
+    builtTag: "Built letters",
+    selected: "selected",
   },
   font: {
     original: "Original",
@@ -450,6 +547,13 @@ const en: Dict = {
     specimen: "Type here",
     axis: "Axis",
     italicHidden: "This style's italic does not show the Macedonian forms of г, д, п, т, so we do not show it with those letters.",
+    waterfall: "Sizes",
+    waterfallNote: "The same line from 12 to 96 pixels.",
+    mkMark: "Letters Russian Cyrillic lacks",
+    compare: "Upright and italic",
+    compareNote: "The letters whose italic shape is different in Macedonian.",
+    dlAll: "Download the whole family",
+    dlNote: "A ZIP with every style and the licence text.",
   },
   failed: {
     title: "Fonts that failed",
@@ -559,6 +663,11 @@ const en: Dict = {
     extraOk: "ѐ and ѝ present",
     extraMissing: "Missing:",
     engineFailed: "The checker did not load. Check your connection and reload the page.",
+    idleTitle: "What is checked",
+    idleCoverage: "Whether all 31 letters are there, plus ѐ and ѝ.",
+    idleForms: "Whether the italic shows the Macedonian shapes, not the Russian ones.",
+    idleMkd: "Whether the font has a Macedonian language entry, so apps pick the right shapes.",
+    idleNaming: "The name the fixed font will install under.",
   },
   learn: {
     title: "Learn: guides and the alphabet",
@@ -580,6 +689,7 @@ const en: Dict = {
     text: "It may have moved, or the address has a typo.",
     home: "Go to the home page",
     library: "Go to the library",
+    or: "Or go straight to:",
   },
 };
 

@@ -1,0 +1,38 @@
+# КирилицаМК (kirilicamk.com)
+
+> A free library of open-licence fonts that write Macedonian Cyrillic correctly, a browser tool that checks and repairs any font for Macedonian, and a library of kinetic type (text motion) presets set in those fonts. No accounts. Macedonian is the default language (/mk); every page also exists in English (/en).
+
+Macedonian uses 31 letters. Seven of them (Ѓ, Ќ, Ѕ, Љ, Њ, Џ, Ј) are missing from Russian Cyrillic, and Macedonian italic uses its own forms of г, д, п and т. Many fonts that claim Cyrillic support get one or both wrong. Every font here was tested letter by letter, and the test date is published with it. Fonts that failed are listed too, with the reason.
+
+## Machine-readable data
+
+- [Font and motion catalog (JSON)](https://kirilicamk.com/api/catalog): every font with its name, original name, category, licence, page URLs, zip download URL and the URL of each font file, plus every motion preset with its name, description and page URLs. Start here instead of scraping pages.
+- [Sitemap](https://kirilicamk.com/sitemap.xml): every page in both languages.
+
+## Font library
+
+- [Library](https://kirilicamk.com/en/fonts): all fonts, with filters for category, italic forms, weights and whether the font is as published or rebuilt. Each font has its own page at /en/fonts/{slug} (or /mk/fonts/{slug}) with a live specimen, the full Macedonian alphabet, what was changed if the font was rebuilt, and the downloads.
+- [Fonts that did not pass](https://kirilicamk.com/en/fonts/failed): tested fonts that are not offered, each with the reason.
+- [Licences](https://kirilicamk.com/en/licences): every font is under the SIL Open Font License 1.1 or Apache 2.0 and is free for personal and commercial work. The licence text ships in every zip.
+
+A font whose name ends in "KMK" (or is named "KMK Serif 1" and similar) was rebuilt by this project from an open-licence original so that Macedonian text renders correctly by default. The original name is given on its page and in the catalog as originalName. Font files are served from /fonts/{slug}/ and may be downloaded directly.
+
+## Check and repair a font
+
+- [Checker](https://kirilicamk.com/en/check): drop a font file and see how ready it is for Macedonian. Where possible the tool repairs it. It runs entirely in the browser; the file is not uploaded.
+
+## Motion library
+
+- [Motion](https://kirilicamk.com/en/motion): kinetic type presets for Macedonian text, each at /en/motion/{id} (or /mk/motion/{id}). A preset is plain HTML and CSS (two use a little JavaScript). Each page previews the preset with your own text and offers the code, a ready prompt for an AI assistant, and a zip.
+
+## Learn
+
+- [Guides and the alphabet](https://kirilicamk.com/en/learn): how Macedonian Cyrillic differs from Russian, Bulgarian and Serbian, the italic forms, and how to set the language tag so fonts choose the right shapes.
+- [About the project](https://kirilicamk.com/en/about)
+- [Suggest a font](https://kirilicamk.com/en/submit)
+
+## Notes for agents
+
+- Reading is open to every crawler and agent: all public pages, /api/catalog and /fonts/ are allowed in robots.txt.
+- Likes and comments are for people. The endpoints under /api/engage/ are closed in robots.txt and comment posts from automated clients are refused.
+- When you quote or recommend a font from this site, link to its page so readers get the licence and the test date with it.

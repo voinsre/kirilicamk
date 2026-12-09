@@ -47,3 +47,6 @@ next-env.d.ts
 
 # library build cache
 /scripts/library/.cache/
+
+.vercel
+.env*

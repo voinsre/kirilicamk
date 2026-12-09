@@ -1,0 +1,96 @@
+/* ---------- motion library ----------
+   Page chrome for /motion, /motion/[id] and the home teaser. Tokens come from globals.css.
+   The presets' own CSS is not here: it lives with each preset in lib/motions.ts, because it is
+   exported exactly as it is rendered. Only the rules that hold a preview still are added here. */
+
+/* a stage that is not playing shows the finished frame */
+.km-still .km, .km-still .km *, .km-still .km::before, .km-still .km::after, .km-still .km *::before, .km-still .km *::after { animation: none !important; transition: none !important }
+/* and nothing shows in a fallback font while the preset's font loads */
+.km-stage[data-face="wait"] .km { visibility: hidden }
+
+/* library header */
+.mhead { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: var(--gap); align-items: end; margin-bottom: var(--s5) }
+.mhead .page-h1 { grid-column: 1/7; margin: 0; position: relative; padding-top: var(--s3) }
+.mhead .page-h1::before { content: ""; position: absolute; left: 0; top: 0; width: min(100%, 4.2em); height: var(--bar); background: var(--red); transform-origin: left; animation: draw var(--slow) var(--ease) .15s both }
+.mhead p { grid-column: 7/11; margin: 0; max-width: 44ch }
+/* controls (buttons, chips, fieldsets, inputs) come from the shared kit in globals.css; only layout is set here */
+.mfilter { margin: var(--s3) 0 var(--s2); min-width: 0 }
+.mfilter .chip small { margin-left: var(--s1); font-variant-numeric: tabular-nums }
+
+/* grid of cards */
+.mgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5) var(--gap); padding-top: var(--s4) }
+.mcard { position: relative; min-width: 0 }
+.mcard-a { display: block }
+.mcard-stage { position: relative }
+.mcard-stage::before { content: ""; position: absolute; z-index: 1; left: 0; right: 0; top: 0; height: 3px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform var(--draw) var(--ease) }
+.mcard-a:hover .mcard-stage::before, .mcard-a:focus-visible .mcard-stage::before { transform: scaleX(1) }
+.mcard .km-stage { --km-pad: 16px; min-height: 0; aspect-ratio: 16/10 }
+.mcard-meta { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--s3); align-items: baseline; padding: var(--s2) 0; border-bottom: var(--rule) solid var(--ink); font-size: var(--t-ui) }
+.mcard-meta h2, .mcard-meta h3 { margin: 0; font: 600 15px/1.5 var(--sans); letter-spacing: 0; text-wrap: nowrap; overflow: hidden; text-overflow: ellipsis }
+.mcard-no { font-variant-numeric: tabular-nums; font-weight: 600; letter-spacing: .04em }
+.mcard-sub { grid-column: 2/-1; display: flex; flex-wrap: wrap; gap: 0 var(--s3) }
+.mcard-sub span + span::before { content: ""; display: inline-block; width: 8px; height: var(--rule); background: var(--ink); margin-right: var(--s3); vertical-align: middle }
+.mteaser-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s3) var(--s4); margin-top: var(--s4); font-size: var(--t-ui) }
+
+/* preset page */
+.mhead-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin: 0 0 var(--s3) }
+.mhead-row:empty { display: none }
+/* the studio, top to bottom: stage, controls, actions, details. The stage grows if a long text needs it. */
+.mstudio .km-stage { min-height: clamp(300px, 38vw, 600px) }
+.mcontrols { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "text speed replay" "font font font"; gap: var(--s4) var(--s5); align-items: start; padding: var(--s4) 0 }
+.mfield { display: grid; gap: var(--s1); min-width: 0; font-size: var(--t-ui) }
+.mf-text { grid-area: text }
+.mf-speed { grid-area: speed }
+.mf-replay { grid-area: replay; align-self: center; justify-content: center }
+.mf-font { grid-area: font; min-width: 0 }
+.mfield .text-in { width: 100% }
+.mhint { margin: var(--s1) 0 0; font-size: var(--t-ui) }
+.mactions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); padding: var(--s4) 0; border-top: var(--rule) solid var(--ink); border-bottom: var(--rule) solid var(--ink) }
+.mactions .btn { justify-content: center }
+.mnote { flex: 1 1 240px; margin: 0; font-size: var(--t-ui); min-height: 1.5em }
+.mnote.err { font-weight: 600 }
+.mtake { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5) var(--gap); margin-top: var(--s5) }
+.mtake > section { min-width: 0 }
+.mtake > .full { grid-column: 1/-1 }
+.mtake p { margin: 0; max-width: 52ch }
+.mtake .changes { margin-top: 0 }
+.mtake .changes li:first-child { border-top: var(--rule) solid var(--ink) }
+.mcode { margin: 0; max-height: 440px; overflow: auto; border-bottom: var(--rule) solid var(--ink); padding: 0 0 var(--s3); font: 13px/1.55 ui-monospace, Consolas, monospace; tab-size: 2; white-space: pre }
+.mnav { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--s3); border-top: var(--rule) solid var(--ink); border-bottom: var(--rule) solid var(--ink); margin-top: var(--s6); font-size: 15px; font-weight: 500 }
+.mnav a small { display: block; font-size: var(--t-ui); font-weight: 400 }
+.mnav a { flex-direction: column; align-items: flex-start; justify-content: center; min-height: 64px; width: max-content; max-width: 100% }
+.mnav a:last-child { justify-self: end; align-items: flex-end; text-align: right }
+.mnav a.mid { flex-direction: row; align-items: center; font-size: var(--t-ui) }
+.mcomments { margin-top: var(--s6) }
+.mcomments:empty { display: none }
+
+@media (max-width: 1100px) {
+  .mgrid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (max-width: 1000px) {
+  /* two rows: the text on its own, then speed and replay */
+  .mcontrols { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "text text" "speed replay" "font font"; gap: var(--s3) var(--s4) }
+  .mf-speed .size input { flex: 1; width: auto; min-width: 0 }
+}
+@media (max-width: 860px) {
+  .mhead { display: block }
+  .mhead p { margin-top: var(--s4) }
+  .mtake { grid-template-columns: 1fr }
+  .mstudio .km-stage { min-height: clamp(260px, 56vw, 480px) }
+  .mactions .btn { flex: 1 1 0 }
+  .mnote { flex-basis: 100% }
+  .mnav { font-size: var(--t-ui) }
+}
+@media (max-width: 540px) {
+  .mgrid { grid-template-columns: 1fr; row-gap: var(--s4) }
+}
+@media (max-width: 520px) {
+  /* a clean stack, and the three actions full width */
+  .mstudio .km-stage { min-height: 70vw }
+  .mcontrols { grid-template-columns: minmax(0, 1fr); grid-template-areas: "text" "speed" "replay" "font" }
+  .mf-replay { width: 100% }
+  .mactions { flex-direction: column; align-items: stretch }
+  .mactions .btn { flex: none; width: 100% }
+  .mnav { grid-template-columns: 1fr 1fr }
+  .mnav a.mid { grid-column: 1/-1; grid-row: 2; justify-self: center }
+}

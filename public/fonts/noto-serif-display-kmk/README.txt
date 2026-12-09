@@ -16,7 +16,7 @@ Files:
 - NotoSerifDisplayKMK-Variable.ttf (Regular, variable): modified
     Family renamed to "Noto Serif Display KMK" so it installs together with the rebuilt styles of this family. No letters were changed.
 - NotoSerifDisplayKMK-Italic-Variable.ttf (Italic, variable): modified
+    ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.
     Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).
     Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.
-    Italic ѓ now shows the font's own Macedonian form by default.
     Family renamed to "Noto Serif Display KMK". Copyright, designer and licence details are unchanged.

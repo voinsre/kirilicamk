@@ -5,10 +5,11 @@
 // Italic styles follow the italic rule in lib/fonts.ts: hidden until checked, and a style that is
 // not Macedonian italic only ever shows SAFE_TEXT (never г, д, п, т, б).
 
-import { useState, type CSSProperties, type HTMLAttributes } from "react";
+import { useEffect, useState, type AnchorHTMLAttributes, type CSSProperties, type HTMLAttributes } from "react";
 import type { FontAxis, FontStyle } from "@/lib/catalog";
 import { SAFE_TEXT, italicTrusted, specimenText } from "@/lib/fonts";
 import { useFace, useItalicGuard, type Guard } from "./useFace";
+import { trackDownload } from "@/components/engage";
 
 export type SpecimenText = {
   size: string; sizePx: string; download: string; specimen: string; variable: string; styleLabels: Record<string, string>;
@@ -48,8 +49,8 @@ function Axes({ axes, values, onChange, lang }: { axes: FontAxis[]; values: Reco
   );
 }
 
-function StyleRow({ s, label, text, size, built, axes, setAxis, t, lang }: {
-  s: FontStyle; label: string; text: string; size: string; built?: string; axes: Record<string, number>; setAxis: (tag: string, v: number) => void; t: SpecimenText; lang: string;
+function StyleRow({ s, slug, label, text, size, built, axes, setAxis, t, lang }: {
+  s: FontStyle; slug: string; label: string; text: string; size: string; built?: string; axes: Record<string, number>; setAxis: (tag: string, v: number) => void; t: SpecimenText; lang: string;
 }) {
   const guard = useStyleGuard(s);
   return (
@@ -61,7 +62,7 @@ function StyleRow({ s, label, text, size, built, axes, setAxis, t, lang }: {
           <span>{size}</span>
           {built && <span lang={lang}>{built}</span>}
         </div>
-        <div className="acts2"><a className="bar" href={s.file} download>{t.download}</a></div>
+        <div className="acts2"><a className="bar" href={s.file} download onClick={() => trackDownload("font", slug)}>{t.download}<i className="arrow down" aria-hidden="true"></i></a></div>
       </div>
       <Axes axes={s.axes} values={axes} onChange={setAxis} lang={lang} />
       <p className="spec" lang="mk" style={faceCss(s, axes)} data-face={guard === "wait" ? "wait" : undefined}>{specimenText(s, text, guard)}</p>
@@ -81,11 +82,13 @@ function Editable({ seed, onText, ...rest }: { seed: string; onText: (v: string)
   );
 }
 
-export default function FontSpecimen({ styles, t, lang, initial, fileSizes, first, builtNotes = {} }: {
-  styles: FontStyle[]; t: SpecimenText; lang: string; initial: string; fileSizes: Record<string, string>; first: number; builtNotes?: Record<string, string>;
+export default function FontSpecimen({ styles, slug, t, lang, initial, fileSizes, first, builtNotes = {} }: {
+  styles: FontStyle[]; slug: string; t: SpecimenText; lang: string; initial: string; fileSizes: Record<string, string>; first: number; builtNotes?: Record<string, string>;
 }) {
   const [text, setText] = useState(initial);
   const [size, setSize] = useState(96);
+  // narrow screens start smaller so the specimen reads as a line, not a column of words
+  useEffect(() => { const w = window.innerWidth; if (w < 860) queueMicrotask(() => setSize(w < 520 ? 44 : 60)); }, []);
   const [pick, setPick] = useState(first);
   const [axes, setAxes] = useState<Record<string, Record<string, number>>>({});
   const cur = styles[pick] ?? styles[0];
@@ -100,9 +103,9 @@ export default function FontSpecimen({ styles, t, lang, initial, fileSizes, firs
     <>
       <div className="specbar">
         {styles.length > 1 && (
-          <div className="stylepick" role="group" aria-label="Styles">
+          <div className="stylepick chips" role="group" aria-label={lang === "mk" ? "Стилови" : "Styles"}>
             {styles.map((s, i) => (
-              <button key={s.id} type="button" className="bar" aria-pressed={i === pick} onClick={() => setPick(i)}>{label(s)}</button>
+              <button key={s.id} type="button" className="chip" aria-pressed={i === pick} onClick={() => setPick(i)}>{label(s)}</button>
             ))}
           </div>
         )}
@@ -129,9 +132,15 @@ export default function FontSpecimen({ styles, t, lang, initial, fileSizes, firs
 
       <ul className="styles">
         {styles.map((s) => (
-          <StyleRow key={s.id} s={s} label={label(s)} text={text || initial} size={fileSizes[s.id]} built={builtNotes[s.id]} axes={axes[s.id] ?? {}} setAxis={setAxis(s.id)} t={t} lang={lang} />
+          <StyleRow key={s.id} s={s} slug={slug} label={label(s)} text={text || initial} size={fileSizes[s.id]} built={builtNotes[s.id]} axes={axes[s.id] ?? {}} setAxis={setAxis(s.id)} t={t} lang={lang} />
         ))}
       </ul>
     </>
   );
+}
+
+/** A download link that counts the download for a font (zip or single file). The count never blocks the download.
+ *  Lives here so server pages reach it through this client module. */
+export function TrackedDownload({ id, ...rest }: { id: string } & AnchorHTMLAttributes<HTMLAnchorElement>) {
+  return <a {...rest} onClick={(e) => { trackDownload("font", id); rest.onClick?.(e); }} />;
 }

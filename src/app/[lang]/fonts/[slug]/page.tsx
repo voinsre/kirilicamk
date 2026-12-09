@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { Suspense } from "react";
+import { Suspense, type ReactNode } from "react";
 import { notFound } from "next/navigation";
-import FontSpecimen from "@/components/FontSpecimen";
+import FontSpecimen, { TrackedDownload } from "@/components/FontSpecimen";
 import ItalicGate from "@/components/ItalicGate";
+import { Comments, LikeButton, ShareButtons, StatBadge } from "@/components/engage";
 import { formatDate, getDict, isLocale, listLetters, styleLabel, type Locale } from "@/lib/i18n";
 import { pageMeta } from "@/lib/meta";
-import { MK_EXTRA, MK_PAIRS, cpShort, fileName, formatBytes, getFont, getFonts, canSet, italicTrusted, previewStyle, weightRange } from "@/lib/fonts";
+import { MK_EXTRA, MK_PAIRS, SEVEN, cpShort, fileName, formatBytes, getFont, getFonts, canSet, italicTrusted, previewStyle, weightRange } from "@/lib/fonts";
 import type { FontStyle, LibraryFont } from "@/lib/catalog";
 
 export async function generateStaticParams() {
@@ -26,6 +27,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/fonts/[slu
 
 const SPECIMEN = "Ѕидарски пејзаж: шугав билмез со чудење џвака ќофте и кељ на туѓ цех.";
 const FORMS = ["б", "г", "д", "п", "т", "ѓ"];
+const WATERFALL = [12, 16, 24, 36, 56, 88];
 
 function faceRules(font: LibraryFont) {
   return font.styles
@@ -38,13 +40,18 @@ function faceRules(font: LibraryFont) {
 
 const faceStyle = (s: FontStyle) => ({ fontFamily: `"${s.cssFamily}", var(--sans)`, fontStyle: s.italic ? "italic" : "normal", fontWeight: s.weight });
 
+/** Italic content goes through the browser check (italic rule); upright content renders as is. */
+function Gate({ s, children, fallback }: { s: FontStyle; children: ReactNode; fallback: ReactNode }) {
+  return s.italic ? <ItalicGate style={s} fallback={fallback}>{children}</ItalicGate> : <>{children}</>;
+}
+
 function Alphabet({ s, label }: { s: FontStyle; label: string }) {
   return (
     <>
       <p className="alpha-label">{label}</p>
       <ul className="alpha" lang="mk">
         {MK_PAIRS.map(([u, l]) => (
-          <li key={u}>
+          <li key={u} className={SEVEN.includes(u) ? "mk7" : undefined}>
             <span className="g" style={faceStyle(s)}>{u}{l}</span>
             <small>{cpShort(u)} · {cpShort(l)}</small>
           </li>
@@ -84,6 +91,8 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
   const untrustedItalic = !anyItalic && font.styles.some((s) => s.italic);
   const hidden = <p className="msg" style={{ fontSize: "var(--t-ui)" }}>{t.italicHidden}</p>;
   const wr = weightRange(font);
+  // waterfall: the upright, or a trusted italic behind the browser check
+  const wfStyle = upright ?? anyItalic;
   const licence = font.licence === "OFL-1.1" ? "SIL Open Font License 1.1" : "Apache License 2.0";
   const rebuiltStyles = font.styles.filter((s) => s.rebuilt && s.changes.length);
   const builtStyles = font.styles.filter((s) => s.reconstructedLetters?.length);
@@ -109,14 +118,22 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
         </div>
         <div className="main">
           <div className="fhead">
-            <h1 className="page-h1" style={canSet(previewStyle(font), font.name) ? faceStyle(previewStyle(font)) : undefined}>{font.name}</h1>
-            <a className="btn" href={font.zipFile} download>
-              <span>{d.download}</span><i className="arrow down"></i>
-            </a>
+            <div className="fhead-name">
+              <h1 className="page-h1" style={canSet(previewStyle(font), font.name) ? faceStyle(previewStyle(font)) : undefined}>{font.name}</h1>
+              {font.name !== font.originalName && (
+                <p className="based">{t.basedOn} <b>{font.originalName}</b></p>
+              )}
+            </div>
+            <div className="fhead-acts">
+              <TrackedDownload id={font.slug} className="btn" href={font.zipFile} download>
+                <span>{d.download}</span><i className="arrow down"></i>
+              </TrackedDownload>
+              <span className="eng">
+                <LikeButton kind="font" id={font.slug} lang={L} />
+                <StatBadge kind="font" id={font.slug} stat="downloads" lang={L} />
+              </span>
+            </div>
           </div>
-          {font.name !== font.originalName && (
-            <p className="based">{t.basedOn} <b>{font.originalName}</b></p>
-          )}
           <div className="fhead-facts">
             <span>{d.cat[font.category]}</span>
             <span>{factWeights}</span>
@@ -126,9 +143,11 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
             <span>{font.status === "rebuilt-mk" ? d.lib.statusRebuilt : d.lib.statusPublished}</span>
             <span>{d.tested} {formatDate(font.testedAt, L)}</span>
           </div>
+          <div className="share-row"><ShareButtons url={`/${L}/fonts/${font.slug}`} title={font.name} lang={L} /></div>
 
           <FontSpecimen
             styles={font.styles}
+            slug={font.slug}
             lang={L}
             initial={SPECIMEN}
             first={Math.max(0, font.styles.indexOf(previewStyle(font)))}
@@ -137,9 +156,45 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
             t={{ size: d.size, sizePx: d.sizePx, download: d.download, specimen: t.specimen, variable: t.variable, styleLabels }}
           />
 
-          <div className="blocks" style={{ marginTop: "var(--s6)" }}>
+          <section className="dl-panel" aria-labelledby="dl-h">
+            <div className="dl-main">
+              <h2 id="dl-h">{t.downloads}</h2>
+              <TrackedDownload id={font.slug} className="btn big" href={font.zipFile} download>
+                <span>{t.dlAll}</span><i className="arrow down"></i>
+              </TrackedDownload>
+              <p>{t.dlNote} <small>{fileName(font.zipFile)}</small></p>
+            </div>
+            <ul className="dl-list">
+              {font.styles.map((s) => (
+                <li key={s.id}>
+                  <span>{styleLabel(s.label, L)} <small>{fileName(s.file)}, {formatBytes(s.bytes, L)}</small></span>
+                  <TrackedDownload id={font.slug} className="bar" href={s.file} download>{d.download}<i className="arrow down" aria-hidden="true"></i></TrackedDownload>
+                </li>
+              ))}
+              <li>
+                <span>{t.licenceText}</span>
+                <a className="bar" href={font.licenceFile}>{fileName(font.licenceFile)}</a>
+              </li>
+            </ul>
+          </section>
+
+          <div className="blocks">
+            {wfStyle && (
+              <section className="full">
+                <div className="sub-h"><h2>{t.waterfall}</h2><span>{t.waterfallNote}</span></div>
+                <Gate s={wfStyle} fallback={hidden}>
+                  <ul className="waterfall" lang="mk">
+                    {WATERFALL.map((px) => (
+                      <li key={px}><small>{px}</small><span style={{ ...faceStyle(wfStyle), fontSize: px }}>{SPECIMEN}</span></li>
+                    ))}
+                  </ul>
+                </Gate>
+              </section>
+            )}
+
             <section className="full">
               <div className="sub-h"><h2>{t.alphabet}</h2><span>{t.alphabetNote}</span></div>
+              <p className="mk7-key"><i aria-hidden="true"></i>{t.mkMark}: <span lang="mk">{SEVEN.join(" ")}</span></p>
               {upright && <Alphabet s={upright} label={`${styleLabel(upright.label, L)} · ${t.upright}`} />}
               {anyItalic && (
                 <ItalicGate style={anyItalic} fallback={hidden}>
@@ -151,22 +206,24 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
 
             {anyItalic && (
               <section className="full">
-                <div className="sub-h"><h2>{t.italicForms}</h2><span>{t.italicFormsNote}</span></div>
+                <div className="sub-h"><h2>{upright ? t.compare : t.italicForms}</h2><span>{t.italicFormsNote}</span></div>
                 <ItalicGate style={anyItalic} fallback={hidden}>
-                <ul className="forms" lang="mk">
+                <ul className={"forms" + (upright ? " vs" : "")} lang="mk">
                   {FORMS.map((c) => (
                     <li key={c}>
+                      {upright && <span className="g up" style={faceStyle(upright)}>{c}</span>}
                       <span className="g" style={faceStyle(anyItalic)}>{c}</span>
                       <small>U+{cpShort(c)}</small>
                     </li>
                   ))}
                 </ul>
+                {upright && <p className="forms-key"><span>{styleLabel(upright.label, L)}</span><span>{styleLabel(anyItalic.label, L)}</span></p>}
                 </ItalicGate>
                 {font.italicBe && <p>{font.italicBe === "serbian-type" ? t.beSerbian : t.beStandard}</p>}
               </section>
             )}
 
-            <section>
+            <section className="full status-sec">
               <div className="sub-h"><h2>{t.status}</h2></div>
               {builtStyles.length > 0 && (
                 // letters the tool reconstructed from the font's own shapes: said plainly, never called "experimental"
@@ -184,7 +241,7 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
                     {rebuiltStyles.map((s) => (
                       <div key={s.id}>
                         <dt>{styleLabel(s.label, L)}</dt>
-                        <dd>{s.changes.map((c, i) => <span key={i} style={{ display: "block", fontWeight: 400 }} lang="en">{c}</span>)}</dd>
+                        <dd className="list"><ul>{s.changes.map((c, i) => <li key={i} lang="en">{c}</li>)}</ul></dd>
                       </div>
                     ))}
                   </dl>
@@ -208,7 +265,7 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
               )}
             </section>
 
-            <section>
+            <section className="full">
               <div className="sub-h"><h2>{t.original}</h2></div>
               <dl className="checks">
                 <div><dt>{t.basedOn}</dt><dd>{font.originalName}</dd></div>
@@ -221,26 +278,8 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
               <p style={{ fontSize: "var(--t-ui)", marginTop: "var(--s3)" }}>{t.credit}</p>
             </section>
 
-            <section className="full">
-              <div className="sub-h"><h2>{t.downloads}</h2></div>
-              <ul className="dl-list">
-                <li>
-                  <span>{t.zip}</span>
-                  <a className="bar" href={font.zipFile} download>{d.download} <small>&nbsp;{fileName(font.zipFile)}</small></a>
-                </li>
-                {font.styles.map((s) => (
-                  <li key={s.id}>
-                    <span>{styleLabel(s.label, L)} <small>{formatBytes(s.bytes, L)}</small></span>
-                    <a className="bar" href={s.file} download>{d.download} <small>&nbsp;{fileName(s.file)}</small></a>
-                  </li>
-                ))}
-                <li>
-                  <span>{t.licenceText}</span>
-                  <a className="bar" href={font.licenceFile}>{fileName(font.licenceFile)}</a>
-                </li>
-              </ul>
-            </section>
           </div>
+          <div className="comments-slot"><Comments kind="font" id={font.slug} lang={L} /></div>
         </div>
       </div>
     </section>

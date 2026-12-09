@@ -4,7 +4,7 @@ import { getDict, isLocale } from "@/lib/i18n";
 import { pageMeta } from "@/lib/meta";
 
 // PLACEHOLDER address: no mailbox exists for it yet (flagged in the build report).
-const EMAIL = "hello@kirilicamk.com";
+const EMAIL = "hello@affluenss.com";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/submit">) {
   const { lang } = await params;

@@ -53,15 +53,63 @@ async function writeGjeSheet(root, catalog) {
   const faces = files.map((u, i) => `@font-face{font-family:"g${i}";src:url("../../public${u}") format("woff2");font-style:italic;font-weight:1 1000}`).join('\n');
   const cells = entries.map((e) => `<div class=c><div class=g style="font-family:g${files.indexOf(e.s.webFile)};font-style:italic;font-weight:${e.weight};font-variation-settings:'wght' ${e.weight}">гѓ</div><div class=n>${esc(e.f.name)} · ${esc(e.s.label)} · ${e.weight}${e.s.reconstructedLetters.includes('ѓ') ? ' · ѓ built' : ''}</div></div>`).join('\n');
   const html = `<!doctype html><meta charset=utf-8><title>Italic ѓ close-up</title><style>${faces}
-body{margin:0;padding:20px;background:#F2EFE9;color:#16130F;font-family:Segoe UI,sans-serif;width:1600px}.w{display:flex;flex-wrap:wrap;gap:8px}.c{width:500px;border:1px solid #16130F;padding:4px 10px 8px}.g{font-size:200px;line-height:1.6;white-space:nowrap;padding-left:20px}.n{font-size:13px}</style>
-<h3>Italic ѓ next to г, about 200 px, every offered cursive italic (regular and heaviest weight offered), from the shipped woff2. Generated ${esc(catalog.generatedAt)}</h3>
+body{margin:0;padding:20px;background:#F2EFE9;color:#16130F;font-family:Segoe UI,sans-serif;width:1600px}.w{display:flex;flex-wrap:wrap;gap:8px}.c{width:370px;border:1px solid #16130F;padding:4px 10px 8px}.g{font-size:280px;line-height:1.55;white-space:nowrap;padding-left:24px}.n{font-size:13px}</style>
+<h3>Italic ѓ next to г at 280 px (the pixel gap is measured separately at 200 px), every offered cursive italic (regular and heaviest weight offered), from the shipped woff2. Generated ${esc(catalog.generatedAt)}</h3>
 <p>Owner rule: ѓ is the barred г with the font's acute above the bar, not touching it.</p><div class=w>${cells}</div>`;
   const htmlPath = path.join(root, 'scripts', 'library', 'gje-sheet.html');
   await writeFile(htmlPath, html);
-  return { htmlPath, cells: entries.length, ...(await screenshot(htmlPath, path.join(root, 'scripts', 'library', 'gje-sheet.png'))) };
+  const measure = entries.map((e) => ({ family: `g${files.indexOf(e.s.webFile)}`, weight: e.weight, name: e.f.name, label: e.s.label }));
+  const shot = await screenshot(htmlPath, path.join(root, 'scripts', 'library', 'gje-sheet.png'), measure);
+  return { htmlPath, cells: entries.length, ...shot };
 }
 
-async function screenshot(htmlPath, pngPath) {
+/**
+ * Runs in the page. Draws ѓ at 200 px on a canvas and measures the white between the accent (the topmost
+ * connected shape) and the rest of the letter: the shortest distance between their pixels, in px.
+ */
+function measureGje(items) {
+  const out = [];
+  for (const it of items) {
+    const W = 420, H = 420, c = document.createElement('canvas');
+    c.width = W; c.height = H;
+    const ctx = c.getContext('2d');
+    ctx.font = `italic ${it.weight} 200px ${it.family}`;
+    ctx.fillStyle = '#000';
+    ctx.fillText('ѓ', 100, 300);
+    const px = ctx.getImageData(0, 0, W, H).data;
+    const ink = new Uint8Array(W * H);
+    for (let i = 0; i < W * H; i++) ink[i] = px[i * 4 + 3] >= 128 ? 1 : 0;
+    const lab = new Int32Array(W * H).fill(-1);
+    const comps = [];
+    for (let i = 0; i < W * H; i++) {
+      if (!ink[i] || lab[i] >= 0) continue;
+      const id = comps.length, stack = [i], pts = [];
+      lab[i] = id;
+      let top = H;
+      while (stack.length) {
+        const p = stack.pop(), x = p % W, y = (p - x) / W;
+        pts.push(p); if (y < top) top = y;
+        for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+          const nx = x + dx, ny = y + dy, q = ny * W + nx;
+          if (nx >= 0 && ny >= 0 && nx < W && ny < H && ink[q] && lab[q] < 0) { lab[q] = id; stack.push(q); }
+        }
+      }
+      comps.push({ pts, top });
+    }
+    const big = comps.filter((k) => k.pts.length > 20);
+    if (big.length < 2) { out.push({ ...it, gap: 0, ok: false, why: 'accent joined to the letter' }); continue; }
+    const accent = big.reduce((a, b) => (b.top < a.top ? b : a));
+    const edge = (pts) => pts.filter((p) => { const x = p % W; return !ink[p - 1] || !ink[p + 1] || !ink[p - W] || !ink[p + W] || x === 0; });
+    const A = edge(accent.pts), R = edge(big.filter((k) => k !== accent).flatMap((k) => k.pts));
+    let best = Infinity;
+    for (const a of A) { const ax = a % W, ay = (a - ax) / W; for (const r of R) { const rx = r % W, ry = (r - rx) / W; const d = (ax - rx) ** 2 + (ay - ry) ** 2; if (d < best) best = d; } }
+    const gap = Math.round((Math.sqrt(best) - 1) * 10) / 10; // pixels of white between the two inked edges
+    out.push({ ...it, gap, ok: gap >= 13, why: gap >= 13 ? null : 'less than 13 px of white' });
+  }
+  return out;
+}
+
+async function screenshot(htmlPath, pngPath, measure = null) {
   const exe = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Microsoft/Edge/Application/msedge.exe'].find(existsSync);
   if (!exe) return { pngPath: null };
   const puppeteer = require('puppeteer-core');
@@ -73,7 +121,8 @@ async function screenshot(htmlPath, pngPath) {
     await page.evaluate(() => document.fonts.ready);
     const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').length);
     await page.screenshot({ path: pngPath, fullPage: true });
-    return { pngPath, fontsLoaded: loaded };
+    const measured = measure ? await page.evaluate(measureGje, measure) : undefined;
+    return { pngPath, fontsLoaded: loaded, measured };
   } finally {
     await browser.close();
   }

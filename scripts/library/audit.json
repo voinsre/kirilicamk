@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:37:33.630Z",
+  "generatedAt": "2026-12-09T18:11:04.089Z",
   "styles": {
     "/fonts/noto-serif-kmk/NotoSerifKMK-Italic-Variable.ttf": {
       "source": "fonts-src/google/notoserif/NotoSerif-Italic[wdth,wght].ttf",
@@ -57,10 +57,6 @@
         },
         {
           "char": "б",
-          "source": "locl MKD"
-        },
-        {
-          "char": "ѓ",
           "source": "locl MKD"
         }
       ]
@@ -1068,6 +1064,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -1095,9 +1094,6 @@
             "cmap-remap б (locl MKD)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -1110,17 +1106,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -1166,8 +1162,13 @@
             "geoAgrees": true
           },
           "viaReconstruct": false,
-          "reconstructed": [],
+          "reconstructed": [
+            "ѓ"
+          ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -1193,10 +1194,9 @@
             "cmap-remap п (locl MKD)",
             "cmap-remap т (locl MKD)",
             "cmap-remap б (locl MKD)",
-            "cmap-remap ѓ (locl MKD)",
+            "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         },
         {
           "file": "NotoSerifDisplay[wdth,wght].ttf",
@@ -1208,17 +1208,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -1268,6 +1268,10 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 1030 units, above the font's Windows ascent (1009). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -1295,9 +1299,6 @@
             "cmap-remap б (locl MKD)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -1310,17 +1311,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -1372,6 +1373,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -1399,9 +1403,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -1414,15 +1415,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -1480,6 +1481,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -1512,9 +1516,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -1527,6 +1528,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -1541,11 +1543,10 @@
           ],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass",
@@ -1584,6 +1585,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -1598,8 +1600,7 @@
             "add-glyph ѝ",
             "add-glyph Ѐ",
             "add-glyph Ѝ"
-          ],
-          "warnings": []
+          ]
         },
         {
           "file": "PT_Serif-Web-BoldItalic.ttf",
@@ -1630,6 +1631,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -1664,9 +1668,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -1698,6 +1699,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -1732,9 +1736,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -1747,6 +1748,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -1761,11 +1763,10 @@
             "add-glyph ѝ",
             "add-glyph Ѐ",
             "add-glyph Ѝ"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -1827,6 +1828,10 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstruction: the font's macron is not a plain bar (it is curved or tapered); the drawn bar matches its weight and height but is a plain bar",
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -1852,10 +1857,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "reconstruct д"
-          ],
-          "warnings": [
-            "Reconstruction: the font's macron is not a plain bar (it is curved or tapered); the drawn bar matches its weight and height but is a plain bar",
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -1868,17 +1869,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -1932,6 +1933,10 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstruction: the bar is a hairline (0.025 em), like the font's own macron: right for a high-contrast display face, but it thins out in small text",
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -1957,10 +1962,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "reconstruct д"
-          ],
-          "warnings": [
-            "Reconstruction: the bar is a hairline (0.025 em), like the font's own macron: right for a high-contrast display face, but it thins out in small text",
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -1973,15 +1974,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -2035,6 +2036,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2062,9 +2066,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -2077,15 +2078,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -2135,6 +2136,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2162,9 +2166,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -2177,17 +2178,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -2236,6 +2237,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -2250,8 +2252,7 @@
             "add-glyph ѝ",
             "add-glyph Ѐ",
             "add-glyph Ѝ"
-          ],
-          "warnings": []
+          ]
         },
         {
           "file": "Spectral-BoldItalic.ttf",
@@ -2278,6 +2279,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -2313,9 +2317,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "add-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -2343,6 +2344,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -2378,9 +2382,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "add-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -2393,6 +2394,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -2407,11 +2409,10 @@
             "add-glyph ѝ",
             "add-glyph Ѐ",
             "add-glyph Ѝ"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -2461,6 +2462,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2488,9 +2492,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -2503,17 +2504,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -2622,6 +2623,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2649,9 +2653,6 @@
             "cmap-remap б (locl SRB)",
             "reconstruct ѓ",
             "add-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -2664,15 +2665,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -2721,12 +2722,12 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         },
         {
           "file": "IBMPlexSerif-BoldItalic.ttf",
@@ -2757,6 +2758,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2783,9 +2787,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -2817,6 +2818,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2843,9 +2847,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -2858,15 +2859,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -2905,12 +2906,12 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         },
         {
           "file": "OldStandard-Italic.ttf",
@@ -2941,6 +2942,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -2966,9 +2970,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "reconstruct д"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -2981,15 +2982,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass",
@@ -3550,6 +3551,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -3577,9 +3581,6 @@
             "cmap-remap б (locl MKD)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -3592,17 +3593,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -3652,6 +3653,9 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -3679,9 +3683,6 @@
             "cmap-remap б (locl MKD)",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
           ]
         },
         {
@@ -3694,17 +3695,17 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
           "actions": [
             "keep-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": null,
@@ -3757,12 +3758,12 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         },
         {
           "file": "FiraSans-BoldItalic.ttf",
@@ -3794,6 +3795,10 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 1078 units, above the font's Windows ascent (935). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "Reconstructed letters (г п т ѓ б д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -3821,9 +3826,6 @@
             "reconstruct б",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ б д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -3856,6 +3858,10 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 1010 units, above the font's Windows ascent (935). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "Reconstructed letters (г п т ѓ б д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -3883,9 +3889,6 @@
             "reconstruct б",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ б д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -3898,15 +3901,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass",
@@ -4094,6 +4097,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -4119,9 +4125,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "reconstruct д"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4134,15 +4137,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass",
@@ -4234,6 +4237,10 @@
             "ѓ"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstruction: the bar is a hairline (0.020 em), like the font's own macron: right for a high-contrast display face, but it thins out in small text",
+            "Reconstructed letters (т ѓ) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -4261,10 +4268,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "keep-langsys"
-          ],
-          "warnings": [
-            "Reconstruction: the bar is a hairline (0.020 em), like the font's own macron: right for a high-contrast display face, but it thins out in small text",
-            "Reconstructed letters (т ѓ) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4277,15 +4280,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -4343,6 +4346,10 @@
             "б"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstruction: the font's macron is not a plain bar (it is curved or tapered); the drawn bar matches its weight and height but is a plain bar",
+            "Reconstructed letters (г п т ѓ б) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -4375,10 +4382,6 @@
             "reconstruct ѓ",
             "reconstruct б",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstruction: the font's macron is not a plain bar (it is curved or tapered); the drawn bar matches its weight and height but is a plain bar",
-            "Reconstructed letters (г п т ѓ б) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4391,6 +4394,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "bulgarian-forms-default",
@@ -4425,11 +4429,10 @@
             "cmap-remap ѝ (locl RUS (traditional form; the default was the Bulgarian form))",
             "cmap-remap џ (locl RUS (traditional form; the default was the Bulgarian form))",
             "add-langsys"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -4468,6 +4471,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -4482,8 +4486,7 @@
             "add-glyph ѝ",
             "add-glyph Ѐ",
             "add-glyph Ѝ"
-          ],
-          "warnings": []
+          ]
         },
         {
           "file": "PT_Sans-Web-BoldItalic.ttf",
@@ -4514,6 +4517,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -4548,9 +4554,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4582,6 +4585,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -4616,9 +4622,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4631,6 +4634,7 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [
             {
               "code": "missing-letters",
@@ -4645,11 +4649,10 @@
             "add-glyph ѝ",
             "add-glyph Ѐ",
             "add-glyph Ѝ"
-          ],
-          "warnings": []
+          ]
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass",
@@ -4695,12 +4698,12 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         },
         {
           "file": "Philosopher-BoldItalic.ttf",
@@ -4731,6 +4734,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -4756,9 +4762,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "reconstruct д"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4790,6 +4793,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -4815,9 +4821,6 @@
             "reconstruct т",
             "reconstruct ѓ",
             "reconstruct д"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -4830,15 +4833,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",
@@ -4999,12 +5002,12 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         },
         {
           "file": "IBMPlexMono-BoldItalic.ttf",
@@ -5035,6 +5038,10 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 1054 units, above the font's Windows ascent (1025). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -5061,9 +5068,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -5095,6 +5099,9 @@
             "д"
           ],
           "reconFaults": null,
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ],
           "faultsBefore": [
             {
               "code": "no-macedonian-italic",
@@ -5121,9 +5128,6 @@
             "reconstruct ѓ",
             "reconstruct д",
             "add-langsys"
-          ],
-          "warnings": [
-            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
           ]
         },
         {
@@ -5136,15 +5140,15 @@
           "viaReconstruct": false,
           "reconstructed": [],
           "reconFaults": null,
+          "warnings": [],
           "faultsBefore": [],
           "faultsAfter": [],
           "italicBe": null,
           "macedonianItalic": null,
-          "actions": [],
-          "warnings": []
+          "actions": []
         }
       ],
-      "engineVersion": "b3eb4f6ecf92",
+      "engineVersion": "88e3598ea304",
       "engineDir": "engine/",
       "testedAt": "2026-12-09",
       "reconVerdict": "pass with notes",

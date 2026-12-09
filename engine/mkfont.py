@@ -385,16 +385,44 @@ def _column(contour, x):
 
 
 def gje_gap_floor(env, bar_th):
-    """The smallest gap allowed between the bar of ѓ and its accent, in font units."""
+    """The least white allowed between the accent of ѓ and the rest of the letter, in font units: 0.08 em
+    (a little more than the 0.073 em of the example the owner approved), and in heavy weights as much as
+    the bar is thick, up to 0.10 em."""
     rc = env.cfg.get("reconstruct") or {}
-    return max(rc.get("minAcuteGap", 0.035) * env.upm,
-               min(rc.get("minAcuteGapInBars", 0.7) * bar_th, rc.get("maxAcuteGapFloor", 0.07) * env.upm))
+    return max(rc.get("minAcuteGap", 0.08) * env.upm,
+               min(rc.get("minAcuteGapInBars", 1.0) * bar_th, rc.get("maxAcuteGapFloor", 0.10) * env.upm))
+
+
+def _seg_dist2(p, a, b):
+    ax, ay = a
+    dx, dy = b[0] - ax, b[1] - ay
+    px, py = p[0] - ax, p[1] - ay
+    L = dx * dx + dy * dy
+    t = 0.0 if L == 0 else max(0.0, min(1.0, (px * dx + py * dy) / L))
+    ex, ey = px - t * dx, py - t * dy
+    return ex * ex + ey * ey
+
+
+def _outline_distance(acc, others, reach):
+    """Shortest straight-line distance between one closed polyline and a set of others. Only the parts within
+    reach of each other vertically are compared (the accent's foot against whatever lies under it)."""
+    y_lo = min(p[1] for p in acc)
+    low = [(a, b) for a, b in zip(acc, acc[1:] + acc[:1]) if min(a[1], b[1]) <= y_lo + reach]
+    best = None
+    for c in others:
+        segs = [(a, b) for a, b in zip(c, c[1:] + c[:1]) if max(a[1], b[1]) >= y_lo - reach]
+        for a, b in segs:
+            for q, r in low:
+                d = min(_seg_dist2(q, a, b), _seg_dist2(a, q, r))
+                if best is None or d < best:
+                    best = d
+    return math.sqrt(best) if best is not None else None
 
 
 def gje_clearance(env, glyph):
-    """A barred ѓ measured on its outline: the bar's thickness and the smallest vertical distance between the
-    bar and the accent, taken at every place where the accent is above the bar. None if the glyph has no
-    separate bar and accent."""
+    """A barred ѓ measured on its outline: the bar's thickness and the white between the accent and the rest
+    of the letter (bar and stem), as the shortest straight-line distance between the outlines; negative when
+    the accent overlaps the bar. None if the glyph has no separate bar and accent."""
     tops = _top_contours(env, glyph, 0.95 * env.xh)
     if len(tops) < 2:
         return None
@@ -419,6 +447,11 @@ def gje_clearance(env, glyph):
                 gap = d if gap is None else min(gap, d)
     if gap is None:
         gap = min(p[1] for p in acc) - max(p[1] for p in bar)
+    if gap > 0:
+        # not overlapping: the white between the accent and everything else in the letter, in any direction
+        d2 = _outline_distance(acc, [c for c in env.contours(glyph) if c is not acc], 0.25 * env.upm)
+        if d2 is not None:
+            gap = min(gap, d2)
     return {"gap": gap, "barThickness": th, "floor": gje_gap_floor(env, th)}
 
 
@@ -1681,8 +1714,10 @@ def measure_reconstruction(env, need, designed, mark=None):
         else:
             rise = (bar_top - xh) - rc["acuteGapReduction"] * ac["gap"]
             # clear of the bar at every weight: never closer than a share of the bar's own thickness
-            min_gap = max(rc["minAcuteGap"] * upm,
-                          min(rc.get("minAcuteGapInBars", 0) * bar_th, rc.get("maxAcuteGapFloor", 0.07) * upm))
+            min_gap = gje_gap_floor(env, bar_th)
+            own = gje_clearance(env, designed["ѓ.own"]) if designed.get("ѓ.own") else None
+            if own and own["gap"] > min_gap:
+                min_gap = own["gap"]
             if (xh + ac["gap"] + rise) - bar_top < min_gap:
                 rise = bar_top + min_gap - xh - ac["gap"]
             out["letters"]["ѓ"] = {"base": base, "mark": ac["mark"], "dx": ac["dx"] + shift + rise * env.slant,
@@ -1835,6 +1870,10 @@ def plan_reconstruction(env, forms):
         g = (gje.get("target") or gje["default"])["glyph"]
         if not gje_shape(env, g).startswith("barred"):
             need.append("ѓ")
+            own = [f["glyph"] for f in (gje["default"], (gje.get("localized") or {}).get("MKD"))
+                   if f and len(_top_contours(env, f["glyph"], 0.95 * env.xh)) >= 2]
+            if own:
+                designed["ѓ.own"] = own[-1]    # the font's own barred ѓ: the rebuilt accent is never closer than it was
     res["_designed"], res["_need"] = designed, need
     m = measure_reconstruction(env, need, designed) if need else {"letters": {}, "problems": {}}
     res["problems"].update(m["problems"])
@@ -2138,6 +2177,14 @@ def reconstruct(env, log, options, loc_map, only=None):
         done.append(alias)
     env.glyphSet = font.getGlyphSet()
     env._contours = {}
+    if "ѓ" in done and "OS/2" in font:
+        # the accent now stands above the bar: say so if it rises past the font's own line height
+        gname = env.cmap[0x453]
+        top = max((env.at(loc) if loc else env).bounds(gname)[3] for loc in locs)
+        win = font["OS/2"].usWinAscent
+        if top > win:
+            log["warnings"].append("ѓ: the accent reaches %d units, above the font's Windows ascent (%d). Some Windows "
+                                   "applications may clip its tip; the font's vertical metrics were left unchanged." % (round(top), win))
     if done:
         log["tiersApplied"].append(4)
         log["reconstructed"] = log.get("reconstructed", []) + done

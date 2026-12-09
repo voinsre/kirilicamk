@@ -261,6 +261,18 @@ export default function Checker({ lang, t, fonts }: { lang: Locale; t: T; fonts:
       <div className="report" aria-live="polite">
         {msg && <p className="msg">{msg}</p>}
         {!report && !msg && file && engine.phase === "loading" && <p className="msg">{t.loadingEngine}: {file.name}</p>}
+        {!report && !msg && !file && (
+          // before a file: what the report will cover, so the column is never an empty band
+          <div className="idle">
+            <div className="rep-h"><span className="tag">{t.idleTitle}</span><span>{t.privacy}</span></div>
+            <ol className="idle-list">
+              <li><b>{t.rows.coverage}</b><span>{t.idleCoverage}</span></li>
+              <li><b>{t.rows.italicForms} <span lang="mk">г, д, п, т</span></b><span>{t.idleForms}</span></li>
+              <li><b>{t.rows.mkd}</b><span>{t.idleMkd}</span></li>
+              <li><b>{t.rows.naming}</b><span>{t.idleNaming}</span></li>
+            </ol>
+          </div>
+        )}
         {report && (
           <>
             <div className="rep-h"><span className="tag">{t.report}</span><span>{file?.name} · {report.font.fullName}</span></div>
