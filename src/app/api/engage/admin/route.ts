@@ -37,7 +37,7 @@ export async function POST(request: NextRequest) {
   const db = getDb(request);
   try {
     if (body.action === "login") {
-      if (db && !(await allow(db, "admin-login", [{ key: `ip:${ipHash(request)}`, seconds: 900, max: 5 }]))) return json({ error: "rate_limited" }, 429);
+      if (db && !(await allow(db, "admin-login", [{ key: `ip:${ipHash(request)}`, seconds: 900, max: 5 }, { key: "all", seconds: 3600, max: 20 }]))) return json({ error: "rate_limited" }, 429);
       if (!tokenMatches(body.token)) return json({ error: "auth" }, 401);
       const response = NextResponse.json({ ok: true }, { headers: { "Cache-Control": "no-store" } });
       response.cookies.set(ADMIN_COOKIE, sessionValue(), {

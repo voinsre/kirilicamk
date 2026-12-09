@@ -10,7 +10,7 @@ const same = (a: string, b: string) => {
 };
 
 /** False when no token is configured: the admin page then cannot be used at all. */
-export const adminConfigured = () => (process.env.ADMIN_TOKEN ?? "").length >= 16;
+export const adminConfigured = () => (process.env.ADMIN_TOKEN ?? "").length >= 8;
 
 export const tokenMatches = (given: unknown) => adminConfigured() && typeof given === "string" && same(given, process.env.ADMIN_TOKEN!);
 
