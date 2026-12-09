@@ -1,0 +1,20 @@
+# IndexNow post-deploy ping — template.
+# Copy to <repo>/.github/workflows/indexnow-ping.yml and replace kirilicamk.com.
+# Also copy ping.mjs to <repo>/.github/scripts/indexnow-ping.mjs.
+# The key below is PUBLIC BY DESIGN (IndexNow spec — openly hosted at
+# /<key>.txt on the domain). It is not a secret.
+# Engines crawl minutes-to-hours after the ping, so firing at push time
+# (before the deploy finishes) is fine.
+name: IndexNow ping
+on:
+  push:
+    branches: [main] # adjust if the default branch is 'master'
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/scripts/indexnow-ping.mjs --host kirilicamk.com --key ead0c817d868c261a655ebdbf95ec29d --sitemap https://kirilicamk.com/sitemap.xml
