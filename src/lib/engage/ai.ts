@@ -2,6 +2,8 @@
 // data and answers only "ok" or "suspicious" with a short reason for the site owner.
 //
 // Credentials, first match wins:
+//   0. GEMINI_API_KEY       Google's Gemini API: a small Gemini model does the same job with the
+//                           same instructions. This is what the live site uses.
 //   1. ANTHROPIC_API_KEY    direct to the Claude API (set only if you want to use your own key)
 //   2. AI_GATEWAY_API_KEY   Vercel AI Gateway with a gateway key
 //   3. the project's OIDC token (automatic on Vercel, VERCEL_OIDC_TOKEN locally): Vercel AI
@@ -13,7 +15,7 @@ import { getVercelOidcToken } from "@vercel/oidc";
 
 const MODEL = "claude-haiku-5-5";
 const GATEWAY = "https://ai-gateway.vercel.sh";
-export const AI_TIMEOUT_MS = 3000;
+export const AI_TIMEOUT_MS = 4000;
 
 export type AiVerdict = { verdict: "ok" | "suspicious"; reason: string };
 
@@ -61,7 +63,56 @@ async function client(): Promise<{ api: Anthropic; model: string } | null> {
   return { api: new Anthropic({ ...options, apiKey: key, baseURL: GATEWAY }), model: "anthropic/claude-haiku-5.5" };
 }
 
+// ---------- Gemini: used when GEMINI_API_KEY is set (the owner's choice for this site) ----------
+const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.1-flash-lite";
+
+class GeminiError extends Error {
+  constructor(public status: number) { super("Gemini answered " + status); }
+}
+
+async function askGemini(key: string, input: Record<string, string>, signal: AbortSignal): Promise<AiVerdict | null> {
+  const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + GEMINI_MODEL + ":generateContent", {
+    method: "POST",
+    signal,
+    headers: { "content-type": "application/json", "x-goog-api-key": key },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: SYSTEM }] },
+      contents: [{ role: "user", parts: [{ text: JSON.stringify(input) }] }],
+      generationConfig: {
+        temperature: 0,
+        maxOutputTokens: 300,
+        thinkingConfig: { thinkingLevel: "low" },
+        responseMimeType: "application/json",
+        responseSchema: {
+          type: "OBJECT",
+          properties: { verdict: { type: "STRING", enum: ["ok", "suspicious"] }, reason: { type: "STRING" } },
+          required: ["verdict", "reason"],
+        },
+      },
+    }),
+  });
+  if (!res.ok) throw new GeminiError(res.status);
+  const data = (await res.json()) as {
+    promptFeedback?: { blockReason?: string };
+    candidates?: Array<{ finishReason?: string; content?: { parts?: Array<{ text?: string }> } }>;
+  };
+  const first = data.candidates?.[0];
+  // Blocked by the model's own safety layer: let a person decide.
+  if (data.promptFeedback?.blockReason || first?.finishReason === "SAFETY" || first?.finishReason === "PROHIBITED_CONTENT") {
+    return { verdict: "suspicious", reason: "the AI filter declined to judge it" };
+  }
+  const text = first?.content?.parts?.map((p) => p.text ?? "").join("");
+  if (!text) return null;
+  const out: unknown = JSON.parse(text);
+  if (!out || typeof out !== "object") return null;
+  const { verdict, reason } = out as { verdict?: unknown; reason?: unknown };
+  if (verdict !== "ok" && verdict !== "suspicious") return null;
+  return { verdict, reason: typeof reason === "string" ? reason.replace(/\s+/g, " ").trim().slice(0, 160) : "" };
+}
+
 async function ask(input: Record<string, string>, signal: AbortSignal): Promise<AiVerdict | null> {
+  const gemini = process.env.GEMINI_API_KEY;
+  if (gemini) return askGemini(gemini, input, signal);
   const c = await client();
   if (!c || signal.aborted) return null;
   const response = await c.api.messages.create(
@@ -106,6 +157,11 @@ export async function classify(input: { kind: string; item: string; lang: string
       if (error.status && error.status >= 400 && error.status < 500 && error.status !== 429) pausedUntil = Date.now() + PAUSE_MS;
       console.warn(`[engage] AI filter failed with status ${error.status ?? "unknown"}`);
     }
+    else if (error instanceof GeminiError) {
+      if (error.status >= 400 && error.status < 500 && error.status !== 429) pausedUntil = Date.now() + PAUSE_MS;
+      console.warn("[engage] AI filter (Gemini) failed with status " + error.status);
+    }
+    else if (error instanceof Error && error.name === "AbortError") console.warn("[engage] AI filter timed out");
     else console.warn("[engage] AI filter failed");
     return null;
   } finally {
