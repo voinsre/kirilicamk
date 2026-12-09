@@ -3,9 +3,13 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import AnalyticsGate from "@/components/AnalyticsGate";
 import { getDict, isLocale, locales } from "@/lib/i18n";
 import { SITE, SITE_NAME } from "@/lib/meta";
 import { fontVars } from "@/lib/site-fonts";
+
+// G-XXXXXXXXXX. Unset (local development, previews) means no analytics tag at all.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 export async function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -34,6 +38,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <SiteHeader lang={lang} />
         <main id="content">{children}</main>
         <SiteFooter lang={lang} />
+        {GA_ID ? <AnalyticsGate gaId={GA_ID} /> : null}
       </body>
     </html>
   );

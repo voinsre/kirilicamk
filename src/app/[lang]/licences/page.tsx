@@ -2,15 +2,16 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import TextPage from "@/components/TextPage";
 import { getDict, isLocale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { pageMeta, SEO } from "@/lib/meta";
+import JsonLd from "@/components/JsonLd";
+import { pageGraph } from "@/lib/schema";
 
 // Macedonian copy on this page is new: native editor to check. Not legal advice; summarises the licences.
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/licences">) {
   const { lang } = await params;
   if (!isLocale(lang)) return {};
-  const t = getDict(lang).licences;
-  return pageMeta(lang, "/licences", t.title, t.description);
+  return pageMeta(lang, "/licences", SEO[lang].licences.title, SEO[lang].licences.description);
 }
 
 const OFL = "https://openfontlicense.org/open-font-license-official-text/";
@@ -20,8 +21,10 @@ export default async function LicencesPage({ params }: PageProps<"/[lang]/licenc
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const d = getDict(lang);
+  const ld = pageGraph({ lang, path: "/licences", name: SEO[lang].licences.title, description: SEO[lang].licences.description, crumbs: [[d.licences.title, "/licences"]] });
   return (
     <TextPage rail={d.licences.title} title={lang === "mk" ? "Слободни за лична и комерцијална работа." : "Free for personal and commercial work."}>
+      <JsonLd data={ld} />
       {lang === "mk" ? (
         <>
           <p>Секој фонт во библиотеката има отворена лиценца: SIL Open Font License 1.1 (OFL) или Apache License 2.0. Текстот на лиценцата е во ZIP-от на секој фонт и е поврзан на неговата страница. Ова е кратко објаснување, не правен совет; важи текстот на лиценцата.</p>

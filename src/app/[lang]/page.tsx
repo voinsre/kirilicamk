@@ -7,6 +7,8 @@ import SecHead from "@/components/SecHead";
 import { getDict, isLocale } from "@/lib/i18n";
 import { pageMeta } from "@/lib/meta";
 import { MK_PAIRS, featured, getFonts, cpShort } from "@/lib/fonts";
+import JsonLd from "@/components/JsonLd";
+import { pageGraph } from "@/lib/schema";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -34,8 +36,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     ? [["different", "Што е различно", t.l1, "гдпт"], ["install", "Инсталирање фонт", t.l2, "Аа"], ["language", "Јазикот во програмите", t.l3, "MKD"], ["alphabet", "Азбуката", t.l4, "ЃЌЅ"]]
     : [["different", "What is different", t.l1, "гдпт"], ["install", "Installing a font", t.l2, "Аа"], ["language", "The language setting in apps", t.l3, "MKD"], ["alphabet", "The alphabet", t.l4, "ЃЌЅ"]];
 
+  const ld = pageGraph({ lang, path: "", name: `КирилицаМК · ${t.title}`, description: t.description });
   return (
     <>
+      <JsonLd data={ld} />
       <section className="hero wrap">
         <HeroPair t={{ ...t, wrong: d.wrong, right: d.right, fixed: d.fixed }} />
 

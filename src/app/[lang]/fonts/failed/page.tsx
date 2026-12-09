@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatDate, getDict, isLocale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { pageMeta, SEO } from "@/lib/meta";
 import { getFailed } from "@/lib/fonts";
+import JsonLd from "@/components/JsonLd";
+import { pageGraph } from "@/lib/schema";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/fonts/failed">) {
   const { lang } = await params;
   if (!isLocale(lang)) return {};
-  const t = getDict(lang).failed;
-  return pageMeta(lang, "/fonts/failed", t.title, t.description);
+  return pageMeta(lang, "/fonts/failed", SEO[lang].failed.title, SEO[lang].failed.description);
 }
 
 export default async function FailedPage({ params }: PageProps<"/[lang]/fonts/failed">) {
@@ -17,8 +18,10 @@ export default async function FailedPage({ params }: PageProps<"/[lang]/fonts/fa
   const d = getDict(lang);
   const t = d.failed;
   const failed = getFailed();
+  const ld = pageGraph({ lang, path: "/fonts/failed", type: "CollectionPage", name: SEO[lang].failed.title, description: SEO[lang].failed.description, crumbs: [[d.nav.library, "/fonts"], [t.title, "/fonts/failed"]] });
   return (
     <section className="sec wrap">
+      <JsonLd data={ld} />
       <div className="grid">
         <div className="rail">
           <b>{t.rail}</b>

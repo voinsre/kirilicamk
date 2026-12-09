@@ -3,9 +3,9 @@ import { SITE } from "@/lib/meta";
 
 // Every public page is open to every crawler, search engines and AI agents alike.
 // Closed: the moderation page, the write endpoints behind likes and comments (nothing to read
-// there), and the two folders of runtime assets. /api/catalog and /llms.txt stay open: they are
+// there), and the two folders of runtime assets. /api/catalog, /llms.txt and /llms-full.txt stay open: they are
 // the machine-readable way into the library.
-const allow = ["/", "/api/catalog", "/llms.txt"];
+const allow = ["/", "/api/catalog", "/llms.txt", "/llms-full.txt"];
 const disallow = ["/mk/admin", "/en/admin", "/api/engage/", "/pyodide/", "/engine/"];
 
 // Named so that a site-wide default elsewhere (a CDN rule, a future "*" change) cannot be read

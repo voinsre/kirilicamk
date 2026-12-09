@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import MotionStudio from "@/components/motion/MotionStudio";
 import { Comments, LikeButton, ShareButtons, StatBadge } from "@/components/engage";
 import { isLocale, type Locale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { pageMeta, SITE } from "@/lib/meta";
+import { motionNode, pageGraph } from "@/lib/schema";
+import JsonLd from "@/components/JsonLd";
 import { getMotion, motionNo, motions } from "@/lib/motions";
 import { fontsFor } from "@/lib/motions-fonts";
 import { motionDict } from "@/lib/motions-i18n";
@@ -18,17 +19,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/motion/[id
   const m = getMotion(id);
   if (!isLocale(lang) || !m) return {};
   const t = motionDict(lang);
-  return pageMeta(lang, `/motion/${m.id}`, `${m.name[lang]} · ${t.title}`, t.metaDesc(m.name[lang], m.desc[lang], fontsFor(m)[0].name));
+  return pageMeta(lang, `/motion/${m.id}`, `${m.name[lang]} · ${t.title}`, t.metaDesc(m.name[lang], m.desc[lang]));
 }
 
-// The page depends on the id, so it renders inside Suspense (as the font pages do): the shared shell
-// stays reusable across links and every preset is still prerendered in full at build time.
+// Prerendered whole, not inside Suspense, so the text is in the first HTML (see the font page).
 export default function MotionPresetPage({ params }: PageProps<"/[lang]/motion/[id]">) {
-  return (
-    <Suspense fallback={<section className="sec wrap" aria-busy="true"><div className="grid"><div className="main" style={{ minHeight: "80vh" }} /></div></section>}>
-      <Body params={params} />
-    </Suspense>
-  );
+  return <Body params={params} />;
 }
 
 async function Body({ params }: { params: PageProps<"/[lang]/motion/[id]">["params"] }) {
@@ -42,8 +38,15 @@ async function Body({ params }: { params: PageProps<"/[lang]/motion/[id]">["para
   const prev = motions[(i + motions.length - 1) % motions.length];
   const next = motions[(i + 1) % motions.length];
 
+  const ld = pageGraph({
+    lang: L, path: `/motion/${m.id}`, type: "ItemPage", name: `${m.name[L]} · ${t.title}`, description: t.metaDesc(m.name[L], m.desc[L]),
+    crumbs: [[t.title, "/motion"], [m.name[L], `/motion/${m.id}`]], mainEntity: `${SITE}/${L}/motion/${m.id}#preset`,
+    extra: [motionNode(m, L)],
+  });
+
   return (
     <section className="sec wrap">
+      <JsonLd data={ld} />
       <div className="grid">
         <div className="rail">
           <b><Link className="bar" href={`/${L}/motion`}>{t.rail}</Link></b>

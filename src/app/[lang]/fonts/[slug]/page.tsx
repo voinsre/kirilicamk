@@ -1,11 +1,13 @@
 import Link from "next/link";
-import { Suspense, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import FontSpecimen, { TrackedDownload } from "@/components/FontSpecimen";
 import ItalicGate from "@/components/ItalicGate";
 import { Comments, LikeButton, ShareButtons, StatBadge } from "@/components/engage";
 import { formatDate, getDict, isLocale, listLetters, styleLabel, type Locale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { fit, pageMeta, SITE } from "@/lib/meta";
+import { fontNode, pageGraph } from "@/lib/schema";
+import JsonLd from "@/components/JsonLd";
 import { MK_EXTRA, MK_PAIRS, SEVEN, cpShort, fileName, formatBytes, getFont, getFonts, canSet, italicTrusted, previewStyle, weightRange } from "@/lib/fonts";
 import type { FontStyle, LibraryFont } from "@/lib/catalog";
 
@@ -13,16 +15,29 @@ export async function generateStaticParams() {
   return getFonts().map((f) => ({ slug: f.slug }));
 }
 
+// One sentence that says what the font is, used for the search description and the structured data.
+function describe(font: LibraryFont, lang: Locale): string {
+  const cat = getDict(lang).cat[font.category].toLowerCase();
+  const lic = font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0";
+  const n = font.styles.length;
+  const rebuilt = font.status === "rebuilt-mk";
+  const mk = lang === "mk";
+  const from = rebuilt ? (mk ? `, преработен од ${font.originalName}` : `, rebuilt from ${font.originalName}`) : "";
+  const styles = mk
+    ? ` ${n} ${n === 1 ? "стил" : "стилови"}${font.hasMacedonianItalic ? ", курзив со македонски форми" : ""}, лиценца ${lic}.`
+    : ` ${n} ${n === 1 ? "style" : "styles"}${font.hasMacedonianItalic ? ", italics with Macedonian forms" : ""}, ${lic} licence.`;
+  const long = (mk ? `${font.name} е ${cat} фонт што правилно ја пишува македонската кирилица` : `${font.name} is a ${cat} font that writes Macedonian Cyrillic correctly`) + from + "." + styles;
+  const short = (mk ? `${font.name} е ${cat} фонт за македонска кирилица` : `${font.name} is a ${cat} font for Macedonian Cyrillic`) + from + "." + styles;
+  return fit(long.length <= 158 ? long : short, mk
+    ? ["Бесплатен за лична и комерцијална работа.", "Проверен буква по буква."]
+    : ["Free for personal and commercial work.", "Tested letter by letter."]);
+}
+
 export async function generateMetadata({ params }: PageProps<"/[lang]/fonts/[slug]">) {
   const { lang, slug } = await params;
   const font = getFont(slug);
   if (!isLocale(lang) || !font) return {};
-  const d = getDict(lang);
-  const desc =
-    lang === "mk"
-      ? `${font.name}: ${d.cat[font.category].toLowerCase()} фонт за македонска кирилица, направен од ${font.originalName}. ${font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}, бесплатно преземање.`
-      : `${font.name}: a ${d.cat[font.category].toLowerCase()} font for Macedonian Cyrillic, built from ${font.originalName}. ${font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}, free download.`;
-  return pageMeta(lang, `/fonts/${font.slug}`, font.name, desc);
+  return pageMeta(lang, `/fonts/${font.slug}`, lang === "mk" ? `${font.name}: фонт за македонска кирилица` : `${font.name}: Macedonian Cyrillic font`, describe(font, lang));
 }
 
 const SPECIMEN = "Ѕидарски пејзаж: шугав билмез со чудење џвака ќофте и кељ на туѓ цех.";
@@ -67,14 +82,12 @@ function Alphabet({ s, label }: { s: FontStyle; label: string }) {
   );
 }
 
-// The whole page depends on the slug, so it renders inside Suspense: the shared App Shell stays
-// reusable across links (Partial Prefetching) and every slug is still prerendered in full at build time.
+// Every slug is known at build time (generateStaticParams), so the page is prerendered whole and its
+// text sits in the first HTML a crawler receives. It is deliberately not wrapped in Suspense: that
+// would ship the content inside a hidden block that only JavaScript reveals, and crawlers that do
+// not run scripts (most AI agents) would read an empty page.
 export default function FontPage({ params }: PageProps<"/[lang]/fonts/[slug]">) {
-  return (
-    <Suspense fallback={<section className="sec wrap" aria-busy="true"><div className="grid"><div className="main" style={{ minHeight: "80vh" }} /></div></section>}>
-      <FontBody params={params} />
-    </Suspense>
-  );
+  return <FontBody params={params} />;
 }
 
 async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">["params"] }) {
@@ -108,8 +121,16 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
   const factWeights = (font.weights === "variable" ? d.lib.factVar : font.weights === "multiple" ? d.lib.factMulti : d.lib.factSingle)
     .replace("{a}", String(wr.min)).replace("{b}", String(wr.max));
 
+  const about = describe(font, L);
+  const ld = pageGraph({
+    lang: L, path: `/fonts/${font.slug}`, type: "ItemPage", name: font.name, description: about,
+    crumbs: [[d.nav.library, "/fonts"], [font.name, `/fonts/${font.slug}`]], mainEntity: `${SITE}/${L}/fonts/${font.slug}#font`,
+    extra: [fontNode(font, L, about, d.cat[font.category])],
+  });
+
   return (
     <section className="sec wrap">
+      <JsonLd data={ld} />
       <style>{faceRules(font)}</style>
       <div className="grid">
         <div className="rail">

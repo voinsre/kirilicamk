@@ -1,7 +1,9 @@
 import { notFound } from "next/navigation";
 import TextPage from "@/components/TextPage";
 import { getDict, isLocale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { pageMeta, SEO } from "@/lib/meta";
+import JsonLd from "@/components/JsonLd";
+import { pageGraph } from "@/lib/schema";
 
 // PLACEHOLDER address: no mailbox exists for it yet (flagged in the build report).
 const EMAIL = "hello@affluenss.com";
@@ -9,8 +11,7 @@ const EMAIL = "hello@affluenss.com";
 export async function generateMetadata({ params }: PageProps<"/[lang]/submit">) {
   const { lang } = await params;
   if (!isLocale(lang)) return {};
-  const t = getDict(lang).submit;
-  return pageMeta(lang, "/submit", t.title, t.description);
+  return pageMeta(lang, "/submit", SEO[lang].submit.title, SEO[lang].submit.description);
 }
 
 export default async function SubmitPage({ params }: PageProps<"/[lang]/submit">) {
@@ -20,8 +21,10 @@ export default async function SubmitPage({ params }: PageProps<"/[lang]/submit">
   const mk = lang === "mk";
   const subject = encodeURIComponent(mk ? "Предлог за фонт" : "Font suggestion");
   const body = encodeURIComponent(mk ? "Име на фонтот:\nВрска до изворот:\nЛиценца:\n" : "Font name:\nLink to the source:\nLicence:\n");
+  const ld = pageGraph({ lang, path: "/submit", type: "ContactPage", name: SEO[lang].submit.title, description: SEO[lang].submit.description, crumbs: [[d.submit.title, "/submit"]] });
   return (
     <TextPage rail={d.submit.title} title={mk ? "Знаеш фонт што треба да биде тука?" : "Know a font that belongs here?"}>
+      <JsonLd data={ld} />
       {mk ? (
         <>
           <p>Пиши ни кој фонт е, каде може да се преземе и под која лиценца е. Ќе го провериме со истата алатка како сите други и ќе го додадеме ако поминува, или ќе го ставиме на листата на фонтови што не поминале, со причината.</p>

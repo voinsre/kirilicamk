@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { sendEvent } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n";
 import { engageStrings, formatCount, formatDate } from "./strings";
 import { bumpComments, post, useEngageStats, visitor, type EngageKind } from "./store";
@@ -87,6 +88,7 @@ export default function Comments(props: { kind: EngageKind; id: string; lang: Lo
         bumpComments(kind, id);
         setBody("");
         setStatus({ kind: "published" });
+        sendEvent("comment_submit", { item_kind: kind, item_id: id });
       } else if (d?.ok) {
         setBody("");
         setStatus({ kind: "held" });

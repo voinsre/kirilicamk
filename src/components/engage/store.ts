@@ -4,6 +4,7 @@
 // the visitor's own likes, and the anonymous visitor id. Nothing here needs an account or a cookie;
 // the id and the like marks live in localStorage.
 import { useEffect, useSyncExternalStore } from "react";
+import { sendEvent } from "@/lib/analytics";
 
 export type EngageKind = "font" | "motion";
 export type EngageStats = { likes: number; downloads: number; comments: number };
@@ -94,6 +95,7 @@ const turn = new Map<string, number>(); // latest toggle per item, so a late ans
 export function toggleLike(kind: EngageKind, id: string) {
   const s = state[kind];
   const on = !s.liked.has(id);
+  if (on) sendEvent("like", { item_kind: kind, item_id: id });
   const key = `${kind}:${id}`;
   const mine = (turn.get(key) ?? 0) + 1;
   turn.set(key, mine);
@@ -120,6 +122,7 @@ export function toggleLike(kind: EngageKind, id: string) {
 
 /** Call from the click handler of every download link or button. Never blocks the download. */
 export function trackDownload(kind: EngageKind, id: string): void {
+  sendEvent(kind === "font" ? "font_download" : "motion_download", { item_id: id });
   if (typeof window === "undefined" || state[kind].off) return;
   try {
     // the server counts once per visitor per item per hour; do not even ask more often than that

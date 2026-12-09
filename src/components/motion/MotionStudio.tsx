@@ -6,6 +6,7 @@
 
 import { useId, useMemo, useRef, useState } from "react";
 import { trackDownload } from "@/components/engage";
+import { sendEvent } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n";
 import { motionDict } from "@/lib/motions-i18n";
 import { SPEEDS, getMotion, presetCss, type MotionFont } from "@/lib/motions";
@@ -63,7 +64,10 @@ export default function MotionStudio({ id, fonts, lang }: { id: string; fonts: M
 
   const copy = async (at: "ai" | "code") => {
     const ok = await copyText(at === "ai" ? buildPrompt(m, font, shown, speed) : code);
-    if (ok) say(at === "ai" ? t.copiedAi : t.copiedCode, { at });
+    if (ok) {
+      say(at === "ai" ? t.copiedAi : t.copiedCode, { at });
+      sendEvent(at === "ai" ? "motion_copy_ai" : "motion_copy_code", { item_id: id });
+    }
     else say(t.copyFailed, { err: true });
   };
 

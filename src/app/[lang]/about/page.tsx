@@ -2,16 +2,17 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import TextPage from "@/components/TextPage";
 import { getDict, isLocale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { pageMeta, SEO } from "@/lib/meta";
 import { getFonts } from "@/lib/fonts";
+import JsonLd from "@/components/JsonLd";
+import { pageGraph } from "@/lib/schema";
 
 // Macedonian copy on this page is new: native editor to check.
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/about">) {
   const { lang } = await params;
   if (!isLocale(lang)) return {};
-  const t = getDict(lang).about;
-  return pageMeta(lang, "/about", t.title, t.description);
+  return pageMeta(lang, "/about", SEO[lang].about.title, SEO[lang].about.description);
 }
 
 export default async function AboutPage({ params }: PageProps<"/[lang]/about">) {
@@ -20,8 +21,10 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
   const d = getDict(lang);
   const n = getFonts().length;
   const mk = lang === "mk";
+  const ld = pageGraph({ lang, path: "/about", type: "AboutPage", name: SEO[lang].about.title, description: SEO[lang].about.description, crumbs: [[d.about.title, "/about"]] });
   return (
     <TextPage rail={d.about.title} title={mk ? "Секоја буква на свое место." : "Every letter in its place."}>
+      <JsonLd data={ld} />
       {mk ? (
         <>
           <p><span lang="mk">КирилицаМК</span> е бесплатна библиотека на фонтови за македонска кирилица, наменета за графички дизајнери. Секој фонт е проверен буква по буква: дали ги има сите 31 букви, плус ѐ и ѝ, и дали печатните и курзивните облици се македонски, а не руски или бугарски.</p>

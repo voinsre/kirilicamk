@@ -2,7 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { getDict, isLocale } from "@/lib/i18n";
-import { pageMeta } from "@/lib/meta";
+import { pageMeta, SEO, SITE } from "@/lib/meta";
+import { articleNode, pageGraph } from "@/lib/schema";
+import JsonLd from "@/components/JsonLd";
 import { MK_PAIRS } from "@/lib/fonts";
 
 // All Macedonian copy on this page was written for the site (not from the prototype): native editor to check.
@@ -10,8 +12,7 @@ import { MK_PAIRS } from "@/lib/fonts";
 export async function generateMetadata({ params }: PageProps<"/[lang]/learn">) {
   const { lang } = await params;
   if (!isLocale(lang)) return {};
-  const t = getDict(lang).learn;
-  return pageMeta(lang, "/learn", t.title, t.description);
+  return pageMeta(lang, "/learn", SEO[lang].learn.title, SEO[lang].learn.description);
 }
 
 const LATIN = ["a", "b", "v", "g", "d", "gj", "e", "ž", "z", "dz", "i", "j", "k", "l", "lj", "m", "n", "nj", "o", "p", "r", "s", "t", "kj", "u", "f", "h", "c", "č", "dž", "š"];
@@ -29,9 +30,22 @@ export default async function LearnPage({ params }: PageProps<"/[lang]/learn">) 
     ["language", x("Јазикот во програмите", "The language setting in apps") as string],
     ["alphabet", x("Азбуката", "The alphabet") as string],
   ];
+  // The headings ask the question a reader (or an answer engine) would; the rail keeps the short labels.
+  const heads = [
+    x("По што се разликува македонската кирилица?", "How is Macedonian Cyrillic different?"),
+    x("Како се инсталира фонт?", "How do you install a font?"),
+    x("Како се поставува македонски јазик во програмите?", "How do you set the language to Macedonian in apps?"),
+    x("Кои се буквите на македонската азбука?", "What are the letters of the Macedonian alphabet?"),
+  ] as string[];
+  const ld = pageGraph({
+    lang, path: "/learn", name: SEO[lang].learn.title, description: SEO[lang].learn.description,
+    crumbs: [[d.nav.learn, "/learn"]], mainEntity: `${SITE}/${lang}/learn#article`,
+    extra: [articleNode(lang, "/learn", SEO[lang].learn.title, SEO[lang].learn.description, heads)],
+  });
 
   return (
     <section className="sec wrap">
+      <JsonLd data={ld} />
       <div className="grid">
         <div className="rail">
           <b>{d.nav.learn}</b>
@@ -42,7 +56,7 @@ export default async function LearnPage({ params }: PageProps<"/[lang]/learn">) 
         <div className="main">
           <h1 className="page-h1">{x("Водичи и азбука", "Guides and the alphabet")}</h1>
           <div className="prose">
-            <h2 id="different">{toc[0][1]}</h2>
+            <h2 id="different">{heads[0]}</h2>
             <p>{x(
               "Македонската азбука има 31 буква. Седум ги нема во руската кирилица: Ѓ, Ќ и Ѕ се само македонски, а Ј, Љ, Њ и Џ ги дели со српската. Се користат и ѐ и ѝ, за да се разликуваат зборови: сѐ (сè) и се, ѝ и и.",
               "The Macedonian alphabet has 31 letters. Seven are missing from Russian Cyrillic: Ѓ, Ќ and Ѕ are Macedonian only, and Ј, Љ, Њ and Џ are shared with Serbian. ѐ and ѝ are used too, to tell words apart: сѐ (everything) and се, ѝ (to her) and и (and).",
@@ -83,7 +97,7 @@ export default async function LearnPage({ params }: PageProps<"/[lang]/learn">) 
               "Italic ѓ is disputed. Some fonts draw it as г with a bar and an accent, others with the accent only. There is no single agreed standard. We follow the Macedonian form the font's designer drew, and never borrow it from Serbian.",
             )}</p>
 
-            <h2 id="install">{toc[1][1]}</h2>
+            <h2 id="install">{heads[1]}</h2>
             <h3>Windows</h3>
             <ol>
               <li>{x("Отпакувај го ZIP-от.", "Unzip the ZIP.")}</li>
@@ -102,7 +116,7 @@ export default async function LearnPage({ params }: PageProps<"/[lang]/learn">) 
               "If you already have an original with the same name installed, remove it first. Rebuilt fonts carry a new name (for example ending in \"MK\"), so they can sit next to the original.",
             )}</p>
 
-            <h2 id="language">{toc[2][1]}</h2>
+            <h2 id="language">{heads[2]}</h2>
             <p>{x(
               "Многу фонтови ги имаат македонските облици, но ги покажуваат само кога текстот е означен како македонски (јазична ознака MKD, OpenType функција locl). Фонтовите во оваа библиотека ги покажуваат македонските облици и без ознака. Сепак, означи го јазикот: тоа помага за правопис, делење зборови и за фонтови надвор од библиотеката.",
               "Many fonts carry the Macedonian shapes but show them only when the text is marked as Macedonian (language tag MKD, the OpenType locl feature). The fonts in this library show the Macedonian shapes without any tag. Still, set the language: it helps spelling, hyphenation, and fonts from outside the library.",
@@ -142,7 +156,7 @@ export default async function LearnPage({ params }: PageProps<"/[lang]/learn">) 
             )}</p>
             <p><Link href={`/${lang}/check`}>{x("Провери дали твојот фонт ги има македонските облици", "Check whether your font has the Macedonian forms")}</Link></p>
 
-            <h2 id="alphabet">{toc[3][1]}</h2>
+            <h2 id="alphabet">{heads[3]}</h2>
             <p>{x(
               "31 буква, печатни и курзивни. Курзивот е Noto Serif Display Italic со јазична ознака mk; со црвено се буквите чиј курзивен облик се разликува од рускиот.",
               "31 letters, print and italic. The italic is Noto Serif Display Italic tagged mk; red marks the letters whose italic form differs from the Russian one.",

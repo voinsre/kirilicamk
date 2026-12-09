@@ -7,6 +7,7 @@ Macedonian uses 31 letters. Seven of them (Ѓ, Ќ, Ѕ, Љ, Њ, Џ, Ј) are missi
 ## Machine-readable data
 
 - [Font and motion catalog (JSON)](https://kirilicamk.com/api/catalog): every font with its name, original name, category, licence, page URLs, zip download URL and the URL of each font file, plus every motion preset with its name, description and page URLs. Start here instead of scraping pages.
+- [Full reference (plain text)](https://kirilicamk.com/llms-full.txt): everything in one file: the rules for correct Macedonian Cyrillic, every font with its licence and download link, the fonts that failed and why, and every motion preset.
 - [Sitemap](https://kirilicamk.com/sitemap.xml): every page in both languages.
 
 ## Font library

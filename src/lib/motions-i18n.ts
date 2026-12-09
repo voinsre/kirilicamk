@@ -2,6 +2,7 @@
 // Preset names and descriptions live with the presets in motions.ts.
 
 import type { Locale } from "./i18n";
+import { fit } from "./meta";
 import type { Motion, MotionCategory } from "./motions";
 
 const mk = {
@@ -66,8 +67,8 @@ const mk = {
   next: "Следен",
   allPresets: "Сите пресети",
   teaser: "Сите {n} пресети",
-  metaDesc: (name: string, desc: string, font: string) =>
-    `${name}: пресет за кинетичка типографија, сложен на македонски со ${font}. ${desc} Копирај го кодот, промпт за ВИ или преземи зип. Бесплатно.`,
+  metaDesc: (name: string, desc: string) =>
+    fit(`${name}: ${desc}`, ["Пресет за кинетичка типографија на македонски.", "Копирај го кодот или преземи зип.", "Бесплатно."]),
 };
 
 const en: typeof mk = {
@@ -132,8 +133,8 @@ const en: typeof mk = {
   next: "Next",
   allPresets: "All presets",
   teaser: "All {n} presets",
-  metaDesc: (name: string, desc: string, font: string) =>
-    `${name}: a kinetic type preset set in Macedonian with ${font}. ${desc} Copy the code, a prompt for AI, or download a zip. Free.`,
+  metaDesc: (name: string, desc: string) =>
+    fit(`${name}: ${desc}`, ["A kinetic type preset set in Macedonian.", "Copy the code or download a zip.", "Free."]),
 };
 
 export type MotionDict = typeof mk;

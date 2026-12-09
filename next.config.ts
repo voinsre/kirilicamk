@@ -11,9 +11,13 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/fonts/:path*", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }] }];
   },
-  // Macedonian is the default language.
+  // www to the bare domain; Macedonian is the default language.
   async redirects() {
-    return [{ source: "/", destination: "/mk", permanent: false }];
+    return [
+      // One address for the site: www goes to the bare domain, path kept.
+      { source: "/:path*", has: [{ type: "host", value: "www.kirilicamk.com" }], destination: "https://kirilicamk.com/:path*", permanent: true },
+      { source: "/", destination: "/mk", permanent: false },
+    ];
   },
 };
 
