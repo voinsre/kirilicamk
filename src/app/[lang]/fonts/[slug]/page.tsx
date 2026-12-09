@@ -37,7 +37,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/fonts/[slu
   const { lang, slug } = await params;
   const font = getFont(slug);
   if (!isLocale(lang) || !font) return {};
-  return pageMeta(lang, `/fonts/${font.slug}`, lang === "mk" ? `${font.name}: фонт за македонска кирилица` : `${font.name}: Macedonian Cyrillic font`, describe(font, lang));
+  return pageMeta(lang, `/fonts/${font.slug}`, lang === "mk" ? `${font.name}: фонт за македонска кирилица` : `${font.name}: Macedonian Cyrillic font`, describe(font, lang), {
+    // its own share image: the family name and the seven Macedonian letters set in the font (scripts/make-font-og.mjs)
+    image: { url: `/og/fonts/${font.slug}.png`, alt: lang === "mk" ? `${font.name}, фонт за македонска кирилица` : `${font.name}, a font for Macedonian Cyrillic` },
+  });
 }
 
 const SPECIMEN = "Ѕидарски пејзаж: шугав билмез со чудење џвака ќофте и кељ на туѓ цех.";

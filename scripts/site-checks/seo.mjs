@@ -4,6 +4,7 @@ const base = (process.argv[2] && !process.argv[2].startsWith("--") ? process.arg
 const verbose = process.argv.includes("--all");
 const SITE = "https://kirilicamk.com";
 const xml = await (await fetch(base + "/sitemap.xml")).text();
+const imageOk = new Map();
 const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, base));
 const pick = (html, re) => (html.match(re) || [])[1];
 const dec = (s) => (s || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
@@ -29,6 +30,14 @@ for (const u of urls) {
   if (canon !== want) p.push(`canonical ${canon}`);
   if (hreflang < 3) p.push(`hreflang ${hreflang}`);
   if (!og || !og.startsWith("https://")) p.push("og:image");
+  else {
+    // the image must exist, and a font page must carry its own
+    const src = og.replace(SITE, base);
+    if (!imageOk.has(src)) { const r = await fetch(src, { method: "HEAD" }); imageOk.set(src, r.status === 200 && (r.headers.get("content-type") || "").startsWith("image/")); }
+    if (!imageOk.get(src)) p.push("og:image does not load");
+    const slug = (u.match(/\/fonts\/([^/]+)$/) || [])[1];
+    if (slug && slug !== "failed" && !og.endsWith(`/og/fonts/${slug}.png`)) p.push("og:image is not this font");
+  }
   if (!ldOk) p.push(lds.length ? "ld+json invalid" : "no ld+json");
   if (/[—]/.test(title + desc)) p.push("em dash");
   if (titles.has(title)) p.push("dup title with " + titles.get(title)); else titles.set(title, u);

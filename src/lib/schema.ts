@@ -88,6 +88,7 @@ export function fontNode(font: LibraryFont, lang: Locale, description: string, c
     description,
     url,
     genre: category,
+    image: `${SITE}/og/fonts/${font.slug}.png`,
     keywords: lang === "mk" ? "фонт, македонска кирилица, кирилица, слободна лиценца" : "font, typeface, Macedonian Cyrillic, Cyrillic, open licence",
     inLanguage: "mk",
     isAccessibleForFree: true,

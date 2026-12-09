@@ -100,12 +100,13 @@ export function fit(base: string, tails: string[], max = 158): string {
 
 /** Title, description, canonical, hreflang alternates and Open Graph for one page.
  *  `path` is the part after the locale, e.g. "/fonts" or "" for the home page. */
-export function pageMeta(lang: Locale, path: string, title: string, description: string, opts: { absoluteTitle?: boolean } = {}): Metadata {
+export function pageMeta(lang: Locale, path: string, title: string, description: string, opts: { absoluteTitle?: boolean; image?: { url: string; alt: string } } = {}): Metadata {
   const languages: Record<string, string> = {};
   for (const l of locales) languages[l] = `/${l}${path}`;
   languages["x-default"] = `/mk${path}`;
   const branded = `${title} · ${SITE_NAME}`;
   // A title that would run past what a search result shows keeps the keyword and drops the brand.
+  const image = opts.image ?? { url: "/og.png", alt: SITE_NAME };
   const full = opts.absoluteTitle || branded.length > 60 ? title : branded;
   return {
     title: { absolute: full },
@@ -119,8 +120,8 @@ export function pageMeta(lang: Locale, path: string, title: string, description:
       url: `/${lang}${path}`,
       title: full,
       description,
-      images: [{ url: "/og.png", width: 1200, height: 630, alt: SITE_NAME }],
+      images: [{ url: image.url, width: 1200, height: 630, alt: image.alt }],
     },
-    twitter: { card: "summary_large_image", title: full, description, images: ["/og.png"] },
+    twitter: { card: "summary_large_image", title: full, description, images: [image.url] },
   };
 }
