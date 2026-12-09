@@ -1,0 +1,130 @@
+{
+  "families": {
+    "IBM Plex Mono": {
+      "name": "KMK Mono 1",
+      "slug": "kmk-mono-1",
+      "category": "monospace",
+      "reservedFontNames": [
+        "Plex"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "IBM Plex Serif": {
+      "name": "KMK Serif 1",
+      "slug": "kmk-serif-1",
+      "category": "serif",
+      "reservedFontNames": [
+        "Plex"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Lora": {
+      "name": "KMK Serif 2",
+      "slug": "kmk-serif-2",
+      "category": "serif",
+      "reservedFontNames": [
+        "Lora"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Merriweather": {
+      "name": "KMK Serif 3",
+      "slug": "kmk-serif-3",
+      "category": "serif",
+      "reservedFontNames": [
+        "Merriweather"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Oranienbaum": {
+      "name": "KMK Serif 4",
+      "slug": "kmk-serif-4",
+      "category": "serif",
+      "reservedFontNames": [
+        "Oranienbaum"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Playfair Display": {
+      "name": "KMK Serif 5",
+      "slug": "kmk-serif-5",
+      "category": "serif",
+      "reservedFontNames": [
+        "Playfair Display"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "PT Mono": {
+      "name": "KMK Mono 2",
+      "slug": "kmk-mono-2",
+      "category": "monospace",
+      "reservedFontNames": [
+        "PT Sans",
+        "PT Serif",
+        "PT Mono",
+        "ParaType"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "PT Sans": {
+      "name": "KMK Sans 1",
+      "slug": "kmk-sans-1",
+      "category": "sans-serif",
+      "reservedFontNames": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "PT Serif": {
+      "name": "KMK Serif 6",
+      "slug": "kmk-serif-6",
+      "category": "serif",
+      "reservedFontNames": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Raleway": {
+      "name": "KMK Sans 2",
+      "slug": "kmk-sans-2",
+      "category": "sans-serif",
+      "reservedFontNames": [
+        "Raleway"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Ruslan Display": {
+      "name": "KMK Display 1",
+      "slug": "kmk-display-1",
+      "category": "display",
+      "reservedFontNames": [
+        "Ruslan",
+        "Ruslan Display"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Russo One": {
+      "name": "KMK Sans 3",
+      "slug": "kmk-sans-3",
+      "category": "sans-serif",
+      "reservedFontNames": [
+        "Russo"
+      ],
+      "assigned": "2026-12-09"
+    },
+    "Source Serif 4": {
+      "name": "KMK Serif 7",
+      "slug": "kmk-serif-7",
+      "category": "serif",
+      "reservedFontNames": [
+        "Source"
+      ],
+      "assigned": "2026-12-09"
+    }
+  },
+  "_about": "Stable public names for modified fonts whose originals reserve their name (owner decision, 2026-12-09: \"KMK <Category> <n>\"). Never renumber: a new family gets the next free number in its category."
+}

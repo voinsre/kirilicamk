@@ -1,0 +1,127 @@
+{
+  "_about": "Reviewed verdicts for the reconstruction tier (tier 4). A reconstructed font goes into the library only if its family is listed here as 'pass' or 'pass with notes' AND the fixer's output reports library.eligible true. Judged on screen contact sheets (out/recon/) on 2026-12-09 by the engine's author, not by a type designer or a native reader. 'notes' is plain text suitable for a font page.",
+  "reviewedWith": "mkfont-prototype 0.1, configVersion 6 (italic д: g-like in cursive italics, printed in slanted uprights; italic ѓ: barred г plus acute in every cursive italic, accent clear of the bar at every master)",
+  "families": {
+    "Fira Sans": {
+      "verdict": "pass",
+      "styles": "Italic, Bold Italic",
+      "reconstructed": "гптѓбд"
+    },
+    "PT Sans": {
+      "verdict": "pass",
+      "styles": "Italic, Bold Italic",
+      "reconstructed": "гптѓд"
+    },
+    "Exo 2": {
+      "verdict": "pass",
+      "styles": "Italic (variable)",
+      "reconstructed": "гптѓд"
+    },
+    "Literata": {
+      "verdict": "pass",
+      "styles": "Italic (variable, optical size and weight)",
+      "reconstructed": "гптѓд"
+    },
+    "Old Standard TT": {
+      "verdict": "pass",
+      "styles": "Italic",
+      "reconstructed": "гптѓд"
+    },
+    "PT Serif": {
+      "verdict": "pass with notes",
+      "styles": "Italic, Bold Italic",
+      "reconstructed": "гптѓд",
+      "notes": "д is composed from the font's own q (bowl and stem) and the tail of its j, because the font's only g is the two-storey form."
+    },
+    "IBM Plex Serif": {
+      "verdict": "pass with notes",
+      "styles": "Italic, Bold Italic",
+      "reconstructed": "гптѓд",
+      "notes": "д is composed from the font's own q (bowl and stem) and the tail of its j, because the font's only g is the two-storey form."
+    },
+    "Playfair Display": {
+      "verdict": "pass with notes",
+      "styles": "Italic (variable)",
+      "reconstructed": "гптѓд",
+      "notes": "д is composed from the font's own q and the tail of its j. The bar on г п т is a hairline, as thin as the font's own macron: right at display sizes, faint in small text."
+    },
+    "EB Garamond": {
+      "verdict": "pass with notes",
+      "styles": "Italic (variable)",
+      "reconstructed": "гптѓд",
+      "notes": "д is composed from the font's own q and the tail of its j. The font's macron is tapered; the drawn bar is a plain bar of the same weight."
+    },
+    "Sofia Sans": {
+      "verdict": "pass with notes",
+      "styles": "upright and Italic (variable)",
+      "reconstructed": "гптѓб (italic only)",
+      "notes": "The font's own traditional letterforms were made the default in place of its Bulgarian ones. In the italic, г п т ѓ were drawn and б uses the font's delta; д is the designer's own."
+    },
+    "Philosopher": {
+      "verdict": "pass with notes",
+      "styles": "Italic",
+      "reconstructed": "гптѓд",
+      "notes": "The font has no Latin letters with a macron, so the bar follows its combining macron: square ends, not slanted."
+    },
+    "Raleway": {
+      "verdict": "pass with notes",
+      "styles": "Italic (variable)",
+      "reconstructed": "тѓ",
+      "notes": "г п б д are the designer's own forms, made the default. т was drawn, with a bar matched to the designer's own barred п, and ѓ was rebuilt on the designer's г because the accent of the font's own ѓ is too close to the bar in the Black weight."
+    },
+    "IBM Plex Mono": {
+      "verdict": "pass with notes",
+      "styles": "Italic, Bold Italic",
+      "reconstructed": "гптѓд",
+      "notes": "Fixed width is kept. The barred г is built on the mono dotless i, which has a flag and a slab foot."
+    }
+  },
+  "gjeBuiltByDefaultFix": {
+    "_about": "Not reconstruction-tier fonts: these pass with the default fix, which composes a barred ѓ from the font's own barred г and its own acute, with the accent clear of the bar. The change log lists ѓ under 'reconstructed'. Accent placement was checked by eye (out/recon/gje-1.png to gje-3.png, and gje-zoom-1.png, gje-zoom-2.png at 260 px).",
+    "ownGjeWasUnbarred": [
+      "Spectral",
+      "Vollkorn",
+      "Merriweather",
+      "Source Serif 4"
+    ],
+    "ownGjeHadAccentOnTheBar": [
+      "Cormorant",
+      "Alegreya",
+      "Noto Sans",
+      "Lora"
+    ],
+    "ownGjeTooCloseAtHeaviestMastersOnly": [
+      "Noto Serif",
+      "Open Sans",
+      "Raleway (with reconstruct)"
+    ],
+    "ownBarredGjeKept": [
+      "Noto Serif Display"
+    ],
+    "localTestOnly": [
+      "Cambria",
+      "Calibri",
+      "Segoe UI",
+      "Sitka"
+    ],
+    "note": "For a font page: ѓ was composed by КирилицаМК from the font's own barred г and its own acute accent."
+  },
+  "localTestOnly": {
+    "Times New Roman": {
+      "verdict": "pass",
+      "reconstructed": "гптѓд",
+      "why": "Windows system font: used to test, never redistributed"
+    },
+    "Georgia": {
+      "verdict": "pass",
+      "reconstructed": "гптѓд",
+      "why": "Windows system font: used to test, never redistributed"
+    }
+  },
+  "notFixable": {
+    "IBM Plex Sans, Rubik, JetBrains Mono (italics)": "printed italics whose д is the round form, with no printed д in the file",
+    "Comfortaa": "upright with Bulgarian-style default п т and no traditional forms in the font",
+    "Lobster, Caveat and other script faces": "cursive default г п т in a font that is not an italic; reconstruction is not attempted on script faces"
+  },
+  "notReviewed": "Any family not listed. Render its contact sheet (npm run contact, and node test/gje-sheet.mjs for ѓ) and judge it before publishing."
+}

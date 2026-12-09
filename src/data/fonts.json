@@ -1,0 +1,4451 @@
+{
+  "generatedAt": "2026-12-09T17:37:33.650Z",
+  "fonts": [
+    {
+      "slug": "alegreya-kmk",
+      "name": "Alegreya KMK",
+      "originalName": "Alegreya",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/alegreya-kmk/OFL.txt",
+      "copyright": "Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/alegreya",
+        "url": "https://github.com/google/fonts/tree/main/ofl/alegreya"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/alegreya-kmk/AlegreyaKMK-Variable.ttf",
+          "webFile": "/fonts/alegreya-kmk/AlegreyaKMK-Variable.woff2",
+          "cssFamily": "kmk-alegreya-kmk-regular",
+          "bytes": 425348,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Alegreya KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/alegreya-kmk/AlegreyaKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/alegreya-kmk/AlegreyaKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-alegreya-kmk-italic",
+          "bytes": 430388,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Alegreya KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/alegreya-kmk/alegreya-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "alice",
+      "name": "Alice",
+      "originalName": "Alice",
+      "category": "serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/alice/OFL.txt",
+      "copyright": "Copyright 2011 The Alice Project Authors (https://github.com/cyrealtype/Alice)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/alice",
+        "url": "https://github.com/google/fonts/tree/main/ofl/alice"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/alice/Alice-Regular.ttf",
+          "webFile": "/fonts/alice/Alice-Regular.woff2",
+          "cssFamily": "kmk-alice-regular",
+          "bytes": 129200,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/alice/alice.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "cormorant-kmk",
+      "name": "Cormorant KMK",
+      "originalName": "Cormorant",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/cormorant-kmk/OFL.txt",
+      "copyright": "Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/cormorant",
+        "url": "https://github.com/google/fonts/tree/main/ofl/cormorant"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 700,
+              "default": 300
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/cormorant-kmk/CormorantKMK-Variable.ttf",
+          "webFile": "/fonts/cormorant-kmk/CormorantKMK-Variable.woff2",
+          "cssFamily": "kmk-cormorant-kmk-regular",
+          "bytes": 572976,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Cormorant KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 700,
+              "default": 300
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/cormorant-kmk/CormorantKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/cormorant-kmk/CormorantKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-cormorant-kmk-italic",
+          "bytes": 350316,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Cormorant KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/cormorant-kmk/cormorant-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "eb-garamond-kmk",
+      "name": "EB Garamond KMK",
+      "originalName": "EB Garamond",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/eb-garamond-kmk/OFL.txt",
+      "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ebgaramond",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ebgaramond"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 800,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/eb-garamond-kmk/EBGaramondKMK-Variable.ttf",
+          "webFile": "/fonts/eb-garamond-kmk/EBGaramondKMK-Variable.woff2",
+          "cssFamily": "kmk-eb-garamond-kmk-regular",
+          "bytes": 851312,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"EB Garamond KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 800,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/eb-garamond-kmk/EBGaramondKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/eb-garamond-kmk/EBGaramondKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-eb-garamond-kmk-italic",
+          "bytes": 763552,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "д is composed from the font's own q and the tail of its j. The font's macron is tapered; the drawn bar is a plain bar of the same weight.",
+            "Family renamed to \"EB Garamond KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/eb-garamond-kmk/eb-garamond-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-1",
+      "name": "KMK Serif 1",
+      "originalName": "IBM Plex Serif",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-1/OFL.txt",
+      "copyright": "Copyright 2020 IBM Corp. All rights reserved.",
+      "reservedFontNames": [
+        "Plex"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ibmplexserif",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ibmplexserif"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-1/KMKSerif1-Regular.ttf",
+          "webFile": "/fonts/kmk-serif-1/KMKSerif1-Regular.woff2",
+          "cssFamily": "kmk-kmk-serif-1-regular",
+          "bytes": 161856,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Serif 1\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-serif-1/KMKSerif1-Bold.ttf",
+          "webFile": "/fonts/kmk-serif-1/KMKSerif1-Bold.woff2",
+          "cssFamily": "kmk-kmk-serif-1-bold",
+          "bytes": 162644,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Serif 1\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-1/KMKSerif1-Italic.ttf",
+          "webFile": "/fonts/kmk-serif-1/KMKSerif1-Italic.woff2",
+          "cssFamily": "kmk-kmk-serif-1-italic",
+          "bytes": 172104,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "д is composed from the font's own q (bowl and stem) and the tail of its j, because the font's only g is the two-storey form.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"KMK Serif 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-serif-1/KMKSerif1-BoldItalic.ttf",
+          "webFile": "/fonts/kmk-serif-1/KMKSerif1-BoldItalic.woff2",
+          "cssFamily": "kmk-kmk-serif-1-bold-italic",
+          "bytes": 171948,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "д is composed from the font's own q (bowl and stem) and the tail of its j, because the font's only g is the two-storey form.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"KMK Serif 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Extra Light, Extra Light Italic, Light, Light Italic, Medium, Medium Italic, Semi Bold, Semi Bold Italic, Thin, Thin Italic",
+          "reason": "Not included yet: for families published as separate weight files the library offers Regular, Bold, Italic and Bold Italic.",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/kmk-serif-1/kmk-serif-1.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-2",
+      "name": "KMK Serif 2",
+      "originalName": "Lora",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-2/OFL.txt",
+      "copyright": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".",
+      "reservedFontNames": [
+        "Lora"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/lora",
+        "url": "https://github.com/google/fonts/tree/main/ofl/lora"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 700,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-2/KMKSerif2-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-2/KMKSerif2-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-2-regular",
+          "bytes": 212312,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Serif 2\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 700,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-2/KMKSerif2-Italic-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-2/KMKSerif2-Italic-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-2-italic",
+          "bytes": 221536,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"KMK Serif 2\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-serif-2/kmk-serif-2.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-3",
+      "name": "KMK Serif 3",
+      "originalName": "Merriweather",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-3/OFL.txt",
+      "copyright": "Copyright 2024 The Merriweather Project Authors (https://github.com/EbenSorkin/Merriweather4) with Reserved Font Name \"Merriweather\".",
+      "reservedFontNames": [
+        "Merriweather"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/merriweather",
+        "url": "https://github.com/google/fonts/tree/main/ofl/merriweather"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 900,
+              "default": 300
+            },
+            {
+              "tag": "wdth",
+              "min": 87,
+              "max": 112,
+              "default": 100
+            },
+            {
+              "tag": "opsz",
+              "min": 18,
+              "max": 144,
+              "default": 18
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/kmk-serif-3/KMKSerif3-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-3/KMKSerif3-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-3-regular",
+          "bytes": 4628164,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Serif 3\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 900,
+              "default": 300
+            },
+            {
+              "tag": "wdth",
+              "min": 87,
+              "max": 112,
+              "default": 100
+            },
+            {
+              "tag": "opsz",
+              "min": 18,
+              "max": 144,
+              "default": 18
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/kmk-serif-3/KMKSerif3-Italic-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-3/KMKSerif3-Italic-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-3-italic",
+          "bytes": 4591504,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"KMK Serif 3\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-serif-3/kmk-serif-3.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-4",
+      "name": "KMK Serif 4",
+      "originalName": "Oranienbaum",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-4/OFL.txt",
+      "copyright": "Copyright (c) 2012, Oleg Pospelov (oleg@pospelov.com), Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Oranienbaum'",
+      "reservedFontNames": [
+        "Oranienbaum"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/oranienbaum",
+        "url": "https://github.com/google/fonts/tree/main/ofl/oranienbaum"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-4/KMKSerif4-Regular.ttf",
+          "webFile": "/fonts/kmk-serif-4/KMKSerif4-Regular.woff2",
+          "cssFamily": "kmk-kmk-serif-4-regular",
+          "bytes": 141316,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Serif 4\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-serif-4/kmk-serif-4.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-5",
+      "name": "KMK Serif 5",
+      "originalName": "Playfair Display",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-5/OFL.txt",
+      "copyright": "Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name \"Playfair Display\".",
+      "reservedFontNames": [
+        "Playfair Display"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/playfairdisplay",
+        "url": "https://github.com/google/fonts/tree/main/ofl/playfairdisplay"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-5/KMKSerif5-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-5/KMKSerif5-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-5-regular",
+          "bytes": 300712,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Serif 5\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-5/KMKSerif5-Italic-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-5/KMKSerif5-Italic-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-5-italic",
+          "bytes": 283068,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "д is composed from the font's own q and the tail of its j. The bar on г п т is a hairline, as thin as the font's own macron: right at display sizes, faint in small text.",
+            "Family renamed to \"KMK Serif 5\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-serif-5/kmk-serif-5.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-6",
+      "name": "KMK Serif 6",
+      "originalName": "PT Serif",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-6/OFL.txt",
+      "copyright": "Copyright © 2010 ParaType Ltd. All rights reserved.",
+      "reservedFontNames": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ptserif",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ptserif"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-6/KMKSerif6-Web-Regular.ttf",
+          "webFile": "/fonts/kmk-serif-6/KMKSerif6-Web-Regular.woff2",
+          "cssFamily": "kmk-kmk-serif-6-regular",
+          "bytes": 318504,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Serif 6\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-serif-6/KMKSerif6-Web-Bold.ttf",
+          "webFile": "/fonts/kmk-serif-6/KMKSerif6-Web-Bold.woff2",
+          "cssFamily": "kmk-kmk-serif-6-bold",
+          "bytes": 299892,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Serif 6\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-6/KMKSerif6-Web-Italic.ttf",
+          "webFile": "/fonts/kmk-serif-6/KMKSerif6-Web-Italic.woff2",
+          "cssFamily": "kmk-kmk-serif-6-italic",
+          "bytes": 336520,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "д is composed from the font's own q (bowl and stem) and the tail of its j, because the font's only g is the two-storey form.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Serif 6\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-serif-6/KMKSerif6-Web-BoldItalic.ttf",
+          "webFile": "/fonts/kmk-serif-6/KMKSerif6-Web-BoldItalic.woff2",
+          "cssFamily": "kmk-kmk-serif-6-bold-italic",
+          "bytes": 298020,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "д is composed from the font's own q (bowl and stem) and the tail of its j, because the font's only g is the two-storey form.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Serif 6\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-serif-6/kmk-serif-6.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-serif-7",
+      "name": "KMK Serif 7",
+      "originalName": "Source Serif 4",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-serif-7/OFL.txt",
+      "copyright": "© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+      "reservedFontNames": [
+        "Source"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/sourceserif4",
+        "url": "https://github.com/google/fonts/tree/main/ofl/sourceserif4"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "opsz",
+              "min": 8,
+              "max": 60,
+              "default": 20
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-7/KMKSerif7-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-7/KMKSerif7-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-7-regular",
+          "bytes": 1208172,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Serif 7\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "opsz",
+              "min": 8,
+              "max": 60,
+              "default": 20
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/kmk-serif-7/KMKSerif7-Italic-Variable.ttf",
+          "webFile": "/fonts/kmk-serif-7/KMKSerif7-Italic-Variable.woff2",
+          "cssFamily": "kmk-kmk-serif-7-italic",
+          "bytes": 846220,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"KMK Serif 7\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-serif-7/kmk-serif-7.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kurale",
+      "name": "Kurale",
+      "originalName": "Kurale",
+      "category": "serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kurale/OFL.txt",
+      "copyright": "Copyright 2013 The Kurale Project Authors (edu@tipo.net.ar)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/kurale",
+        "url": "https://github.com/google/fonts/tree/main/ofl/kurale"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kurale/Kurale-Regular.ttf",
+          "webFile": "/fonts/kurale/Kurale-Regular.woff2",
+          "cssFamily": "kmk-kurale-regular",
+          "bytes": 265304,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kurale/kurale.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "literata-kmk",
+      "name": "Literata KMK",
+      "originalName": "Literata",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/literata-kmk/OFL.txt",
+      "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/literata",
+        "url": "https://github.com/google/fonts/tree/main/ofl/literata"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "opsz",
+              "min": 7,
+              "max": 72,
+              "default": 12
+            },
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/literata-kmk/LiterataKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/literata-kmk/LiterataKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-literata-kmk-italic",
+          "bytes": 909064,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, Ѐ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Literata KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Regular",
+          "reason": "Missing ѐ",
+          "reasonCode": "missing-letters"
+        }
+      ],
+      "zipFile": "/fonts/literata-kmk/literata-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "noto-serif-kmk",
+      "name": "Noto Serif KMK",
+      "originalName": "Noto Serif",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/noto-serif-kmk/OFL.txt",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/notoserif",
+        "url": "https://github.com/google/fonts/tree/main/ofl/notoserif"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-serif-kmk/NotoSerifKMK-Variable.ttf",
+          "webFile": "/fonts/noto-serif-kmk/NotoSerifKMK-Variable.woff2",
+          "cssFamily": "kmk-noto-serif-kmk-regular",
+          "bytes": 1887324,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Noto Serif KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-serif-kmk/NotoSerifKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/noto-serif-kmk/NotoSerifKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-noto-serif-kmk-italic",
+          "bytes": 2449444,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Noto Serif KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/noto-serif-kmk/noto-serif-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "old-standard-tt-kmk",
+      "name": "Old Standard TT KMK",
+      "originalName": "Old Standard TT",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/old-standard-tt-kmk/OFL.txt",
+      "copyright": "Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/oldstandardtt",
+        "url": "https://github.com/google/fonts/tree/main/ofl/oldstandardtt"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Regular.ttf",
+          "webFile": "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Regular.woff2",
+          "cssFamily": "kmk-old-standard-tt-kmk-regular",
+          "bytes": 247884,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Old Standard TT KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Bold.ttf",
+          "webFile": "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Bold.woff2",
+          "cssFamily": "kmk-old-standard-tt-kmk-bold",
+          "bytes": 265304,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Old Standard TT KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Italic.ttf",
+          "webFile": "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Italic.woff2",
+          "cssFamily": "kmk-old-standard-tt-kmk-italic",
+          "bytes": 270224,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Family renamed to \"Old Standard TT KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/old-standard-tt-kmk/old-standard-tt-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "spectral-kmk",
+      "name": "Spectral KMK",
+      "originalName": "Spectral",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/spectral-kmk/OFL.txt",
+      "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/spectral",
+        "url": "https://github.com/google/fonts/tree/main/ofl/spectral"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/spectral-kmk/SpectralKMK-Regular.ttf",
+          "webFile": "/fonts/spectral-kmk/SpectralKMK-Regular.woff2",
+          "cssFamily": "kmk-spectral-kmk-regular",
+          "bytes": 259920,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Spectral KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/spectral-kmk/SpectralKMK-Bold.ttf",
+          "webFile": "/fonts/spectral-kmk/SpectralKMK-Bold.woff2",
+          "cssFamily": "kmk-spectral-kmk-bold",
+          "bytes": 272044,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Spectral KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/spectral-kmk/SpectralKMK-Italic.ttf",
+          "webFile": "/fonts/spectral-kmk/SpectralKMK-Italic.woff2",
+          "cssFamily": "kmk-spectral-kmk-italic",
+          "bytes": 269612,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Spectral KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/spectral-kmk/SpectralKMK-BoldItalic.ttf",
+          "webFile": "/fonts/spectral-kmk/SpectralKMK-BoldItalic.woff2",
+          "cssFamily": "kmk-spectral-kmk-bold-italic",
+          "bytes": 283504,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Spectral KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Extra Bold, Extra Bold Italic, Extra Light, Extra Light Italic, Light, Light Italic, Medium, Medium Italic, Semi Bold, Semi Bold Italic",
+          "reason": "Not included yet: for families published as separate weight files the library offers Regular, Bold, Italic and Bold Italic.",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/spectral-kmk/spectral-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "vollkorn-kmk",
+      "name": "Vollkorn KMK",
+      "originalName": "Vollkorn",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/vollkorn-kmk/OFL.txt",
+      "copyright": "Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/vollkorn",
+        "url": "https://github.com/google/fonts/tree/main/ofl/vollkorn"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/vollkorn-kmk/VollkornKMK-Variable.ttf",
+          "webFile": "/fonts/vollkorn-kmk/VollkornKMK-Variable.woff2",
+          "cssFamily": "kmk-vollkorn-kmk-regular",
+          "bytes": 577924,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Vollkorn KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/vollkorn-kmk/VollkornKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/vollkorn-kmk/VollkornKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-vollkorn-kmk-italic",
+          "bytes": 441676,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"Vollkorn KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/vollkorn-kmk/vollkorn-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "commissioner",
+      "name": "Commissioner",
+      "originalName": "Commissioner",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/commissioner/OFL.txt",
+      "copyright": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/commissioner",
+        "url": "https://github.com/google/fonts/tree/main/ofl/commissioner"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 100
+            },
+            {
+              "tag": "slnt",
+              "min": -12,
+              "max": 0,
+              "default": 0
+            },
+            {
+              "tag": "FLAR",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            },
+            {
+              "tag": "VOLM",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            }
+          ],
+          "weight": 100,
+          "file": "/fonts/commissioner/Commissioner-Variable.ttf",
+          "webFile": "/fonts/commissioner/Commissioner-Variable.woff2",
+          "cssFamily": "kmk-commissioner-regular",
+          "bytes": 728952,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/commissioner/commissioner.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "exo-2-kmk",
+      "name": "Exo 2 KMK",
+      "originalName": "Exo 2",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/exo-2-kmk/OFL.txt",
+      "copyright": "Copyright 2013 The Exo 2 Project Authors (https://github.com/googlefonts/Exo-2.0)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/exo2",
+        "url": "https://github.com/google/fonts/tree/main/ofl/exo2"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/exo-2-kmk/Exo2KMK-Variable.ttf",
+          "webFile": "/fonts/exo-2-kmk/Exo2KMK-Variable.woff2",
+          "cssFamily": "kmk-exo-2-kmk-regular",
+          "bytes": 304028,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Exo 2 KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/exo-2-kmk/Exo2KMK-Italic-Variable.ttf",
+          "webFile": "/fonts/exo-2-kmk/Exo2KMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-exo-2-kmk-italic",
+          "bytes": 310856,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Family renamed to \"Exo 2 KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/exo-2-kmk/exo-2-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "fira-sans-kmk",
+      "name": "Fira Sans KMK",
+      "originalName": "Fira Sans",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/fira-sans-kmk/OFL.txt",
+      "copyright": "Digitized data copyright 2012-2016, The Mozilla Foundation and Telefonica S.A.",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/firasans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/firasans"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/fira-sans-kmk/FiraSansKMK-Regular.ttf",
+          "webFile": "/fonts/fira-sans-kmk/FiraSansKMK-Regular.woff2",
+          "cssFamily": "kmk-fira-sans-kmk-regular",
+          "bytes": 451744,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Fira Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/fira-sans-kmk/FiraSansKMK-Bold.ttf",
+          "webFile": "/fonts/fira-sans-kmk/FiraSansKMK-Bold.woff2",
+          "cssFamily": "kmk-fira-sans-kmk-bold",
+          "bytes": 484540,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Fira Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/fira-sans-kmk/FiraSansKMK-Italic.ttf",
+          "webFile": "/fonts/fira-sans-kmk/FiraSansKMK-Italic.woff2",
+          "cssFamily": "kmk-fira-sans-kmk-italic",
+          "bytes": 461696,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ, б and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"Fira Sans KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "б",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/fira-sans-kmk/FiraSansKMK-BoldItalic.ttf",
+          "webFile": "/fonts/fira-sans-kmk/FiraSansKMK-BoldItalic.woff2",
+          "cssFamily": "kmk-fira-sans-kmk-bold-italic",
+          "bytes": 496376,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ, б and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"Fira Sans KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "б",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Black, Black Italic, Extra Bold, Extra Bold Italic, Extra Light, Extra Light Italic, Light, Light Italic, Medium, Medium Italic, Semi Bold, Semi Bold Italic, Thin, Thin Italic",
+          "reason": "Not included yet: for families published as separate weight files the library offers Regular, Bold, Italic and Bold Italic.",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/fira-sans-kmk/fira-sans-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "geologica",
+      "name": "Geologica",
+      "originalName": "Geologica",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/geologica/OFL.txt",
+      "copyright": "Copyright 2020 The Geologica Project Authors (https://github.com/googlefonts/geologica)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/geologica",
+        "url": "https://github.com/google/fonts/tree/main/ofl/geologica"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 100
+            },
+            {
+              "tag": "CRSV",
+              "min": 0,
+              "max": 1,
+              "default": 0
+            },
+            {
+              "tag": "SHRP",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            },
+            {
+              "tag": "slnt",
+              "min": -12,
+              "max": 0,
+              "default": 0
+            }
+          ],
+          "weight": 100,
+          "file": "/fonts/geologica/Geologica-Variable.ttf",
+          "webFile": "/fonts/geologica/Geologica-Variable.woff2",
+          "cssFamily": "kmk-geologica-regular",
+          "bytes": 348640,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/geologica/geologica.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "golos-text-kmk",
+      "name": "Golos Text KMK",
+      "originalName": "Golos Text",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/golos-text-kmk/OFL.txt",
+      "copyright": "Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/golostext",
+        "url": "https://github.com/google/fonts/tree/main/ofl/golostext"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/golos-text-kmk/GolosTextKMK-Variable.ttf",
+          "webFile": "/fonts/golos-text-kmk/GolosTextKMK-Variable.woff2",
+          "cssFamily": "kmk-golos-text-kmk-regular",
+          "bytes": 180956,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Golos Text KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/golos-text-kmk/golos-text-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "ibm-plex-sans",
+      "name": "IBM Plex Sans",
+      "originalName": "IBM Plex Sans",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/ibm-plex-sans/OFL.txt",
+      "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+      "reservedFontNames": [
+        "Plex"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ibmplexsans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ibmplexsans"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 700,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/ibm-plex-sans/IBMPlexSans-Variable.ttf",
+          "webFile": "/fonts/ibm-plex-sans/IBMPlexSans-Variable.woff2",
+          "cssFamily": "kmk-ibm-plex-sans-regular",
+          "bytes": 537244,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Italic",
+          "reason": "д: the font has no form of the right kind. This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/ibm-plex-sans/ibm-plex-sans.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "inter",
+      "name": "Inter",
+      "originalName": "Inter",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/inter/OFL.txt",
+      "copyright": "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/inter",
+        "url": "https://github.com/google/fonts/tree/main/ofl/inter"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "opsz",
+              "min": 14,
+              "max": 32,
+              "default": 14
+            },
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/inter/Inter-Variable.ttf",
+          "webFile": "/fonts/inter/Inter-Variable.woff2",
+          "cssFamily": "kmk-inter-regular",
+          "bytes": 876576,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "opsz",
+              "min": 14,
+              "max": 32,
+              "default": 14
+            },
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/inter/Inter-Italic-Variable.ttf",
+          "webFile": "/fonts/inter/Inter-Italic-Variable.woff2",
+          "cssFamily": "kmk-inter-italic",
+          "bytes": 906596,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/inter/inter.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-sans-1",
+      "name": "KMK Sans 1",
+      "originalName": "PT Sans",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-sans-1/OFL.txt",
+      "copyright": "Copyright © 2009 ParaType Ltd. All rights reserved.",
+      "reservedFontNames": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ptsans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ptsans"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-sans-1/KMKSans1-Web-Regular.ttf",
+          "webFile": "/fonts/kmk-sans-1/KMKSans1-Web-Regular.woff2",
+          "cssFamily": "kmk-kmk-sans-1-regular",
+          "bytes": 396576,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Sans 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-sans-1/KMKSans1-Web-Bold.ttf",
+          "webFile": "/fonts/kmk-sans-1/KMKSans1-Web-Bold.woff2",
+          "cssFamily": "kmk-kmk-sans-1-bold",
+          "bytes": 422844,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Sans 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-sans-1/KMKSans1-Web-Italic.ttf",
+          "webFile": "/fonts/kmk-sans-1/KMKSans1-Web-Italic.woff2",
+          "cssFamily": "kmk-kmk-sans-1-italic",
+          "bytes": 392492,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Sans 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-sans-1/KMKSans1-Web-BoldItalic.ttf",
+          "webFile": "/fonts/kmk-sans-1/KMKSans1-Web-BoldItalic.woff2",
+          "cssFamily": "kmk-kmk-sans-1-bold-italic",
+          "bytes": 334064,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Sans 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-sans-1/kmk-sans-1.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-sans-2",
+      "name": "KMK Sans 2",
+      "originalName": "Raleway",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-sans-2/OFL.txt",
+      "copyright": "Copyright 2010 The Raleway Project Authors (impallari@gmail.com), with Reserved Font Name \"Raleway\".",
+      "reservedFontNames": [
+        "Raleway"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/raleway",
+        "url": "https://github.com/google/fonts/tree/main/ofl/raleway"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 100
+            }
+          ],
+          "weight": 100,
+          "file": "/fonts/kmk-sans-2/KMKSans2-Variable.ttf",
+          "webFile": "/fonts/kmk-sans-2/KMKSans2-Variable.woff2",
+          "cssFamily": "kmk-kmk-sans-2-regular",
+          "bytes": 312396,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Sans 2\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 100
+            }
+          ],
+          "weight": 100,
+          "file": "/fonts/kmk-sans-2/KMKSans2-Italic-Variable.ttf",
+          "webFile": "/fonts/kmk-sans-2/KMKSans2-Italic-Variable.woff2",
+          "cssFamily": "kmk-kmk-sans-2-italic",
+          "bytes": 318936,
+          "rebuilt": true,
+          "changes": [
+            "т and ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "г п б д are the designer's own forms, made the default. т was drawn, with a bar matched to the designer's own barred п, and ѓ was rebuilt on the designer's г because the accent of the font's own ѓ is too close to the bar in the Black weight.",
+            "Macedonian italic forms of г, д, п made the default, so they show in every app with no language setting (the font's own designs, from its Serbian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"KMK Sans 2\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "т",
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-sans-2/kmk-sans-2.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-sans-3",
+      "name": "KMK Sans 3",
+      "originalName": "Russo One",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-sans-3/OFL.txt",
+      "copyright": "Copyright (c) 2011-2012, Jovanny Lemonad (jovanny.ru), with Reserved Font Name \"Russo\"",
+      "reservedFontNames": [
+        "Russo"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/russoone",
+        "url": "https://github.com/google/fonts/tree/main/ofl/russoone"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-sans-3/KMKSans3-Regular.ttf",
+          "webFile": "/fonts/kmk-sans-3/KMKSans3-Regular.woff2",
+          "cssFamily": "kmk-kmk-sans-3-regular",
+          "bytes": 38820,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Sans 3\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-sans-3/kmk-sans-3.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "manrope",
+      "name": "Manrope",
+      "originalName": "Manrope",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/manrope/OFL.txt",
+      "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/manrope",
+        "url": "https://github.com/google/fonts/tree/main/ofl/manrope"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 800,
+              "default": 200
+            }
+          ],
+          "weight": 200,
+          "file": "/fonts/manrope/Manrope-Variable.ttf",
+          "webFile": "/fonts/manrope/Manrope-Variable.woff2",
+          "cssFamily": "kmk-manrope-regular",
+          "bytes": 164700,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/manrope/manrope.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "montserrat-kmk",
+      "name": "Montserrat KMK",
+      "originalName": "Montserrat",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/montserrat-kmk/OFL.txt",
+      "copyright": "Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/montserrat",
+        "url": "https://github.com/google/fonts/tree/main/ofl/montserrat"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 100
+            }
+          ],
+          "weight": 100,
+          "file": "/fonts/montserrat-kmk/MontserratKMK-Variable.ttf",
+          "webFile": "/fonts/montserrat-kmk/MontserratKMK-Variable.woff2",
+          "cssFamily": "kmk-montserrat-kmk-regular",
+          "bytes": 745064,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Montserrat KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 100
+            }
+          ],
+          "weight": 100,
+          "file": "/fonts/montserrat-kmk/MontserratKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/montserrat-kmk/MontserratKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-montserrat-kmk-italic",
+          "bytes": 762504,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Montserrat KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/montserrat-kmk/montserrat-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "noto-sans-kmk",
+      "name": "Noto Sans KMK",
+      "originalName": "Noto Sans",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/noto-sans-kmk/OFL.txt",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/notosans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/notosans"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-sans-kmk/NotoSansKMK-Variable.ttf",
+          "webFile": "/fonts/noto-sans-kmk/NotoSansKMK-Variable.woff2",
+          "cssFamily": "kmk-noto-sans-kmk-regular",
+          "bytes": 2059480,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Noto Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-sans-kmk/NotoSansKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/noto-sans-kmk/NotoSansKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-noto-sans-kmk-italic",
+          "bytes": 2338376,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Noto Sans KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/noto-sans-kmk/noto-sans-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "onest-kmk",
+      "name": "Onest KMK",
+      "originalName": "Onest",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/onest-kmk/OFL.txt",
+      "copyright": "Copyright 2021 The Onest Project Authors (https://github.com/simpals/onest)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/onest",
+        "url": "https://github.com/google/fonts/tree/main/ofl/onest"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/onest-kmk/OnestKMK-Variable.ttf",
+          "webFile": "/fonts/onest-kmk/OnestKMK-Variable.woff2",
+          "cssFamily": "kmk-onest-kmk-regular",
+          "bytes": 193524,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Onest KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/onest-kmk/onest-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "open-sans-kmk",
+      "name": "Open Sans KMK",
+      "originalName": "Open Sans",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/open-sans-kmk/OFL.txt",
+      "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/opensans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/opensans"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 800,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/open-sans-kmk/OpenSansKMK-Variable.ttf",
+          "webFile": "/fonts/open-sans-kmk/OpenSansKMK-Variable.woff2",
+          "cssFamily": "kmk-open-sans-kmk-regular",
+          "bytes": 531936,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Open Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 800,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/open-sans-kmk/OpenSansKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/open-sans-kmk/OpenSansKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-open-sans-kmk-italic",
+          "bytes": 583284,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Open Sans KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/open-sans-kmk/open-sans-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "oswald",
+      "name": "Oswald",
+      "originalName": "Oswald",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/oswald/OFL.txt",
+      "copyright": "Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/oswald",
+        "url": "https://github.com/google/fonts/tree/main/ofl/oswald"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 700,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/oswald/Oswald-Variable.ttf",
+          "webFile": "/fonts/oswald/Oswald-Variable.woff2",
+          "cssFamily": "kmk-oswald-regular",
+          "bytes": 172088,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/oswald/oswald.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "philosopher-kmk",
+      "name": "Philosopher KMK",
+      "originalName": "Philosopher",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/philosopher-kmk/OFL.txt",
+      "copyright": "Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/philosopher",
+        "url": "https://github.com/google/fonts/tree/main/ofl/philosopher"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/philosopher-kmk/PhilosopherKMK-Regular.ttf",
+          "webFile": "/fonts/philosopher-kmk/PhilosopherKMK-Regular.woff2",
+          "cssFamily": "kmk-philosopher-kmk-regular",
+          "bytes": 111140,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Philosopher KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/philosopher-kmk/PhilosopherKMK-Bold.ttf",
+          "webFile": "/fonts/philosopher-kmk/PhilosopherKMK-Bold.woff2",
+          "cssFamily": "kmk-philosopher-kmk-bold",
+          "bytes": 109600,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Philosopher KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/philosopher-kmk/PhilosopherKMK-Italic.ttf",
+          "webFile": "/fonts/philosopher-kmk/PhilosopherKMK-Italic.woff2",
+          "cssFamily": "kmk-philosopher-kmk-italic",
+          "bytes": 118296,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "The font has no Latin letters with a macron, so the bar follows its combining macron: square ends, not slanted.",
+            "Family renamed to \"Philosopher KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/philosopher-kmk/PhilosopherKMK-BoldItalic.ttf",
+          "webFile": "/fonts/philosopher-kmk/PhilosopherKMK-BoldItalic.woff2",
+          "cssFamily": "kmk-philosopher-kmk-bold-italic",
+          "bytes": 118668,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "The font has no Latin letters with a macron, so the bar follows its combining macron: square ends, not slanted.",
+            "Family renamed to \"Philosopher KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/philosopher-kmk/philosopher-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "roboto",
+      "name": "Roboto",
+      "originalName": "Roboto",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/roboto/OFL.txt",
+      "copyright": "Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/roboto",
+        "url": "https://github.com/google/fonts/tree/main/ofl/roboto"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/roboto/Roboto-Variable.ttf",
+          "webFile": "/fonts/roboto/Roboto-Variable.woff2",
+          "cssFamily": "kmk-roboto-regular",
+          "bytes": 488584,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/roboto/Roboto-Italic-Variable.ttf",
+          "webFile": "/fonts/roboto/Roboto-Italic-Variable.woff2",
+          "cssFamily": "kmk-roboto-italic",
+          "bytes": 530944,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/roboto/roboto.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "roboto-flex-kmk",
+      "name": "Roboto Flex KMK",
+      "originalName": "Roboto Flex",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/roboto-flex-kmk/OFL.txt",
+      "copyright": "Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/robotoflex",
+        "url": "https://github.com/google/fonts/tree/main/ofl/robotoflex"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "opsz",
+              "min": 8,
+              "max": 144,
+              "default": 14
+            },
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 1000,
+              "default": 400
+            },
+            {
+              "tag": "GRAD",
+              "min": -200,
+              "max": 150,
+              "default": 0
+            },
+            {
+              "tag": "wdth",
+              "min": 25,
+              "max": 151,
+              "default": 100
+            },
+            {
+              "tag": "slnt",
+              "min": -10,
+              "max": 0,
+              "default": 0
+            },
+            {
+              "tag": "XOPQ",
+              "min": 27,
+              "max": 175,
+              "default": 96
+            },
+            {
+              "tag": "YOPQ",
+              "min": 25,
+              "max": 135,
+              "default": 79
+            },
+            {
+              "tag": "XTRA",
+              "min": 323,
+              "max": 603,
+              "default": 468
+            },
+            {
+              "tag": "YTUC",
+              "min": 528,
+              "max": 760,
+              "default": 712
+            },
+            {
+              "tag": "YTLC",
+              "min": 416,
+              "max": 570,
+              "default": 514
+            },
+            {
+              "tag": "YTAS",
+              "min": 649,
+              "max": 854,
+              "default": 750
+            },
+            {
+              "tag": "YTDE",
+              "min": -305,
+              "max": -98,
+              "default": -203
+            },
+            {
+              "tag": "YTFI",
+              "min": 560,
+              "max": 788,
+              "default": 738
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/roboto-flex-kmk/RobotoFlexKMK-Variable.ttf",
+          "webFile": "/fonts/roboto-flex-kmk/RobotoFlexKMK-Variable.woff2",
+          "cssFamily": "kmk-roboto-flex-kmk-regular",
+          "bytes": 1788928,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, Ѐ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Roboto Flex KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/roboto-flex-kmk/roboto-flex-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "rubik",
+      "name": "Rubik",
+      "originalName": "Rubik",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/rubik/OFL.txt",
+      "copyright": "Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/rubik",
+        "url": "https://github.com/google/fonts/tree/main/ofl/rubik"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 900,
+              "default": 300
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/rubik/Rubik-Variable.ttf",
+          "webFile": "/fonts/rubik/Rubik-Variable.woff2",
+          "cssFamily": "kmk-rubik-regular",
+          "bytes": 359804,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Italic",
+          "reason": "д: the font has no form of the right kind. This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/rubik/rubik.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "rubik-mono-one",
+      "name": "Rubik Mono One",
+      "originalName": "Rubik Mono One",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/rubik-mono-one/OFL.txt",
+      "copyright": "Copyright 2015 The Rubik Project Authors (mail@hubertfischer.com)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/rubikmonoone",
+        "url": "https://github.com/google/fonts/tree/main/ofl/rubikmonoone"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/rubik-mono-one/RubikMonoOne-Regular.ttf",
+          "webFile": "/fonts/rubik-mono-one/RubikMonoOne-Regular.woff2",
+          "cssFamily": "kmk-rubik-mono-one-regular",
+          "bytes": 141088,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/rubik-mono-one/rubik-mono-one.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "sofia-sans-kmk",
+      "name": "Sofia Sans KMK",
+      "originalName": "Sofia Sans",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/sofia-sans-kmk/OFL.txt",
+      "copyright": "Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/sofiasans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/sofiasans"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 1,
+              "max": 1000,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/sofia-sans-kmk/SofiaSansKMK-Variable.ttf",
+          "webFile": "/fonts/sofia-sans-kmk/SofiaSansKMK-Variable.woff2",
+          "cssFamily": "kmk-sofia-sans-kmk-regular",
+          "bytes": 345956,
+          "rebuilt": true,
+          "changes": [
+            "Macedonian italic forms of Љ, Д, Л, Ф, в, г, д, ж, з, и, к, л, п, т, ц, ш, љ, њ, ќ, ѝ, џ made the default, so they show in every app with no language setting (the font's own designs, from its locl RUS (traditional form; the default was the Bulgarian form) rules).",
+            "Italic ѓ now shows the font's own Macedonian form by default.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"Sofia Sans KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 1,
+              "max": 1000,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/sofia-sans-kmk/SofiaSansKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/sofia-sans-kmk/SofiaSansKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-sofia-sans-kmk-italic",
+          "bytes": 323060,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and б built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "The font's own traditional letterforms were made the default in place of its Bulgarian ones. In the italic, г п т ѓ were drawn and б uses the font's delta; д is the designer's own.",
+            "Macedonian italic forms of Љ, Д, Л, Ф, в, ж, з, к, л, љ, ќ made the default, so they show in every app with no language setting (the font's own designs, from its locl RUS (traditional form; the default was the Bulgarian form) rules).",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"Sofia Sans KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "б"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/sofia-sans-kmk/sofia-sans-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "tektur",
+      "name": "Tektur",
+      "originalName": "Tektur",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/tektur/OFL.txt",
+      "copyright": "Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/tektur",
+        "url": "https://github.com/google/fonts/tree/main/ofl/tektur"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            },
+            {
+              "tag": "wght",
+              "min": 400,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/tektur/Tektur-Variable.ttf",
+          "webFile": "/fonts/tektur/Tektur-Variable.woff2",
+          "cssFamily": "kmk-tektur-regular",
+          "bytes": 163160,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/tektur/tektur.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "unbounded",
+      "name": "Unbounded",
+      "originalName": "Unbounded",
+      "category": "sans-serif",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/unbounded/OFL.txt",
+      "copyright": "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/unbounded",
+        "url": "https://github.com/google/fonts/tree/main/ofl/unbounded"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 900,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/unbounded/Unbounded-Variable.ttf",
+          "webFile": "/fonts/unbounded/Unbounded-Variable.woff2",
+          "cssFamily": "kmk-unbounded-regular",
+          "bytes": 778272,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/unbounded/unbounded.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "fira-code",
+      "name": "Fira Code",
+      "originalName": "Fira Code",
+      "category": "monospace",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/fira-code/OFL.txt",
+      "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/firacode",
+        "url": "https://github.com/google/fonts/tree/main/ofl/firacode"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 700,
+              "default": 300
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/fira-code/FiraCode-Variable.ttf",
+          "webFile": "/fonts/fira-code/FiraCode-Variable.woff2",
+          "cssFamily": "kmk-fira-code-regular",
+          "bytes": 260364,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/fira-code/fira-code.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "jetbrains-mono-kmk",
+      "name": "JetBrains Mono KMK",
+      "originalName": "JetBrains Mono",
+      "category": "monospace",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/jetbrains-mono-kmk/OFL.txt",
+      "copyright": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/jetbrainsmono",
+        "url": "https://github.com/google/fonts/tree/main/ofl/jetbrainsmono"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 800,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/jetbrains-mono-kmk/JetBrainsMonoKMK-Variable.ttf",
+          "webFile": "/fonts/jetbrains-mono-kmk/JetBrainsMonoKMK-Variable.woff2",
+          "cssFamily": "kmk-jetbrains-mono-kmk-regular",
+          "bytes": 189880,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"JetBrains Mono KMK\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Italic",
+          "reason": "Italic г have Russian shapes and the font has no Macedonian forms for them. This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)",
+          "reasonCode": "no-macedonian-italic"
+        }
+      ],
+      "zipFile": "/fonts/jetbrains-mono-kmk/jetbrains-mono-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-mono-1",
+      "name": "KMK Mono 1",
+      "originalName": "IBM Plex Mono",
+      "category": "monospace",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-mono-1/OFL.txt",
+      "copyright": "Copyright 2017 IBM Corp. All rights reserved.",
+      "reservedFontNames": [
+        "Plex"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ibmplexmono",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-mono-1/KMKMono1-Regular.ttf",
+          "webFile": "/fonts/kmk-mono-1/KMKMono1-Regular.woff2",
+          "cssFamily": "kmk-kmk-mono-1-regular",
+          "bytes": 134220,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Mono 1\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-mono-1/KMKMono1-Bold.ttf",
+          "webFile": "/fonts/kmk-mono-1/KMKMono1-Bold.woff2",
+          "cssFamily": "kmk-kmk-mono-1-bold",
+          "bytes": 136436,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"KMK Mono 1\" so it installs together with the rebuilt styles of this family. No letters were changed.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-mono-1/KMKMono1-Italic.ttf",
+          "webFile": "/fonts/kmk-mono-1/KMKMono1-Italic.woff2",
+          "cssFamily": "kmk-kmk-mono-1-italic",
+          "bytes": 143152,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Fixed width is kept. The barred г is built on the mono dotless i, which has a flag and a slab foot.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"KMK Mono 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/kmk-mono-1/KMKMono1-BoldItalic.ttf",
+          "webFile": "/fonts/kmk-mono-1/KMKMono1-BoldItalic.woff2",
+          "cssFamily": "kmk-kmk-mono-1-bold-italic",
+          "bytes": 143744,
+          "rebuilt": true,
+          "changes": [
+            "г, п, т, ѓ and д built from the font's own letters and accents, because the font has no correct Macedonian italic form for them. Made by kirilicamk.com, not by the font's designer.",
+            "Fixed width is kept. The barred г is built on the mono dotless i, which has a flag and a slab foot.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"KMK Mono 1\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Extra Light, Extra Light Italic, Light, Light Italic, Medium, Medium Italic, Semi Bold, Semi Bold Italic, Thin, Thin Italic",
+          "reason": "Not included yet: for families published as separate weight files the library offers Regular, Bold, Italic and Bold Italic.",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/kmk-mono-1/kmk-mono-1.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-mono-2",
+      "name": "KMK Mono 2",
+      "originalName": "PT Mono",
+      "category": "monospace",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-mono-2/OFL.txt",
+      "copyright": "Copyright © 2010 ParaType Inc., ParaType Ltd. All rights reserved.",
+      "reservedFontNames": [
+        "PT Sans",
+        "PT Serif",
+        "PT Mono",
+        "ParaType"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ptmono",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ptmono"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-mono-2/KMKMono2.ttf",
+          "webFile": "/fonts/kmk-mono-2/KMKMono2.woff2",
+          "cssFamily": "kmk-kmk-mono-2-regular",
+          "bytes": 175480,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Mono 2\". Copyright, designer and licence details are unchanged.",
+            "Removed the old digital signature, which no longer matches a changed file."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-mono-2/kmk-mono-2.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "noto-sans-mono",
+      "name": "Noto Sans Mono",
+      "originalName": "Noto Sans Mono",
+      "category": "monospace",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/noto-sans-mono/OFL.txt",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/notosansmono",
+        "url": "https://github.com/google/fonts/tree/main/ofl/notosansmono"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-sans-mono/NotoSansMono-Variable.ttf",
+          "webFile": "/fonts/noto-sans-mono/NotoSansMono-Variable.woff2",
+          "cssFamily": "kmk-noto-sans-mono-regular",
+          "bytes": 1708408,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/noto-sans-mono/noto-sans-mono.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "roboto-mono",
+      "name": "Roboto Mono",
+      "originalName": "Roboto Mono",
+      "category": "monospace",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/roboto-mono/OFL.txt",
+      "copyright": "Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/robotomono",
+        "url": "https://github.com/google/fonts/tree/main/ofl/robotomono"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "standard",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 700,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/roboto-mono/RobotoMono-Variable.ttf",
+          "webFile": "/fonts/roboto-mono/RobotoMono-Variable.woff2",
+          "cssFamily": "kmk-roboto-mono-regular",
+          "bytes": 183700,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 700,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/roboto-mono/RobotoMono-Italic-Variable.ttf",
+          "webFile": "/fonts/roboto-mono/RobotoMono-Italic-Variable.woff2",
+          "cssFamily": "kmk-roboto-mono-italic",
+          "bytes": 196792,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "standard"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/roboto-mono/roboto-mono.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "source-code-pro",
+      "name": "Source Code Pro",
+      "originalName": "Source Code Pro",
+      "category": "monospace",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/source-code-pro/OFL.txt",
+      "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+      "reservedFontNames": [
+        "Source"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/sourcecodepro",
+        "url": "https://github.com/google/fonts/tree/main/ofl/sourcecodepro"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 900,
+              "default": 200
+            }
+          ],
+          "weight": 200,
+          "file": "/fonts/source-code-pro/SourceCodePro-Variable.ttf",
+          "webFile": "/fonts/source-code-pro/SourceCodePro-Variable.woff2",
+          "cssFamily": "kmk-source-code-pro-regular",
+          "bytes": 212340,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Italic",
+          "reason": "Has no Macedonian Cyrillic letters. This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the missing",
+          "reasonCode": "missing-letters"
+        }
+      ],
+      "zipFile": "/fonts/source-code-pro/source-code-pro.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "forum",
+      "name": "Forum",
+      "originalName": "Forum",
+      "category": "display",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/forum/OFL.txt",
+      "copyright": "Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "reservedFontNames": [
+        "Forum"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/forum",
+        "url": "https://github.com/google/fonts/tree/main/ofl/forum"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/forum/Forum-Regular.ttf",
+          "webFile": "/fonts/forum/Forum-Regular.woff2",
+          "cssFamily": "kmk-forum-regular",
+          "bytes": 303316,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/forum/forum.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "kmk-display-1",
+      "name": "KMK Display 1",
+      "originalName": "Ruslan Display",
+      "category": "display",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/kmk-display-1/OFL.txt",
+      "copyright": "Copyright 2011 Oleg Snarsky, Denis Masharov, Vladimir Rabdu.",
+      "reservedFontNames": [
+        "Ruslan",
+        "Ruslan Display"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/ruslandisplay",
+        "url": "https://github.com/google/fonts/tree/main/ofl/ruslandisplay"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/kmk-display-1/KMKDisplay1-Regular.ttf",
+          "webFile": "/fonts/kmk-display-1/KMKDisplay1-Regular.woff2",
+          "cssFamily": "kmk-kmk-display-1-regular",
+          "bytes": 55296,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"KMK Display 1\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/kmk-display-1/kmk-display-1.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "noto-serif-display-kmk",
+      "name": "Noto Serif Display KMK",
+      "originalName": "Noto Serif Display",
+      "category": "display",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/noto-serif-display-kmk/OFL.txt",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/notoserifdisplay",
+        "url": "https://github.com/google/fonts/tree/main/ofl/notoserifdisplay"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Variable.ttf",
+          "webFile": "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Variable.woff2",
+          "cssFamily": "kmk-noto-serif-display-kmk-regular",
+          "bytes": 1833052,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Noto Serif Display KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 900,
+              "default": 400
+            },
+            {
+              "tag": "wdth",
+              "min": 62.5,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-noto-serif-display-kmk-italic",
+          "bytes": 1999412,
+          "rebuilt": true,
+          "changes": [
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Italic ѓ now shows the font's own Macedonian form by default.",
+            "Family renamed to \"Noto Serif Display KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/noto-serif-display-kmk/noto-serif-display-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "shantell-sans-kmk",
+      "name": "Shantell Sans KMK",
+      "originalName": "Shantell Sans",
+      "category": "display",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/shantell-sans-kmk/OFL.txt",
+      "copyright": "Copyright 2022 The Shantell Sans Project Authors (https://github.com/arrowtype/shantell-sans)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/shantellsans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/shantellsans"
+      },
+      "weights": "variable",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 800,
+              "default": 300
+            },
+            {
+              "tag": "INFM",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            },
+            {
+              "tag": "BNCE",
+              "min": -100,
+              "max": 100,
+              "default": 0
+            },
+            {
+              "tag": "SPAC",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/shantell-sans-kmk/ShantellSansKMK-Variable.ttf",
+          "webFile": "/fonts/shantell-sans-kmk/ShantellSansKMK-Variable.woff2",
+          "cssFamily": "kmk-shantell-sans-kmk-regular",
+          "bytes": 1284840,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"Shantell Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 300,
+              "max": 800,
+              "default": 300
+            },
+            {
+              "tag": "INFM",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            },
+            {
+              "tag": "BNCE",
+              "min": -100,
+              "max": 100,
+              "default": 0
+            },
+            {
+              "tag": "SPAC",
+              "min": 0,
+              "max": 100,
+              "default": 0
+            }
+          ],
+          "weight": 300,
+          "file": "/fonts/shantell-sans-kmk/ShantellSansKMK-Italic-Variable.ttf",
+          "webFile": "/fonts/shantell-sans-kmk/ShantellSansKMK-Italic-Variable.woff2",
+          "cssFamily": "kmk-shantell-sans-kmk-italic",
+          "bytes": 1532544,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"Shantell Sans KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/shantell-sans-kmk/shantell-sans-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "yeseva-one",
+      "name": "Yeseva One",
+      "originalName": "Yeseva One",
+      "category": "display",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/yeseva-one/OFL.txt",
+      "copyright": "Copyright 2012 The Yeseva One Project Authors (lemonad@jovanny.ru), with Reserved Font Name \"Yeseva\".",
+      "reservedFontNames": [
+        "Yeseva"
+      ],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/yesevaone",
+        "url": "https://github.com/google/fonts/tree/main/ofl/yesevaone"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/yeseva-one/YesevaOne-Regular.ttf",
+          "webFile": "/fonts/yeseva-one/YesevaOne-Regular.woff2",
+          "cssFamily": "kmk-yeseva-one-regular",
+          "bytes": 108016,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/yeseva-one/yeseva-one.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "amatic-sc",
+      "name": "Amatic SC",
+      "originalName": "Amatic SC",
+      "category": "cursive",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/amatic-sc/OFL.txt",
+      "copyright": "Copyright 2015 The Amatic SC Project Authors (https://github.com/googlefonts/AmaticSC)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/amaticsc",
+        "url": "https://github.com/google/fonts/tree/main/ofl/amaticsc"
+      },
+      "weights": "multiple",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/amatic-sc/AmaticSC-Regular.ttf",
+          "webFile": "/fonts/amatic-sc/AmaticSC-Regular.woff2",
+          "cssFamily": "kmk-amatic-sc-regular",
+          "bytes": 151624,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/amatic-sc/AmaticSC-Bold.ttf",
+          "webFile": "/fonts/amatic-sc/AmaticSC-Bold.woff2",
+          "cssFamily": "kmk-amatic-sc-bold",
+          "bytes": 156180,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/amatic-sc/amatic-sc.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "neucha-kmk",
+      "name": "Neucha KMK",
+      "originalName": "Neucha",
+      "category": "cursive",
+      "status": "rebuilt-mk",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/neucha-kmk/OFL.txt",
+      "copyright": "Copyright (c) 2005-2010 by Jovanny Lemonad. All rights reserved.",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/neucha",
+        "url": "https://github.com/google/fonts/tree/main/ofl/neucha"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/neucha-kmk/NeuchaKMK.ttf",
+          "webFile": "/fonts/neucha-kmk/NeuchaKMK.woff2",
+          "cssFamily": "kmk-neucha-kmk-regular",
+          "bytes": 125512,
+          "rebuilt": true,
+          "changes": [
+            "Added ѐ, ѝ, Ѐ, Ѝ, built from the font's own letters and accents, with the same widths and kerning as the base letters.",
+            "Family renamed to \"Neucha KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/neucha-kmk/neucha-kmk.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "pangolin",
+      "name": "Pangolin",
+      "originalName": "Pangolin",
+      "category": "cursive",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/pangolin/OFL.txt",
+      "copyright": "Copyright 2016 The Pangolin Project Authors (https://github.com/googlefonts/pangolin)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/pangolin",
+        "url": "https://github.com/google/fonts/tree/main/ofl/pangolin"
+      },
+      "weights": "single",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/pangolin/Pangolin-Regular.ttf",
+          "webFile": "/fonts/pangolin/Pangolin-Regular.woff2",
+          "cssFamily": "kmk-pangolin-regular",
+          "bytes": 593408,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/pangolin/pangolin.zip",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "playpen-sans",
+      "name": "Playpen Sans",
+      "originalName": "Playpen Sans",
+      "category": "cursive",
+      "status": "as-published",
+      "licence": "OFL-1.1",
+      "licenceFile": "/fonts/playpen-sans/OFL.txt",
+      "copyright": "Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "google/fonts",
+        "path": "ofl/playpensans",
+        "url": "https://github.com/google/fonts/tree/main/ofl/playpensans"
+      },
+      "weights": "variable",
+      "hasItalic": false,
+      "hasMacedonianItalic": false,
+      "italicBe": null,
+      "styles": [
+        {
+          "id": "regular",
+          "label": "Regular",
+          "italic": false,
+          "variable": true,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100,
+              "max": 800,
+              "default": 400
+            }
+          ],
+          "weight": 400,
+          "file": "/fonts/playpen-sans/PlaypenSans-Variable.ttf",
+          "webFile": "/fonts/playpen-sans/PlaypenSans-Variable.woff2",
+          "cssFamily": "kmk-playpen-sans-regular",
+          "bytes": 1567080,
+          "rebuilt": false,
+          "changes": [],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/playpen-sans/playpen-sans.zip",
+      "testedAt": "2026-12-09"
+    }
+  ],
+  "failed": [
+    {
+      "name": "Comfortaa",
+      "category": "display",
+      "reasons": [
+        "Regular: Upright г, п, т show Bulgarian shapes by default, also when text is marked as Macedonian"
+      ],
+      "reasonCodes": [
+        "bulgarian-forms-default"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/comfortaa",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Lobster",
+      "category": "display",
+      "reasons": [
+        "Regular: Script letters г, п, т have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/lobster",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Bad Script",
+      "category": "cursive",
+      "reasons": [
+        "Regular: Script letters г, п have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/badscript",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Caveat",
+      "category": "cursive",
+      "reasons": [
+        "Regular: Script letters г, п, т have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/caveat",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Comforter",
+      "category": "cursive",
+      "reasons": [
+        "Regular: Script letters г, п, т have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/comforter",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Great Vibes",
+      "category": "cursive",
+      "reasons": [
+        "Regular: Script letters г, п have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/greatvibes",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Marck Script",
+      "category": "cursive",
+      "reasons": [
+        "Regular: Script letters г, п, т have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/marckscript",
+      "testedAt": "2026-12-09"
+    },
+    {
+      "name": "Pacifico",
+      "category": "cursive",
+      "reasons": [
+        "Regular: Script letters г, п, т have Russian handwritten shapes and the font has no Macedonian forms"
+      ],
+      "reasonCodes": [
+        "wrong-cursive-forms"
+      ],
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/pacifico",
+      "testedAt": "2026-12-09"
+    }
+  ]
+}

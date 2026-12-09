@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "kirilicamk-dev",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-File",
+        "C:\\Users\\altas\\tools\\memguard\\memguard.ps1",
+        "-Cwd",
+        "C:\\Users\\altas\\Projects\\kirilicamk",
+        "-Cmd",
+        "npx next dev -p 3100"
+      ],
+      "port": 3100
+    }
+  ]
+}

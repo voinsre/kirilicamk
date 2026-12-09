@@ -1,0 +1,6622 @@
+{
+  "generatedAt": "2026-12-09T17:37:33.630Z",
+  "styles": {
+    "/fonts/noto-serif-kmk/NotoSerifKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/notoserif/NotoSerif-Italic[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/noto-serif-kmk/NotoSerifKMK-Variable.ttf": {
+      "source": "fonts-src/google/notoserif/NotoSerif[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/notoserifdisplay/NotoSerifDisplay-Italic[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        },
+        {
+          "char": "ѓ",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/noto-serif-display-kmk/NotoSerifDisplayKMK-Variable.ttf": {
+      "source": "fonts-src/google/notoserifdisplay/NotoSerifDisplay[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-7/KMKSerif7-Italic-Variable.ttf": {
+      "source": "fonts-src/google/sourceserif4/SourceSerif4-Italic[opsz,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/kmk-serif-7/KMKSerif7-Variable.ttf": {
+      "source": "fonts-src/google/sourceserif4/SourceSerif4[opsz,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-2/KMKSerif2-Italic-Variable.ttf": {
+      "source": "fonts-src/google/lora/Lora-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/kmk-serif-2/KMKSerif2-Variable.ttf": {
+      "source": "fonts-src/google/lora/Lora[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/literata-kmk/LiterataKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/literata/Literata-Italic[opsz,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-serif-6/KMKSerif6-Web-Bold.ttf": {
+      "source": "fonts-src/google/ptserif/PT_Serif-Web-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-6/KMKSerif6-Web-BoldItalic.ttf": {
+      "source": "fonts-src/google/ptserif/PT_Serif-Web-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-serif-6/KMKSerif6-Web-Italic.ttf": {
+      "source": "fonts-src/google/ptserif/PT_Serif-Web-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-serif-6/KMKSerif6-Web-Regular.ttf": {
+      "source": "fonts-src/google/ptserif/PT_Serif-Web-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/eb-garamond-kmk/EBGaramondKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/ebgaramond/EBGaramond-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/eb-garamond-kmk/EBGaramondKMK-Variable.ttf": {
+      "source": "fonts-src/google/ebgaramond/EBGaramond[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-5/KMKSerif5-Italic-Variable.ttf": {
+      "source": "fonts-src/google/playfairdisplay/PlayfairDisplay-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-serif-5/KMKSerif5-Variable.ttf": {
+      "source": "fonts-src/google/playfairdisplay/PlayfairDisplay[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/alegreya-kmk/AlegreyaKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/alegreya/Alegreya-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/alegreya-kmk/AlegreyaKMK-Variable.ttf": {
+      "source": "fonts-src/google/alegreya/Alegreya[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/cormorant-kmk/CormorantKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/cormorant/Cormorant-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/cormorant-kmk/CormorantKMK-Variable.ttf": {
+      "source": "fonts-src/google/cormorant/Cormorant[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/spectral-kmk/SpectralKMK-Bold.ttf": {
+      "source": "fonts-src/google/spectral/Spectral-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/spectral-kmk/SpectralKMK-BoldItalic.ttf": {
+      "source": "fonts-src/google/spectral/Spectral-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/spectral-kmk/SpectralKMK-Italic.ttf": {
+      "source": "fonts-src/google/spectral/Spectral-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/spectral-kmk/SpectralKMK-Regular.ttf": {
+      "source": "fonts-src/google/spectral/Spectral-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-3/KMKSerif3-Italic-Variable.ttf": {
+      "source": "fonts-src/google/merriweather/Merriweather-Italic[opsz,wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/kmk-serif-3/KMKSerif3-Variable.ttf": {
+      "source": "fonts-src/google/merriweather/Merriweather[opsz,wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-4/KMKSerif4-Regular.ttf": {
+      "source": "fonts-src/google/oranienbaum/Oranienbaum-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/vollkorn-kmk/VollkornKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/vollkorn/Vollkorn-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "т",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/vollkorn-kmk/VollkornKMK-Variable.ttf": {
+      "source": "fonts-src/google/vollkorn/Vollkorn[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-1/KMKSerif1-Bold.ttf": {
+      "source": "fonts-src/google/ibmplexserif/IBMPlexSerif-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-serif-1/KMKSerif1-BoldItalic.ttf": {
+      "source": "fonts-src/google/ibmplexserif/IBMPlexSerif-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-serif-1/KMKSerif1-Italic.ttf": {
+      "source": "fonts-src/google/ibmplexserif/IBMPlexSerif-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-serif-1/KMKSerif1-Regular.ttf": {
+      "source": "fonts-src/google/ibmplexserif/IBMPlexSerif-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Bold.ttf": {
+      "source": "fonts-src/google/oldstandardtt/OldStandard-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Italic.ttf": {
+      "source": "fonts-src/google/oldstandardtt/OldStandard-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/old-standard-tt-kmk/OldStandardTTKMK-Regular.ttf": {
+      "source": "fonts-src/google/oldstandardtt/OldStandard-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/inter/Inter-Italic-Variable.ttf": {
+      "source": "fonts-src/google/inter/Inter-Italic[opsz,wght].ttf",
+      "rebuilt": false,
+      "italicKind": "not-needed",
+      "remaps": []
+    },
+    "/fonts/inter/Inter-Variable.ttf": {
+      "source": "fonts-src/google/inter/Inter[opsz,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/golos-text-kmk/GolosTextKMK-Variable.ttf": {
+      "source": "fonts-src/google/golostext/GolosText[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/roboto/Roboto-Italic-Variable.ttf": {
+      "source": "fonts-src/google/roboto/Roboto-Italic[wdth,wght].ttf",
+      "rebuilt": false,
+      "italicKind": "not-needed",
+      "remaps": []
+    },
+    "/fonts/roboto/Roboto-Variable.ttf": {
+      "source": "fonts-src/google/roboto/Roboto[wdth,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/roboto-flex-kmk/RobotoFlexKMK-Variable.ttf": {
+      "source": "fonts-src/google/robotoflex/RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/montserrat-kmk/MontserratKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/montserrat/Montserrat-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/montserrat-kmk/MontserratKMK-Variable.ttf": {
+      "source": "fonts-src/google/montserrat/Montserrat[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/manrope/Manrope-Variable.ttf": {
+      "source": "fonts-src/google/manrope/Manrope[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/onest-kmk/OnestKMK-Variable.ttf": {
+      "source": "fonts-src/google/onest/Onest[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/ibm-plex-sans/IBMPlexSans-Variable.ttf": {
+      "source": "fonts-src/google/ibmplexsans/IBMPlexSans[wdth,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/open-sans-kmk/OpenSansKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/opensans/OpenSans-Italic[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/open-sans-kmk/OpenSansKMK-Variable.ttf": {
+      "source": "fonts-src/google/opensans/OpenSans[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/noto-sans-kmk/NotoSansKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/notosans/NotoSans-Italic[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/noto-sans-kmk/NotoSansKMK-Variable.ttf": {
+      "source": "fonts-src/google/notosans/NotoSans[wdth,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/fira-sans-kmk/FiraSansKMK-Bold.ttf": {
+      "source": "fonts-src/google/firasans/FiraSans-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/fira-sans-kmk/FiraSansKMK-BoldItalic.ttf": {
+      "source": "fonts-src/google/firasans/FiraSans-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/fira-sans-kmk/FiraSansKMK-Italic.ttf": {
+      "source": "fonts-src/google/firasans/FiraSans-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/fira-sans-kmk/FiraSansKMK-Regular.ttf": {
+      "source": "fonts-src/google/firasans/FiraSans-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/rubik/Rubik-Variable.ttf": {
+      "source": "fonts-src/google/rubik/Rubik[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/commissioner/Commissioner-Variable.ttf": {
+      "source": "fonts-src/google/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/exo-2-kmk/Exo2KMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/exo2/Exo2-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/exo-2-kmk/Exo2KMK-Variable.ttf": {
+      "source": "fonts-src/google/exo2/Exo2[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/geologica/Geologica-Variable.ttf": {
+      "source": "fonts-src/google/geologica/Geologica[CRSV,SHRP,slnt,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-sans-2/KMKSans2-Italic-Variable.ttf": {
+      "source": "fonts-src/google/raleway/Raleway-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl SRB"
+        },
+        {
+          "char": "д",
+          "source": "locl SRB"
+        },
+        {
+          "char": "п",
+          "source": "locl SRB"
+        },
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/kmk-sans-2/KMKSans2-Variable.ttf": {
+      "source": "fonts-src/google/raleway/Raleway[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/sofia-sans-kmk/SofiaSansKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/sofiasans/SofiaSans-Italic[wght].ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "Љ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "Д",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "Л",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "Ф",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "в",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ж",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "з",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "к",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "л",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "љ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ќ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        }
+      ]
+    },
+    "/fonts/sofia-sans-kmk/SofiaSansKMK-Variable.ttf": {
+      "source": "fonts-src/google/sofiasans/SofiaSans[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": [
+        {
+          "char": "Љ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "Д",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "Л",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "Ф",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "в",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "г",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "д",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ж",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "з",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "и",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "к",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "л",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "п",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "т",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ц",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ш",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ѓ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "љ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "њ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ќ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "ѝ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        },
+        {
+          "char": "џ",
+          "source": "locl RUS (traditional form; the default was the Bulgarian form)"
+        }
+      ]
+    },
+    "/fonts/kmk-sans-1/KMKSans1-Web-Bold.ttf": {
+      "source": "fonts-src/google/ptsans/PT_Sans-Web-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-sans-1/KMKSans1-Web-BoldItalic.ttf": {
+      "source": "fonts-src/google/ptsans/PT_Sans-Web-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-sans-1/KMKSans1-Web-Italic.ttf": {
+      "source": "fonts-src/google/ptsans/PT_Sans-Web-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-sans-1/KMKSans1-Web-Regular.ttf": {
+      "source": "fonts-src/google/ptsans/PT_Sans-Web-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/philosopher-kmk/PhilosopherKMK-Bold.ttf": {
+      "source": "fonts-src/google/philosopher/Philosopher-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/philosopher-kmk/PhilosopherKMK-BoldItalic.ttf": {
+      "source": "fonts-src/google/philosopher/Philosopher-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/philosopher-kmk/PhilosopherKMK-Italic.ttf": {
+      "source": "fonts-src/google/philosopher/Philosopher-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/philosopher-kmk/PhilosopherKMK-Regular.ttf": {
+      "source": "fonts-src/google/philosopher/Philosopher-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/jetbrains-mono-kmk/JetBrainsMonoKMK-Variable.ttf": {
+      "source": "fonts-src/google/jetbrainsmono/JetBrainsMono[wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-mono-1/KMKMono1-Bold.ttf": {
+      "source": "fonts-src/google/ibmplexmono/IBMPlexMono-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-mono-1/KMKMono1-BoldItalic.ttf": {
+      "source": "fonts-src/google/ibmplexmono/IBMPlexMono-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-mono-1/KMKMono1-Italic.ttf": {
+      "source": "fonts-src/google/ibmplexmono/IBMPlexMono-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": []
+    },
+    "/fonts/kmk-mono-1/KMKMono1-Regular.ttf": {
+      "source": "fonts-src/google/ibmplexmono/IBMPlexMono-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/fira-code/FiraCode-Variable.ttf": {
+      "source": "fonts-src/google/firacode/FiraCode[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/roboto-mono/RobotoMono-Italic-Variable.ttf": {
+      "source": "fonts-src/google/robotomono/RobotoMono-Italic[wght].ttf",
+      "rebuilt": false,
+      "italicKind": "not-needed",
+      "remaps": []
+    },
+    "/fonts/roboto-mono/RobotoMono-Variable.ttf": {
+      "source": "fonts-src/google/robotomono/RobotoMono[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-mono-2/KMKMono2.ttf": {
+      "source": "fonts-src/google/ptmono/PTM55FT.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/source-code-pro/SourceCodePro-Variable.ttf": {
+      "source": "fonts-src/google/sourcecodepro/SourceCodePro[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/noto-sans-mono/NotoSansMono-Variable.ttf": {
+      "source": "fonts-src/google/notosansmono/NotoSansMono[wdth,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/unbounded/Unbounded-Variable.ttf": {
+      "source": "fonts-src/google/unbounded/Unbounded[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-sans-3/KMKSans3-Regular.ttf": {
+      "source": "fonts-src/google/russoone/RussoOne-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/tektur/Tektur-Variable.ttf": {
+      "source": "fonts-src/google/tektur/Tektur[wdth,wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/rubik-mono-one/RubikMonoOne-Regular.ttf": {
+      "source": "fonts-src/google/rubikmonoone/RubikMonoOne-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/alice/Alice-Regular.ttf": {
+      "source": "fonts-src/google/alice/Alice-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/oswald/Oswald-Variable.ttf": {
+      "source": "fonts-src/google/oswald/Oswald[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/yeseva-one/YesevaOne-Regular.ttf": {
+      "source": "fonts-src/google/yesevaone/YesevaOne-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/forum/Forum-Regular.ttf": {
+      "source": "fonts-src/google/forum/Forum-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kmk-display-1/KMKDisplay1-Regular.ttf": {
+      "source": "fonts-src/google/ruslandisplay/RuslanDisplay-Regular.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/neucha-kmk/NeuchaKMK.ttf": {
+      "source": "fonts-src/google/neucha/Neucha.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/amatic-sc/AmaticSC-Bold.ttf": {
+      "source": "fonts-src/google/amaticsc/AmaticSC-Bold.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/amatic-sc/AmaticSC-Regular.ttf": {
+      "source": "fonts-src/google/amaticsc/AmaticSC-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/kurale/Kurale-Regular.ttf": {
+      "source": "fonts-src/google/kurale/Kurale-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/playpen-sans/PlaypenSans-Variable.ttf": {
+      "source": "fonts-src/google/playpensans/PlaypenSans[wght].ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/pangolin/Pangolin-Regular.ttf": {
+      "source": "fonts-src/google/pangolin/Pangolin-Regular.ttf",
+      "rebuilt": false,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/shantell-sans-kmk/ShantellSansKMK-Italic-Variable.ttf": {
+      "source": "fonts-src/google/shantellsans/ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/shantell-sans-kmk/ShantellSansKMK-Variable.ttf": {
+      "source": "fonts-src/google/shantellsans/ShantellSans[BNCE,INFM,SPAC,wght].ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    }
+  },
+  "families": [
+    {
+      "dir": "ofl/notoserif",
+      "name": "Noto Serif",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "NotoSerif-Italic[wdth,wght].ttf",
+        "NotoSerif[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "NotoSerif-Italic[wdth,wght].ttf",
+        "NotoSerif[wdth,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "NotoSerif-Italic[wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 546,
+              "bottom": -240,
+              "xHeight": 536
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "NotoSerif[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "noto-serif-kmk"
+    },
+    {
+      "dir": "ofl/notoserifdisplay",
+      "name": "Noto Serif Display",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "NotoSerifDisplay-Italic[wdth,wght].ttf",
+        "NotoSerifDisplay[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "NotoSerifDisplay-Italic[wdth,wght].ttf",
+        "NotoSerifDisplay[wdth,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "NotoSerifDisplay-Italic[wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 546,
+              "bottom": -240,
+              "xHeight": 536
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "cmap-remap ѓ (locl MKD)",
+            "keep-langsys"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "NotoSerifDisplay[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "noto-serif-display-kmk"
+    },
+    {
+      "dir": "ofl/sourceserif4",
+      "name": "Source Serif 4",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "SourceSerif4-Italic[opsz,wght].ttf",
+        "SourceSerif4[opsz,wght].ttf"
+      ],
+      "allFontFiles": [
+        "SourceSerif4-Italic[opsz,wght].ttf",
+        "SourceSerif4[opsz,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "SourceSerif4-Italic[opsz,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 498,
+              "bottom": -250,
+              "xHeight": 488
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "SourceSerif4[opsz,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Source"
+      ],
+      "reservedFromLicence": [],
+      "slug": "kmk-serif-7"
+    },
+    {
+      "dir": "ofl/lora",
+      "name": "Lora",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Lora-Italic[wght].ttf",
+        "Lora[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Lora-Italic[wght].ttf",
+        "Lora[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Lora-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 511,
+              "bottom": -271,
+              "xHeight": 511
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Lora[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Lora"
+      ],
+      "reservedFromLicence": [
+        "Lora"
+      ],
+      "slug": "kmk-serif-2"
+    },
+    {
+      "dir": "ofl/literata",
+      "name": "Literata",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Literata-Italic[opsz,wght].ttf",
+        "Literata[opsz,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Literata-Italic[opsz,wght].ttf",
+        "Literata[opsz,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Literata-Italic[opsz,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 522,
+              "bottom": -230,
+              "xHeight": 521
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph Ѐ",
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "Literata[opsz,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": "KeyError: ('uni0450', 'VarIdxMap')",
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐ"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐ"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "literata-kmk"
+    },
+    {
+      "dir": "ofl/ptserif",
+      "name": "PT Serif",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "PT_Serif-Web-Bold.ttf",
+        "PT_Serif-Web-BoldItalic.ttf",
+        "PT_Serif-Web-Italic.ttf",
+        "PT_Serif-Web-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "PT_Serif-Web-Bold.ttf",
+        "PT_Serif-Web-BoldItalic.ttf",
+        "PT_Serif-Web-Italic.ttf",
+        "PT_Serif-Web-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "PT_Serif-Web-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "PT_Serif-Web-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 510,
+              "bottom": -212,
+              "xHeight": 509
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ",
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "PT_Serif-Web-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 509,
+              "bottom": -212,
+              "xHeight": 507
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ",
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "PT_Serif-Web-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "reservedFromLicence": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "slug": "kmk-serif-6"
+    },
+    {
+      "dir": "ofl/ebgaramond",
+      "name": "EB Garamond",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "EBGaramond-Italic[wght].ttf",
+        "EBGaramond[wght].ttf"
+      ],
+      "allFontFiles": [
+        "EBGaramond-Italic[wght].ttf",
+        "EBGaramond[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "EBGaramond-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 428,
+              "bottom": -290,
+              "xHeight": 414
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д"
+          ],
+          "warnings": [
+            "Reconstruction: the font's macron is not a plain bar (it is curved or tapered); the drawn bar matches its weight and height but is a plain bar",
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "EBGaramond[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "eb-garamond-kmk"
+    },
+    {
+      "dir": "ofl/playfairdisplay",
+      "name": "Playfair Display",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "PlayfairDisplay-Italic[wght].ttf",
+        "PlayfairDisplay[wght].ttf"
+      ],
+      "allFontFiles": [
+        "PlayfairDisplay-Italic[wght].ttf",
+        "PlayfairDisplay[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "PlayfairDisplay-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 530,
+              "bottom": -188,
+              "xHeight": 528
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д"
+          ],
+          "warnings": [
+            "Reconstruction: the bar is a hairline (0.025 em), like the font's own macron: right for a high-contrast display face, but it thins out in small text",
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "PlayfairDisplay[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [
+        "Playfair Display"
+      ],
+      "reservedFromLicence": [
+        "Playfair Display"
+      ],
+      "slug": "kmk-serif-5"
+    },
+    {
+      "dir": "ofl/alegreya",
+      "name": "Alegreya",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Alegreya-Italic[wght].ttf",
+        "Alegreya[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Alegreya-Italic[wght].ttf",
+        "Alegreya[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Alegreya-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 470,
+              "bottom": -241,
+              "xHeight": 464
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Alegreya[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "alegreya-kmk"
+    },
+    {
+      "dir": "ofl/cormorant",
+      "name": "Cormorant",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Cormorant-Italic[wght].ttf",
+        "Cormorant[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Cormorant-Italic[wght].ttf",
+        "Cormorant[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Cormorant-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 410,
+              "bottom": -281,
+              "xHeight": 395
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Cormorant[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "cormorant-kmk"
+    },
+    {
+      "dir": "ofl/spectral",
+      "name": "Spectral",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Spectral-Bold.ttf",
+        "Spectral-BoldItalic.ttf",
+        "Spectral-Italic.ttf",
+        "Spectral-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Spectral-Bold.ttf",
+        "Spectral-BoldItalic.ttf",
+        "Spectral-ExtraBold.ttf",
+        "Spectral-ExtraBoldItalic.ttf",
+        "Spectral-ExtraLight.ttf",
+        "Spectral-ExtraLightItalic.ttf",
+        "Spectral-Italic.ttf",
+        "Spectral-Light.ttf",
+        "Spectral-LightItalic.ttf",
+        "Spectral-Medium.ttf",
+        "Spectral-MediumItalic.ttf",
+        "Spectral-Regular.ttf",
+        "Spectral-SemiBold.ttf",
+        "Spectral-SemiBoldItalic.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Spectral-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "Spectral-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 466,
+              "bottom": -240,
+              "xHeight": 466
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ",
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "add-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Spectral-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 460,
+              "bottom": -240,
+              "xHeight": 460
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ",
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "add-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Spectral-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "spectral-kmk"
+    },
+    {
+      "dir": "ofl/merriweather",
+      "name": "Merriweather",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Merriweather-Italic[opsz,wdth,wght].ttf",
+        "Merriweather[opsz,wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Merriweather-Italic[opsz,wdth,wght].ttf",
+        "Merriweather[opsz,wdth,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Merriweather-Italic[opsz,wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1136,
+              "bottom": -497,
+              "xHeight": 1132
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Merriweather[opsz,wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Merriweather"
+      ],
+      "reservedFromLicence": [
+        "Merriweather"
+      ],
+      "slug": "kmk-serif-3"
+    },
+    {
+      "dir": "ofl/oranienbaum",
+      "name": "Oranienbaum",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Oranienbaum-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Oranienbaum-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Oranienbaum-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Oranienbaum"
+      ],
+      "reservedFromLicence": [
+        "Oranienbaum"
+      ],
+      "slug": "kmk-serif-4"
+    },
+    {
+      "dir": "ofl/vollkorn",
+      "name": "Vollkorn",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Vollkorn-Italic[wght].ttf",
+        "Vollkorn[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Vollkorn-Italic[wght].ttf",
+        "Vollkorn[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Vollkorn-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 467,
+              "bottom": -248,
+              "xHeight": 467
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap т (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct ѓ",
+            "add-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "Vollkorn[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "vollkorn-kmk"
+    },
+    {
+      "dir": "ofl/ibmplexserif",
+      "name": "IBM Plex Serif",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "IBMPlexSerif-Bold.ttf",
+        "IBMPlexSerif-BoldItalic.ttf",
+        "IBMPlexSerif-Italic.ttf",
+        "IBMPlexSerif-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "IBMPlexSerif-Bold.ttf",
+        "IBMPlexSerif-BoldItalic.ttf",
+        "IBMPlexSerif-ExtraLight.ttf",
+        "IBMPlexSerif-ExtraLightItalic.ttf",
+        "IBMPlexSerif-Italic.ttf",
+        "IBMPlexSerif-Light.ttf",
+        "IBMPlexSerif-LightItalic.ttf",
+        "IBMPlexSerif-Medium.ttf",
+        "IBMPlexSerif-MediumItalic.ttf",
+        "IBMPlexSerif-Regular.ttf",
+        "IBMPlexSerif-SemiBold.ttf",
+        "IBMPlexSerif-SemiBoldItalic.ttf",
+        "IBMPlexSerif-Thin.ttf",
+        "IBMPlexSerif-ThinItalic.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "IBMPlexSerif-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "IBMPlexSerif-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 536,
+              "bottom": -212,
+              "xHeight": 536
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "IBMPlexSerif-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 528,
+              "bottom": -212,
+              "xHeight": 528
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "IBMPlexSerif-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [
+        "Plex"
+      ],
+      "slug": "kmk-serif-1"
+    },
+    {
+      "dir": "ofl/oldstandardtt",
+      "name": "Old Standard TT",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "OldStandard-Bold.ttf",
+        "OldStandard-Italic.ttf",
+        "OldStandard-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "OldStandard-Bold.ttf",
+        "OldStandard-Italic.ttf",
+        "OldStandard-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "OldStandard-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "OldStandard-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 456,
+              "bottom": -248,
+              "xHeight": 456
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "OldStandard-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "old-standard-tt-kmk"
+    },
+    {
+      "dir": "ofl/inter",
+      "name": "Inter",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Inter-Italic[opsz,wght].ttf",
+        "Inter[opsz,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Inter-Italic[opsz,wght].ttf",
+        "Inter[opsz,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Inter-Italic[opsz,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "as-published",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1118,
+              "bottom": -321,
+              "xHeight": 1118
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "Inter[opsz,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "inter"
+    },
+    {
+      "dir": "ofl/golostext",
+      "name": "Golos Text",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "GolosText[wght].ttf"
+      ],
+      "allFontFiles": [
+        "GolosText[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "GolosText[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "golos-text-kmk"
+    },
+    {
+      "dir": "ofl/roboto",
+      "name": "Roboto",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Roboto-Italic[wdth,wght].ttf",
+        "Roboto[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Roboto-Italic[wdth,wght].ttf",
+        "Roboto[wdth,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Roboto-Italic[wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "as-published",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1082,
+              "bottom": -319,
+              "xHeight": 1082
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "Roboto[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "roboto"
+    },
+    {
+      "dir": "ofl/robotoflex",
+      "name": "Roboto Flex",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph Ѐ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "roboto-flex-kmk"
+    },
+    {
+      "dir": "ofl/montserrat",
+      "name": "Montserrat",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Montserrat-Italic[wght].ttf",
+        "Montserrat[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Montserrat-Italic[wght].ttf",
+        "Montserrat[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Montserrat-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 517,
+              "bottom": -134,
+              "xHeight": 517
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl SRB)",
+            "keep-langsys"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "Montserrat[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "montserrat-kmk"
+    },
+    {
+      "dir": "ofl/manrope",
+      "name": "Manrope",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Manrope[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Manrope[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Manrope[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "manrope"
+    },
+    {
+      "dir": "ofl/onest",
+      "name": "Onest",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Onest[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Onest[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Onest[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "onest-kmk"
+    },
+    {
+      "dir": "ofl/ibmplexsans",
+      "name": "IBM Plex Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "IBMPlexSans-Italic[wdth,wght].ttf",
+        "IBMPlexSans[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "IBMPlexSans-Italic[wdth,wght].ttf",
+        "IBMPlexSans[wdth,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "IBMPlexSans-Italic[wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "fail",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "round form with ascender (Russian italic)",
+            "engineKind": "round",
+            "geometry": {
+              "kind": "round (∂, ascender)",
+              "top": 752,
+              "bottom": -12,
+              "xHeight": 516
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "other",
+              "text": "д: the font has no form of the right kind"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "other",
+              "text": "д: the font has no form of the right kind"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)"
+            }
+          ],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "IBMPlexSans[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [
+        "Plex"
+      ],
+      "slug": "ibm-plex-sans"
+    },
+    {
+      "dir": "ofl/opensans",
+      "name": "Open Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "OpenSans-Italic[wdth,wght].ttf",
+        "OpenSans[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "OpenSans-Italic[wdth,wght].ttf",
+        "OpenSans[wdth,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "OpenSans-Italic[wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1116,
+              "bottom": -492,
+              "xHeight": 1096
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "OpenSans[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "open-sans-kmk"
+    },
+    {
+      "dir": "ofl/notosans",
+      "name": "Noto Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "NotoSans-Italic[wdth,wght].ttf",
+        "NotoSans[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "NotoSans-Italic[wdth,wght].ttf",
+        "NotoSans[wdth,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "NotoSans-Italic[wdth,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 546,
+              "bottom": -240,
+              "xHeight": 536
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes."
+          ]
+        },
+        {
+          "file": "NotoSans[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "noto-sans-kmk"
+    },
+    {
+      "dir": "ofl/firasans",
+      "name": "Fira Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "FiraSans-Bold.ttf",
+        "FiraSans-BoldItalic.ttf",
+        "FiraSans-Italic.ttf",
+        "FiraSans-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "FiraSans-Black.ttf",
+        "FiraSans-BlackItalic.ttf",
+        "FiraSans-Bold.ttf",
+        "FiraSans-BoldItalic.ttf",
+        "FiraSans-ExtraBold.ttf",
+        "FiraSans-ExtraBoldItalic.ttf",
+        "FiraSans-ExtraLight.ttf",
+        "FiraSans-ExtraLightItalic.ttf",
+        "FiraSans-Italic.ttf",
+        "FiraSans-Light.ttf",
+        "FiraSans-LightItalic.ttf",
+        "FiraSans-Medium.ttf",
+        "FiraSans-MediumItalic.ttf",
+        "FiraSans-Regular.ttf",
+        "FiraSans-SemiBold.ttf",
+        "FiraSans-SemiBoldItalic.ttf",
+        "FiraSans-Thin.ttf",
+        "FiraSans-ThinItalic.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "FiraSans-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "FiraSans-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 548,
+              "bottom": -223,
+              "xHeight": 531
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "б",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct б",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ б д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "FiraSans-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 539,
+              "bottom": -216,
+              "xHeight": 527
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "б",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct б",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ б д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "FiraSans-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "fira-sans-kmk"
+    },
+    {
+      "dir": "ofl/rubik",
+      "name": "Rubik",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Rubik-Italic[wght].ttf",
+        "Rubik[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Rubik-Italic[wght].ttf",
+        "Rubik[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Rubik-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "fail",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "round form with ascender (Russian italic)",
+            "engineKind": "round",
+            "geometry": {
+              "kind": "round (∂, ascender)",
+              "top": 750,
+              "bottom": -10,
+              "xHeight": 521
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "other",
+              "text": "д: the font has no form of the right kind"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "other",
+              "text": "д: the font has no form of the right kind"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)"
+            }
+          ],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "Rubik[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "rubik"
+    },
+    {
+      "dir": "ofl/commissioner",
+      "name": "Commissioner",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Commissioner[FLAR,VOLM,slnt,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Commissioner[FLAR,VOLM,slnt,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "commissioner"
+    },
+    {
+      "dir": "ofl/exo2",
+      "name": "Exo 2",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Exo2-Italic[wght].ttf",
+        "Exo2[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Exo2-Italic[wght].ttf",
+        "Exo2[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Exo2-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 499,
+              "bottom": -211,
+              "xHeight": 487
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "Exo2[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "exo-2-kmk"
+    },
+    {
+      "dir": "ofl/geologica",
+      "name": "Geologica",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Geologica[CRSV,SHRP,slnt,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Geologica[CRSV,SHRP,slnt,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Geologica[CRSV,SHRP,slnt,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "geologica"
+    },
+    {
+      "dir": "ofl/raleway",
+      "name": "Raleway",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Raleway-Italic[wght].ttf",
+        "Raleway[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Raleway-Italic[wght].ttf",
+        "Raleway[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Raleway-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 527,
+              "bottom": -223,
+              "xHeight": 519
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "т",
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl SRB)",
+            "cmap-remap д (locl SRB)",
+            "cmap-remap п (locl SRB)",
+            "cmap-remap б (locl SRB)",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ],
+          "warnings": [
+            "Reconstruction: the bar is a hairline (0.020 em), like the font's own macron: right for a high-contrast display face, but it thins out in small text",
+            "Reconstructed letters (т ѓ) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "Raleway[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [
+        "Raleway"
+      ],
+      "reservedFromLicence": [
+        "Raleway"
+      ],
+      "slug": "kmk-sans-2"
+    },
+    {
+      "dir": "ofl/sofiasans",
+      "name": "Sofia Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "SofiaSans-Italic[wght].ttf",
+        "SofiaSans[wght].ttf"
+      ],
+      "allFontFiles": [
+        "SofiaSans-Italic[wght].ttf",
+        "SofiaSans[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "SofiaSans-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 500,
+              "bottom": -197,
+              "xHeight": 488
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "б"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap Љ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap Д (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap Л (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap Ф (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap в (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ж (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap з (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap к (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap л (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap љ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ќ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct б",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstruction: the font's macron is not a plain bar (it is curved or tapered); the drawn bar matches its weight and height but is a plain bar",
+            "Reconstructed letters (г п т ѓ б) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "SofiaSans[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "bulgarian-forms-default",
+              "letters": "вгджзиклптцшДЛФ",
+              "alsoTagged": true
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "cmap-remap Љ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap Д (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap Л (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap Ф (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap в (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap г (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap д (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ж (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap з (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap и (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap к (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap л (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap п (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap т (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ц (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ш (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ѓ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap љ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap њ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ќ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap ѝ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "cmap-remap џ (locl RUS (traditional form; the default was the Bulgarian form))",
+            "add-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "sofia-sans-kmk"
+    },
+    {
+      "dir": "ofl/ptsans",
+      "name": "PT Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "PT_Sans-Web-Bold.ttf",
+        "PT_Sans-Web-BoldItalic.ttf",
+        "PT_Sans-Web-Italic.ttf",
+        "PT_Sans-Web-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "PT_Sans-Web-Bold.ttf",
+        "PT_Sans-Web-BoldItalic.ttf",
+        "PT_Sans-Web-Italic.ttf",
+        "PT_Sans-Web-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "PT_Sans-Web-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "PT_Sans-Web-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 512,
+              "bottom": -212,
+              "xHeight": 500
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ",
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "PT_Sans-Web-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 509,
+              "bottom": -212,
+              "xHeight": 500
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ",
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "PT_Sans-Web-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass",
+      "reservedFromNameTable": [
+        "PT Sans",
+        "PT Serif",
+        "ParaType"
+      ],
+      "reservedFromLicence": [
+        "PT Sans",
+        "ParaType"
+      ],
+      "slug": "kmk-sans-1"
+    },
+    {
+      "dir": "ofl/philosopher",
+      "name": "Philosopher",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Philosopher-Bold.ttf",
+        "Philosopher-BoldItalic.ttf",
+        "Philosopher-Italic.ttf",
+        "Philosopher-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Philosopher-Bold.ttf",
+        "Philosopher-BoldItalic.ttf",
+        "Philosopher-Italic.ttf",
+        "Philosopher-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Philosopher-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "Philosopher-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 480,
+              "bottom": -200,
+              "xHeight": 470
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "Philosopher-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 480,
+              "bottom": -200,
+              "xHeight": 470
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "Philosopher-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "philosopher-kmk"
+    },
+    {
+      "dir": "ofl/jetbrainsmono",
+      "name": "JetBrains Mono",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "JetBrainsMono-Italic[wght].ttf",
+        "JetBrainsMono[wght].ttf"
+      ],
+      "allFontFiles": [
+        "JetBrainsMono-Italic[wght].ttf",
+        "JetBrainsMono[wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "JetBrainsMono-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "fail",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "round form with ascender (Russian italic)",
+            "engineKind": "round",
+            "geometry": {
+              "kind": "round (∂, ascender)",
+              "top": 730,
+              "bottom": -10,
+              "xHeight": 550
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "г"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "г"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the round form with ascender (Russian italic)"
+            }
+          ],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "JetBrainsMono[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "jetbrains-mono-kmk"
+    },
+    {
+      "dir": "ofl/ibmplexmono",
+      "name": "IBM Plex Mono",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "IBMPlexMono-Bold.ttf",
+        "IBMPlexMono-BoldItalic.ttf",
+        "IBMPlexMono-Italic.ttf",
+        "IBMPlexMono-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "IBMPlexMono-Bold.ttf",
+        "IBMPlexMono-BoldItalic.ttf",
+        "IBMPlexMono-ExtraLight.ttf",
+        "IBMPlexMono-ExtraLightItalic.ttf",
+        "IBMPlexMono-Italic.ttf",
+        "IBMPlexMono-Light.ttf",
+        "IBMPlexMono-LightItalic.ttf",
+        "IBMPlexMono-Medium.ttf",
+        "IBMPlexMono-MediumItalic.ttf",
+        "IBMPlexMono-Regular.ttf",
+        "IBMPlexMono-SemiBold.ttf",
+        "IBMPlexMono-SemiBoldItalic.ttf",
+        "IBMPlexMono-Thin.ttf",
+        "IBMPlexMono-ThinItalic.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "IBMPlexMono-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "IBMPlexMono-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 528,
+              "bottom": -212,
+              "xHeight": 528
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "IBMPlexMono-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 528,
+              "bottom": -212,
+              "xHeight": 528
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": true,
+          "reconstructed": [
+            "г",
+            "п",
+            "т",
+            "ѓ",
+            "д"
+          ],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "yes",
+          "actions": [
+            "reconstruct г",
+            "reconstruct п",
+            "reconstruct т",
+            "reconstruct ѓ",
+            "reconstruct д",
+            "add-langsys"
+          ],
+          "warnings": [
+            "Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing."
+          ]
+        },
+        {
+          "file": "IBMPlexMono-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": "pass with notes",
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [
+        "Plex"
+      ],
+      "slug": "kmk-mono-1"
+    },
+    {
+      "dir": "ofl/firacode",
+      "name": "Fira Code",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "FiraCode[wght].ttf"
+      ],
+      "allFontFiles": [
+        "FiraCode[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "FiraCode[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "fira-code"
+    },
+    {
+      "dir": "ofl/robotomono",
+      "name": "Roboto Mono",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "RobotoMono-Italic[wght].ttf",
+        "RobotoMono[wght].ttf"
+      ],
+      "allFontFiles": [
+        "RobotoMono-Italic[wght].ttf",
+        "RobotoMono[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "RobotoMono-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "as-published",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1082,
+              "bottom": -318,
+              "xHeight": 1082
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "RobotoMono[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "roboto-mono"
+    },
+    {
+      "dir": "ofl/ptmono",
+      "name": "PT Mono",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "PTM55FT.ttf"
+      ],
+      "allFontFiles": [
+        "PTM55FT.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "PTM55FT.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "PT Sans",
+        "PT Serif",
+        "PT Mono",
+        "ParaType"
+      ],
+      "reservedFromLicence": [
+        "PT Sans",
+        "PT Serif",
+        "PT Mono",
+        "ParaType"
+      ],
+      "slug": "kmk-mono-2"
+    },
+    {
+      "dir": "ofl/sourcecodepro",
+      "name": "Source Code Pro",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "SourceCodePro-Italic[wght].ttf",
+        "SourceCodePro[wght].ttf"
+      ],
+      "allFontFiles": [
+        "SourceCodePro-Italic[wght].ttf",
+        "SourceCodePro[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "SourceCodePro-Italic[wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "fail",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "missing",
+            "engineKind": "other",
+            "geometry": {
+              "kind": "print (no tail, no ascender)",
+              "top": 660,
+              "bottom": 0,
+              "xHeight": 660
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "АБВГДЃЕЖЗЅИЈКЛЉМНЊОПРСТЌУФХЦЧЏШабвгдѓежзѕијклљмнњопрстќуфхцчџшѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the missing"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "missing-letters",
+              "letters": "АБВГДЃЕЖЗИКЛЉМНЊОПРСТЌУФХЦЧЏШабвгдѓежзиклљмнњопрстќуфхцчџшѐѝ"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "This italic keeps printed letters, so its д should be the printed д on its foot bar, slanted; it is the missing"
+            }
+          ],
+          "italicBe": "standard",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-add Ѕ",
+            "cmap-add Ј",
+            "cmap-add ѕ",
+            "cmap-add ј"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "SourceCodePro[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Source"
+      ],
+      "reservedFromLicence": [
+        "Source"
+      ],
+      "slug": "source-code-pro"
+    },
+    {
+      "dir": "ofl/notosansmono",
+      "name": "Noto Sans Mono",
+      "category": "monospace",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": "monospace",
+      "licence": "OFL",
+      "files": [
+        "NotoSansMono[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "NotoSansMono[wdth,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "NotoSansMono[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "noto-sans-mono"
+    },
+    {
+      "dir": "ofl/unbounded",
+      "name": "Unbounded",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Unbounded[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Unbounded[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Unbounded[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "unbounded"
+    },
+    {
+      "dir": "ofl/russoone",
+      "name": "Russo One",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "RussoOne-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "RussoOne-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "RussoOne-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Russo"
+      ],
+      "reservedFromLicence": [
+        "Russo"
+      ],
+      "slug": "kmk-sans-3"
+    },
+    {
+      "dir": "ofl/tektur",
+      "name": "Tektur",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Tektur[wdth,wght].ttf"
+      ],
+      "allFontFiles": [
+        "Tektur[wdth,wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Tektur[wdth,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "tektur"
+    },
+    {
+      "dir": "ofl/rubikmonoone",
+      "name": "Rubik Mono One",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "RubikMonoOne-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "RubikMonoOne-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "RubikMonoOne-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "rubik-mono-one"
+    },
+    {
+      "dir": "ofl/alice",
+      "name": "Alice",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Alice-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Alice-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Alice-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "alice"
+    },
+    {
+      "dir": "ofl/oswald",
+      "name": "Oswald",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Oswald[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Oswald[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Oswald[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "oswald"
+    },
+    {
+      "dir": "ofl/yesevaone",
+      "name": "Yeseva One",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "YesevaOne-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "YesevaOne-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "YesevaOne-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Yeseva"
+      ],
+      "reservedFromLicence": [
+        "Yeseva"
+      ],
+      "slug": "yeseva-one"
+    },
+    {
+      "dir": "ofl/forum",
+      "name": "Forum",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Forum-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Forum-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Forum-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [
+        "Forum"
+      ],
+      "slug": "forum"
+    },
+    {
+      "dir": "ofl/comfortaa",
+      "name": "Comfortaa",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Comfortaa[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Comfortaa[wght].ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "Comfortaa[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "bulgarian-forms-default",
+              "letters": "гпт",
+              "alsoTagged": true
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "bulgarian-forms-default",
+              "letters": "гпт",
+              "alsoTagged": true
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Comfortaa"
+      ],
+      "reservedFromLicence": [
+        "Comfortaa"
+      ]
+    },
+    {
+      "dir": "ofl/lobster",
+      "name": "Lobster",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Lobster-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Lobster-Regular.ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "Lobster-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Lobster"
+      ],
+      "reservedFromLicence": [
+        "Lobster"
+      ]
+    },
+    {
+      "dir": "ofl/ruslandisplay",
+      "name": "Ruslan Display",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "RuslanDisplay-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "RuslanDisplay-Regular.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "RuslanDisplay-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [
+        "Ruslan",
+        "Ruslan Display"
+      ],
+      "slug": "kmk-display-1"
+    },
+    {
+      "dir": "ofl/marckscript",
+      "name": "Marck Script",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "MarckScript-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "MarckScript-Regular.ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "MarckScript-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [
+        "Marck Script"
+      ],
+      "reservedFromLicence": [
+        "Marck Script"
+      ]
+    },
+    {
+      "dir": "ofl/greatvibes",
+      "name": "Great Vibes",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "GreatVibes-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "GreatVibes-Regular.ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "GreatVibes-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гп"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гп"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": []
+    },
+    {
+      "dir": "ofl/caveat",
+      "name": "Caveat",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Caveat[wght].ttf"
+      ],
+      "allFontFiles": [
+        "Caveat[wght].ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "Caveat[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": []
+    },
+    {
+      "dir": "ofl/neucha",
+      "name": "Neucha",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Neucha.ttf"
+      ],
+      "allFontFiles": [
+        "Neucha.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "Neucha.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "neucha-kmk"
+    },
+    {
+      "dir": "ofl/badscript",
+      "name": "Bad Script",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "BadScript-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "BadScript-Regular.ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "BadScript-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гп"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гп"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": []
+    },
+    {
+      "dir": "ofl/pacifico",
+      "name": "Pacifico",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Pacifico-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Pacifico-Regular.ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "Pacifico-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": []
+    },
+    {
+      "dir": "ofl/comforter",
+      "name": "Comforter",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Comforter-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Comforter-Regular.ttf"
+      ],
+      "outcome": "failed",
+      "styles": [
+        {
+          "file": "Comforter-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "fail",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [
+            {
+              "code": "missing-letters",
+              "letters": "ѐѝ"
+            },
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "faultsAfter": [
+            {
+              "code": "wrong-cursive-forms",
+              "letters": "гпт"
+            }
+          ],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "add-glyph ѐ",
+            "add-glyph ѝ",
+            "add-glyph Ѐ",
+            "add-glyph Ѝ"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": []
+    },
+    {
+      "dir": "ofl/amaticsc",
+      "name": "Amatic SC",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "AmaticSC-Bold.ttf",
+        "AmaticSC-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "AmaticSC-Bold.ttf",
+        "AmaticSC-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "AmaticSC-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        },
+        {
+          "file": "AmaticSC-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "amatic-sc"
+    },
+    {
+      "dir": "ofl/kurale",
+      "name": "Kurale",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Kurale-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Kurale-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Kurale-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "kurale"
+    },
+    {
+      "dir": "ofl/playpensans",
+      "name": "Playpen Sans",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "PlaypenSans[wght].ttf"
+      ],
+      "allFontFiles": [
+        "PlaypenSans[wght].ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "PlaypenSans[wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "playpen-sans"
+    },
+    {
+      "dir": "ofl/pangolin",
+      "name": "Pangolin",
+      "category": "cursive",
+      "metaCategory": "HANDWRITING",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "Pangolin-Regular.ttf"
+      ],
+      "allFontFiles": [
+        "Pangolin-Regular.ttf"
+      ],
+      "outcome": "as-published",
+      "styles": [
+        {
+          "file": "Pangolin-Regular.ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "pangolin"
+    },
+    {
+      "dir": "ofl/shantellsans",
+      "name": "Shantell Sans",
+      "category": "display",
+      "metaCategory": "DISPLAY",
+      "categoryOverride": null,
+      "licence": "OFL",
+      "files": [
+        "ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+        "ShantellSans[BNCE,INFM,SPAC,wght].ttf"
+      ],
+      "allFontFiles": [
+        "ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+        "ShantellSans[BNCE,INFM,SPAC,wght].ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 496,
+              "bottom": -141,
+              "xHeight": 497
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl MKD)",
+            "keep-langsys"
+          ],
+          "warnings": []
+        },
+        {
+          "file": "ShantellSans[BNCE,INFM,SPAC,wght].ttf",
+          "label": "Regular",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ],
+          "warnings": []
+        }
+      ],
+      "engineVersion": "b3eb4f6ecf92",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-09",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "shantell-sans-kmk"
+    }
+  ]
+}

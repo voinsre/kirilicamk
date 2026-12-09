@@ -1,0 +1,248 @@
+import Link from "next/link";
+import { Suspense } from "react";
+import { notFound } from "next/navigation";
+import FontSpecimen from "@/components/FontSpecimen";
+import ItalicGate from "@/components/ItalicGate";
+import { formatDate, getDict, isLocale, listLetters, styleLabel, type Locale } from "@/lib/i18n";
+import { pageMeta } from "@/lib/meta";
+import { MK_EXTRA, MK_PAIRS, cpShort, fileName, formatBytes, getFont, getFonts, canSet, italicTrusted, previewStyle, weightRange } from "@/lib/fonts";
+import type { FontStyle, LibraryFont } from "@/lib/catalog";
+
+export async function generateStaticParams() {
+  return getFonts().map((f) => ({ slug: f.slug }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/fonts/[slug]">) {
+  const { lang, slug } = await params;
+  const font = getFont(slug);
+  if (!isLocale(lang) || !font) return {};
+  const d = getDict(lang);
+  const desc =
+    lang === "mk"
+      ? `${font.name}: ${d.cat[font.category].toLowerCase()} фонт за македонска кирилица, направен од ${font.originalName}. ${font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}, бесплатно преземање.`
+      : `${font.name}: a ${d.cat[font.category].toLowerCase()} font for Macedonian Cyrillic, built from ${font.originalName}. ${font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}, free download.`;
+  return pageMeta(lang, `/fonts/${font.slug}`, font.name, desc);
+}
+
+const SPECIMEN = "Ѕидарски пејзаж: шугав билмез со чудење џвака ќофте и кељ на туѓ цех.";
+const FORMS = ["б", "г", "д", "п", "т", "ѓ"];
+
+function faceRules(font: LibraryFont) {
+  return font.styles
+    .map((s) => {
+      const w = s.axes.find((a) => a.tag === "wght");
+      return `@font-face{font-family:"${s.cssFamily}";src:url("${s.webFile}");font-style:${s.italic ? "italic" : "normal"};font-weight:${w ? `${w.min} ${w.max}` : s.weight};font-display:block}`;
+    })
+    .join("");
+}
+
+const faceStyle = (s: FontStyle) => ({ fontFamily: `"${s.cssFamily}", var(--sans)`, fontStyle: s.italic ? "italic" : "normal", fontWeight: s.weight });
+
+function Alphabet({ s, label }: { s: FontStyle; label: string }) {
+  return (
+    <>
+      <p className="alpha-label">{label}</p>
+      <ul className="alpha" lang="mk">
+        {MK_PAIRS.map(([u, l]) => (
+          <li key={u}>
+            <span className="g" style={faceStyle(s)}>{u}{l}</span>
+            <small>{cpShort(u)} · {cpShort(l)}</small>
+          </li>
+        ))}
+        {MK_EXTRA.map((c) => (
+          <li key={c}>
+            <span className="g" style={faceStyle(s)}>{c}</span>
+            <small>{cpShort(c)}</small>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+// The whole page depends on the slug, so it renders inside Suspense: the shared App Shell stays
+// reusable across links (Partial Prefetching) and every slug is still prerendered in full at build time.
+export default function FontPage({ params }: PageProps<"/[lang]/fonts/[slug]">) {
+  return (
+    <Suspense fallback={<section className="sec wrap" aria-busy="true"><div className="grid"><div className="main" style={{ minHeight: "80vh" }} /></div></section>}>
+      <FontBody params={params} />
+    </Suspense>
+  );
+}
+
+async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">["params"] }) {
+  const { lang, slug } = await params;
+  const font = getFont(slug);
+  if (!isLocale(lang) || !font) notFound();
+  const L: Locale = lang;
+  const d = getDict(L);
+  const t = d.font;
+  const upright = font.styles.find((s) => !s.italic);
+  const mkItalic = font.styles.find((s) => s.italic && s.macedonianItalic === "yes");
+  // italic rule (lib/fonts.ts): only a trusted italic is ever set in Cyrillic; ItalicGate adds the browser check
+  const anyItalic = mkItalic ?? font.styles.find((s) => s.italic && italicTrusted(s));
+  const untrustedItalic = !anyItalic && font.styles.some((s) => s.italic);
+  const hidden = <p className="msg" style={{ fontSize: "var(--t-ui)" }}>{t.italicHidden}</p>;
+  const wr = weightRange(font);
+  const licence = font.licence === "OFL-1.1" ? "SIL Open Font License 1.1" : "Apache License 2.0";
+  const rebuiltStyles = font.styles.filter((s) => s.rebuilt && s.changes.length);
+  const builtStyles = font.styles.filter((s) => s.reconstructedLetters?.length);
+  const builtNotes = Object.fromEntries(builtStyles.map((s) => [s.id, t.builtShort.replace("{l}", listLetters(s.reconstructedLetters, L))]));
+  const reasonText = (code: string, reason: string) =>
+    L === "en" ? reason
+      : code === "no-macedonian-italic" ? t.reasonNoMkItalic
+      : code === "missing-letters" ? `${t.reasonMissing}: ${reason.replace(/^Missing\s*/i, "")}`
+      : code === "awaiting-new-name" ? t.reasonAwaitingName
+      : reason;
+  const styleLabels = Object.fromEntries(font.styles.map((s) => [s.label, styleLabel(s.label, L)]));
+  const fileSizes = Object.fromEntries(font.styles.map((s) => [s.id, `${fileName(s.file)}, ${formatBytes(s.bytes, L)}`]));
+  const factWeights = (font.weights === "variable" ? d.lib.factVar : font.weights === "multiple" ? d.lib.factMulti : d.lib.factSingle)
+    .replace("{a}", String(wr.min)).replace("{b}", String(wr.max));
+
+  return (
+    <section className="sec wrap">
+      <style>{faceRules(font)}</style>
+      <div className="grid">
+        <div className="rail">
+          <b><Link className="bar" href={`/${L}/fonts`}>{d.lib.rail}</Link></b>
+          <span>{d.cat[font.category]}</span>
+        </div>
+        <div className="main">
+          <div className="fhead">
+            <h1 className="page-h1" style={canSet(previewStyle(font), font.name) ? faceStyle(previewStyle(font)) : undefined}>{font.name}</h1>
+            <a className="btn" href={font.zipFile} download>
+              <span>{d.download}</span><i className="arrow down"></i>
+            </a>
+          </div>
+          {font.name !== font.originalName && (
+            <p className="based">{t.basedOn} <b>{font.originalName}</b></p>
+          )}
+          <div className="fhead-facts">
+            <span>{d.cat[font.category]}</span>
+            <span>{factWeights}</span>
+            <span>{font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}</span>
+            <span className="ok">{d.letters31}</span>
+            {font.hasMacedonianItalic && <span>{d.lib.factMkItalic}</span>}
+            <span>{font.status === "rebuilt-mk" ? d.lib.statusRebuilt : d.lib.statusPublished}</span>
+            <span>{d.tested} {formatDate(font.testedAt, L)}</span>
+          </div>
+
+          <FontSpecimen
+            styles={font.styles}
+            lang={L}
+            initial={SPECIMEN}
+            first={Math.max(0, font.styles.indexOf(previewStyle(font)))}
+            fileSizes={fileSizes}
+            builtNotes={builtNotes}
+            t={{ size: d.size, sizePx: d.sizePx, download: d.download, specimen: t.specimen, variable: t.variable, styleLabels }}
+          />
+
+          <div className="blocks" style={{ marginTop: "var(--s6)" }}>
+            <section className="full">
+              <div className="sub-h"><h2>{t.alphabet}</h2><span>{t.alphabetNote}</span></div>
+              {upright && <Alphabet s={upright} label={`${styleLabel(upright.label, L)} · ${t.upright}`} />}
+              {anyItalic && (
+                <ItalicGate style={anyItalic} fallback={hidden}>
+                  <Alphabet s={anyItalic} label={`${styleLabel(anyItalic.label, L)} · ${t.italic}`} />
+                </ItalicGate>
+              )}
+              {untrustedItalic && hidden}
+            </section>
+
+            {anyItalic && (
+              <section className="full">
+                <div className="sub-h"><h2>{t.italicForms}</h2><span>{t.italicFormsNote}</span></div>
+                <ItalicGate style={anyItalic} fallback={hidden}>
+                <ul className="forms" lang="mk">
+                  {FORMS.map((c) => (
+                    <li key={c}>
+                      <span className="g" style={faceStyle(anyItalic)}>{c}</span>
+                      <small>U+{cpShort(c)}</small>
+                    </li>
+                  ))}
+                </ul>
+                </ItalicGate>
+                {font.italicBe && <p>{font.italicBe === "serbian-type" ? t.beSerbian : t.beStandard}</p>}
+              </section>
+            )}
+
+            <section>
+              <div className="sub-h"><h2>{t.status}</h2></div>
+              {builtStyles.length > 0 && (
+                // letters the tool reconstructed from the font's own shapes: said plainly, never called "experimental"
+                <div className="built">
+                  <p className="tag" style={{ fontSize: "var(--t-ui)", margin: "0 0 var(--s2)" }}>{t.builtTitle}</p>
+                  {builtStyles.map((s) => (
+                    <p key={s.id}>{t.built.replace("{s}", styleLabel(s.label, L)).replace("{l}", listLetters(s.reconstructedLetters, L))}</p>
+                  ))}
+                </div>
+              )}
+              {rebuiltStyles.length ? (
+                <>
+                  <p>{t.rebuilt}</p>
+                  <dl className="checks">
+                    {rebuiltStyles.map((s) => (
+                      <div key={s.id}>
+                        <dt>{styleLabel(s.label, L)}</dt>
+                        <dd>{s.changes.map((c, i) => <span key={i} style={{ display: "block", fontWeight: 400 }} lang="en">{c}</span>)}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </>
+              ) : (
+                <p>{t.asPublished}</p>
+              )}
+              {font.excludedStyles.length > 0 && (
+                <>
+                  <div className="sub-h" style={{ marginTop: "var(--s5)" }}><h2>{t.excluded}</h2></div>
+                  <p>{t.excludedNote}</p>
+                  <dl className="checks">
+                    {font.excludedStyles.map((x, i) => (
+                      <div key={i}>
+                        <dt>{styleLabel(x.label, L)}</dt>
+                        <dd style={{ fontWeight: 400 }}>{reasonText(x.reasonCode, x.reason)}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </>
+              )}
+            </section>
+
+            <section>
+              <div className="sub-h"><h2>{t.original}</h2></div>
+              <dl className="checks">
+                <div><dt>{t.basedOn}</dt><dd>{font.originalName}</dd></div>
+                <div><dt>{t.source}</dt><dd><a className="inline-link" href={font.source.url} rel="noopener">{font.source.repo}/{font.source.path}</a></dd></div>
+                <div><dt>{t.licence}</dt><dd><a className="inline-link" href={font.licenceFile}>{licence}</a></dd></div>
+                <div><dt>{t.copyright}</dt><dd style={{ fontWeight: 400 }}>{font.copyright}</dd></div>
+                {font.reservedFontNames.length > 0 && <div><dt>{t.rfn}</dt><dd>{font.reservedFontNames.join(", ")}</dd></div>}
+                <div><dt>{d.tested}</dt><dd>{formatDate(font.testedAt, L)}</dd></div>
+              </dl>
+              <p style={{ fontSize: "var(--t-ui)", marginTop: "var(--s3)" }}>{t.credit}</p>
+            </section>
+
+            <section className="full">
+              <div className="sub-h"><h2>{t.downloads}</h2></div>
+              <ul className="dl-list">
+                <li>
+                  <span>{t.zip}</span>
+                  <a className="bar" href={font.zipFile} download>{d.download} <small>&nbsp;{fileName(font.zipFile)}</small></a>
+                </li>
+                {font.styles.map((s) => (
+                  <li key={s.id}>
+                    <span>{styleLabel(s.label, L)} <small>{formatBytes(s.bytes, L)}</small></span>
+                    <a className="bar" href={s.file} download>{d.download} <small>&nbsp;{fileName(s.file)}</small></a>
+                  </li>
+                ))}
+                <li>
+                  <span>{t.licenceText}</span>
+                  <a className="bar" href={font.licenceFile}>{fileName(font.licenceFile)}</a>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

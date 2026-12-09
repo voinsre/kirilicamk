@@ -1,0 +1,95 @@
+{
+  "configVersion": 6,
+  "_about": "Target forms for Macedonian Cyrillic. This file is the single definition of 'correct Macedonian'. Change it and re-run; no code changes are needed. Sources: localfonts.eu/?p=2137 and typedrawers.com/discussion/comment/28689.",
+
+  "language": { "openTypeTag": "MKD ", "bcp47": "mk", "script": "cyrl" },
+
+  "letters": {
+    "upper": "АБВГДЃЕЖЗЅИЈКЛЉМНЊОПРСТЌУФХЦЧЏШ",
+    "lower": "абвгдѓежзѕијклљмнњопрстќуфхцчџш",
+    "accented": "ѐѝ",
+    "recommended": "ЀЍ"
+  },
+
+  "locl": {
+    "_about": "Which OpenType language systems may supply localized forms, in order of preference, and which are only reported.",
+    "sourceLanguages": ["MKD", "SRB"],
+    "reportLanguages": ["MKD", "SRB", "BGR"]
+  },
+
+  "forms": {
+    "_about": "Per-letter policy. 'localized' = use the font's Macedonian form, else its Serbian form. 'preferred' = same sources as 'localized', but a font that has no such form keeps its standard letter and is not treated as faulty. 'font-mkd-only' = change only if the font's own MKD rules change it (never borrow from Serbian). 'keep' = never change, only report.",
+    "_decisions": "Owner decisions of 2026-12-09: italic б takes the Serbian-type shape in every fixed font that contains it ('preferred'); italic ѓ ('barred', owner decision 2026-12-09, replacing 'follows the font'): in every cursive italic ѓ is the barred г plus the font's acute, matching its г; the font's own MKD ѓ is used where it already is that, otherwise it is built, in the default fix too. Owner: 'B barred g with accent just hte accent needs to be properly placed'. Uppercase Ѓ is unchanged. Upright fonts are never touched. Italic д ('by-style', owner's choice from a numbered sheet, 2026-12-09: '3 and 2 can work' for cursive italics, and 'option 4 is for the pritind italic'): in a cursive italic the default must be the g-like form with a tail below the line, taken from the font's MKD rules if that form is g-like, otherwise from its SRB rules; the round form with an ascender (Russian) is wrong. In an italic that keeps printed, upright letter structure (a slanted upright) the default must be the printed д standing on its foot bar. The shape is decided from the outline, not from which feature supplied the glyph.",
+    "upright": {},
+    "italic": {
+      "г": "localized",
+      "д": "by-style",
+      "п": "localized",
+      "т": "localized",
+      "б": "preferred",
+      "ѓ": "barred"
+    }
+  },
+
+  "alias": {
+    "_about": "Missing Cyrillic letters that are identical to a Latin letter: point the code point at the Latin glyph.",
+    "Ѕ": "S", "ѕ": "s", "Ј": "J", "ј": "j"
+  },
+
+  "compose": {
+    "_about": "Missing accented letters: base + the font's own accent. 'precedents' are existing letters whose accent placement is copied. 'sameAs' = [latin base, latin accented]: if the Cyrillic base is the same glyph as the Latin base, reuse the Latin accented glyph.",
+    "Ѓ": { "base": "Г", "mark": "acute", "precedents": "ЌŃĆŚÓÉ" },
+    "ѓ": { "base": "г", "mark": "acute", "precedents": "ќńćśóé" },
+    "Ќ": { "base": "К", "mark": "acute", "precedents": "ЃŃĆŚÓÉ" },
+    "ќ": { "base": "к", "mark": "acute", "precedents": "ѓńćśóé" },
+    "Ѐ": { "base": "Е", "mark": "grave", "precedents": "ÈЍÙÒÀ", "sameAs": ["E", "È"] },
+    "ѐ": { "base": "е", "mark": "grave", "precedents": "èѝùòà", "sameAs": ["e", "è"] },
+    "Ѝ": { "base": "И", "mark": "grave", "precedents": "ЀÈÙÒÀ" },
+    "ѝ": { "base": "и", "mark": "grave", "precedents": "ѐèùòà" }
+  },
+
+  "experimentalCompose": {
+    "_about": "Tier 3 only, and only when the caller passes experimental: true (owner decision of 2026-12-09: offered behind a clearly labelled experimental switch in the tool, never in the library). Italic fonts with no localized forms: build them from the font's own letters plus a bar. 'barWidth' = bar width as a fraction of the base letter's width (null = use the font's macron as drawn). There is no recipe for д.",
+    "г": { "base": "ı", "mark": "macron", "precedents": "īū", "barWidth": null },
+    "п": { "base": "и", "mark": "macron", "precedents": "ūī", "barWidth": 0.66 },
+    "т": { "base": "ш", "mark": "macron", "precedents": "ūī", "barWidth": 0.66 }
+  },
+
+  "reconstruct": {
+    "_about": "Tier 4, run only with reconstruct: true. For true italics whose designer drew no Macedonian г п т: the letter is the font's own ı / и / ш plus a bar DRAWN to match the font. The numbers come from measuring 14 typefaces that have designed forms (test/calibrate.py): the bar has the weight and height of the font's lowercase macron (or of the font's own barred letters where some exist); on г it sits where the font puts its macron on ī; on п and т it starts and ends 'insetInStems' stem widths inside the outer stems; its ends are cut at the slant of the font's macron. ѓ is the barred г plus the font's acute, raised so the gap above the bar is the accent's usual gap less 'acuteGapReduction'. д is never reconstructed (it keeps its round form). б is taken from the font's Greek delta only in low-contrast (sans) faces.",
+    "letters": {
+      "г": { "base": "ı", "stems": 1, "bar": "macron" },
+      "п": { "base": "и", "stems": 2, "bar": "stems", "maxInsetShare": 0.16 },
+      "т": { "base": "ш", "stems": 3, "bar": "stems", "maxInsetShare": 0.11 }
+    },
+    "insetInStems": 0.75,
+    "geWidthInStems": 3.2,
+    "acuteGapReduction": 0,
+    "minAcuteGap": 0.035,
+    "minAcuteGapInBars": 0.7,
+    "maxAcuteGapFloor": 0.07,
+    "beFromDelta": true, "deFromLatinG": true, "deFromQAndJ": true,
+    "beMinContrastRatio": 0.75
+  },
+
+  "traditional": {
+    "_about": "Fonts whose default letters are the Bulgarian forms (Sofia Sans). If one of these languages' locl rules replaces at least 'minMarkers' of the marker letters, the font's defaults are taken to be Bulgarian and every Macedonian letter that rule replaces is made the default. Applies to upright and italic.",
+    "sourceLanguages": ["RUS", "UKR", "BEL"],
+    "markerLetters": "вжзклюДЛФ",
+    "minMarkers": 4
+  },
+
+  "marks": {
+    "_about": "Code points (hex) and glyph names used to find the font's own accents.",
+    "acute":  { "spacing": "00B4", "combining": "0301", "names": ["acute", "acutecomb", "uni0301"] },
+    "grave":  { "spacing": "0060", "combining": "0300", "names": ["grave", "gravecomb", "uni0300"] },
+    "macron": { "spacing": "00AF", "combining": "0304", "names": ["macron", "macroncomb", "uni0304", "uni00AF"] }
+  },
+
+  "naming": {
+    "_about": "Owner decision of 2026-12-09: the output family is '<original family> <suffix>' when the font declares no Reserved Font Name. A name that contains a Reserved Font Name is never written: the caller's familyName is used if it is clean, otherwise '<reservedFallback> <4 hex digits>' (a placeholder derived from the original name).",
+    "suffix": "MK",
+    "reservedFallback": "MK Font",
+    "experimentalSuffix": "MK Experimental"
+  }
+}
