@@ -9,7 +9,7 @@ type Node = Record<string, unknown>;
 
 const ORG = `${SITE}/#org`;
 const WEBSITE = `${SITE}/#website`;
-const LICENCE_URL = { "OFL-1.1": "https://openfontlicense.org/open-font-license-official-text/", "Apache-2.0": "https://www.apache.org/licenses/LICENSE-2.0" };
+const LICENCE_URL = { "OFL-1.1": "https://openfontlicense.org/open-font-license-official-text/", "Apache-2.0": "https://www.apache.org/licenses/LICENSE-2.0", "Bitstream-Vera": "https://dejavu-fonts.github.io/License.html" };
 const HOME = { mk: "Почетна", en: "Home" };
 
 const org: Node = {

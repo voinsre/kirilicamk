@@ -9,7 +9,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import type { LibraryFont } from "@/lib/catalog";
+import { LICENCE_SHORT, type LibraryFont } from "@/lib/catalog";
 import { fontCount, listLetters, type Dict, type Locale } from "@/lib/i18n";
 import { hasUpright, previewStyle, specimenText, weightRange } from "@/lib/fonts";
 import { LikeButton, StatBadge, trackDownload, useEngageStats, type EngageStats } from "@/components/engage";
@@ -154,7 +154,7 @@ function Row({ font, lang, t, text, size, italicFirst, cat }: {
         <div className="facts">
           <span>{cat}</span>
           <span>{weightFact.replace("{a}", String(wr.min)).replace("{b}", String(wr.max))}</span>
-          <span>{font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}</span>
+          <span>{LICENCE_SHORT[font.licence]}</span>
           <span className="ok">{t.letters31}</span>
           {font.hasMacedonianItalic && <span className="tg">{t.factMkItalic}</span>}
           {font.status === "rebuilt-mk" && <span className="tg">{t.statusRebuilt}</span>}

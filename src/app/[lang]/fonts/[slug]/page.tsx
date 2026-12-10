@@ -9,7 +9,7 @@ import { fit, pageMeta, SITE } from "@/lib/meta";
 import { fontNode, pageGraph } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
 import { MK_EXTRA, MK_PAIRS, SEVEN, cpShort, fileName, formatBytes, getFont, getFonts, canSet, italicTrusted, previewStyle, weightRange } from "@/lib/fonts";
-import type { FontStyle, LibraryFont } from "@/lib/catalog";
+import { LICENCE_LONG, LICENCE_SHORT, type FontStyle, type LibraryFont } from "@/lib/catalog";
 
 export async function generateStaticParams() {
   return getFonts().map((f) => ({ slug: f.slug }));
@@ -18,7 +18,7 @@ export async function generateStaticParams() {
 // One sentence that says what the font is, used for the search description and the structured data.
 function describe(font: LibraryFont, lang: Locale): string {
   const cat = getDict(lang).cat[font.category].toLowerCase();
-  const lic = font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0";
+  const lic = LICENCE_SHORT[font.licence];
   const n = font.styles.length;
   const rebuilt = font.status === "rebuilt-mk";
   const mk = lang === "mk";
@@ -109,7 +109,7 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
   const wr = weightRange(font);
   // waterfall: the upright, or a trusted italic behind the browser check
   const wfStyle = upright ?? anyItalic;
-  const licence = font.licence === "OFL-1.1" ? "SIL Open Font License 1.1" : "Apache License 2.0";
+  const licence = LICENCE_LONG[font.licence];
   const rebuiltStyles = font.styles.filter((s) => s.rebuilt && s.changes.length);
   const builtStyles = font.styles.filter((s) => s.reconstructedLetters?.length);
   const builtNotes = Object.fromEntries(builtStyles.map((s) => [s.id, t.builtShort.replace("{l}", listLetters(s.reconstructedLetters, L))]));
@@ -161,7 +161,7 @@ async function FontBody({ params }: { params: PageProps<"/[lang]/fonts/[slug]">[
           <div className="fhead-facts">
             <span>{d.cat[font.category]}</span>
             <span>{factWeights}</span>
-            <span>{font.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0"}</span>
+            <span>{LICENCE_SHORT[font.licence]}</span>
             <span className="ok">{d.letters31}</span>
             {font.hasMacedonianItalic && <span>{d.lib.factMkItalic}</span>}
             <span>{font.status === "rebuilt-mk" ? d.lib.statusRebuilt : d.lib.statusPublished}</span>

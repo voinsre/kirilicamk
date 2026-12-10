@@ -1,6 +1,240 @@
 {
-  "generatedAt": "2026-12-09T18:11:04.089Z",
+  "generatedAt": "2026-12-10T16:04:17.111Z",
   "styles": {
+    "/fonts/dejavu-sans-kmk/DejaVuSansKMK.ttf": {
+      "source": "fonts-src/google/dejavusans/DejaVuSans.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-sans-kmk/DejaVuSansKMK-Bold.ttf": {
+      "source": "fonts-src/google/dejavusans/DejaVuSans-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-sans-kmk/DejaVuSansKMK-Oblique.ttf": {
+      "source": "fonts-src/google/dejavusans/DejaVuSans-Oblique.ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-sans-kmk/DejaVuSansKMK-BoldOblique.ttf": {
+      "source": "fonts-src/google/dejavusans/DejaVuSans-BoldOblique.ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK.ttf": {
+      "source": "fonts-src/google/dejavusanscondensed/DejaVuSansCondensed.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-Bold.ttf": {
+      "source": "fonts-src/google/dejavusanscondensed/DejaVuSansCondensed-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-Oblique.ttf": {
+      "source": "fonts-src/google/dejavusanscondensed/DejaVuSansCondensed-Oblique.ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-BoldOblique.ttf": {
+      "source": "fonts-src/google/dejavusanscondensed/DejaVuSansCondensed-BoldOblique.ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK.ttf": {
+      "source": "fonts-src/google/dejavusansmono/DejaVuSansMono.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-Bold.ttf": {
+      "source": "fonts-src/google/dejavusansmono/DejaVuSansMono-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-Oblique.ttf": {
+      "source": "fonts-src/google/dejavusansmono/DejaVuSansMono-Oblique.ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-BoldOblique.ttf": {
+      "source": "fonts-src/google/dejavusansmono/DejaVuSansMono-BoldOblique.ttf",
+      "rebuilt": true,
+      "italicKind": "not-needed",
+      "remaps": [
+        {
+          "char": "б",
+          "source": "locl SRB"
+        }
+      ]
+    },
+    "/fonts/dejavu-serif-kmk/DejaVuSerifKMK.ttf": {
+      "source": "fonts-src/google/dejavuserif/DejaVuSerif.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-Bold.ttf": {
+      "source": "fonts-src/google/dejavuserif/DejaVuSerif-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-Italic.ttf": {
+      "source": "fonts-src/google/dejavuserif/DejaVuSerif-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-BoldItalic.ttf": {
+      "source": "fonts-src/google/dejavuserif/DejaVuSerif-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK.ttf": {
+      "source": "fonts-src/google/dejavuserifcondensed/DejaVuSerifCondensed.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-Bold.ttf": {
+      "source": "fonts-src/google/dejavuserifcondensed/DejaVuSerifCondensed-Bold.ttf",
+      "rebuilt": true,
+      "italicKind": null,
+      "remaps": []
+    },
+    "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-Italic.ttf": {
+      "source": "fonts-src/google/dejavuserifcondensed/DejaVuSerifCondensed-Italic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
+    "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-BoldItalic.ttf": {
+      "source": "fonts-src/google/dejavuserifcondensed/DejaVuSerifCondensed-BoldItalic.ttf",
+      "rebuilt": true,
+      "italicKind": "yes",
+      "remaps": [
+        {
+          "char": "г",
+          "source": "locl MKD"
+        },
+        {
+          "char": "д",
+          "source": "locl MKD"
+        },
+        {
+          "char": "п",
+          "source": "locl MKD"
+        },
+        {
+          "char": "т",
+          "source": "locl MKD"
+        },
+        {
+          "char": "б",
+          "source": "locl MKD"
+        }
+      ]
+    },
     "/fonts/noto-serif-kmk/NotoSerifKMK-Italic-Variable.ttf": {
       "source": "fonts-src/google/notoserif/NotoSerif-Italic[wdth,wght].ttf",
       "rebuilt": true,
@@ -1022,6 +1256,809 @@
     }
   },
   "families": [
+    {
+      "dir": "dejavu/dejavusans",
+      "name": "DejaVu Sans",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "BITSTREAM_VERA",
+      "files": [
+        "DejaVuSans.ttf",
+        "DejaVuSans-Bold.ttf",
+        "DejaVuSans-Oblique.ttf",
+        "DejaVuSans-BoldOblique.ttf"
+      ],
+      "allFontFiles": [
+        "DejaVuSans.ttf",
+        "DejaVuSans-Bold.ttf",
+        "DejaVuSans-Oblique.ttf",
+        "DejaVuSans-BoldOblique.ttf",
+        "DejaVuSans-ExtraLight.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "DejaVuSans.ttf",
+          "label": "Book",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSans-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSans-Oblique.ttf",
+          "label": "Oblique",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1120,
+              "bottom": -283,
+              "xHeight": 1120
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl MKD)",
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSans-BoldOblique.ttf",
+          "label": "Bold Oblique",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1120,
+              "bottom": -283,
+              "xHeight": 1120
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl MKD)",
+            "keep-langsys"
+          ]
+        }
+      ],
+      "engineVersion": "88e3598ea304",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-10",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "dejavu-sans-kmk"
+    },
+    {
+      "dir": "dejavu/dejavusanscondensed",
+      "name": "DejaVu Sans Condensed",
+      "category": "sans-serif",
+      "metaCategory": "SANS_SERIF",
+      "categoryOverride": null,
+      "licence": "BITSTREAM_VERA",
+      "files": [
+        "DejaVuSansCondensed.ttf",
+        "DejaVuSansCondensed-Bold.ttf",
+        "DejaVuSansCondensed-Oblique.ttf",
+        "DejaVuSansCondensed-BoldOblique.ttf"
+      ],
+      "allFontFiles": [
+        "DejaVuSansCondensed.ttf",
+        "DejaVuSansCondensed-Bold.ttf",
+        "DejaVuSansCondensed-Oblique.ttf",
+        "DejaVuSansCondensed-BoldOblique.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "DejaVuSansCondensed.ttf",
+          "label": "Condensed",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSansCondensed-Bold.ttf",
+          "label": "Condensed Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSansCondensed-Oblique.ttf",
+          "label": "Condensed Oblique",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1120,
+              "bottom": -283,
+              "xHeight": 1120
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl MKD)",
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSansCondensed-BoldOblique.ttf",
+          "label": "Condensed Bold Oblique",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1120,
+              "bottom": -283,
+              "xHeight": 1120
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl MKD)",
+            "keep-langsys"
+          ]
+        }
+      ],
+      "engineVersion": "88e3598ea304",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-10",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "dejavu-sans-condensed-kmk"
+    },
+    {
+      "dir": "dejavu/dejavusansmono",
+      "name": "DejaVu Sans Mono",
+      "category": "monospace",
+      "metaCategory": "MONOSPACE",
+      "categoryOverride": null,
+      "licence": "BITSTREAM_VERA",
+      "files": [
+        "DejaVuSansMono.ttf",
+        "DejaVuSansMono-Bold.ttf",
+        "DejaVuSansMono-Oblique.ttf",
+        "DejaVuSansMono-BoldOblique.ttf"
+      ],
+      "allFontFiles": [
+        "DejaVuSansMono.ttf",
+        "DejaVuSansMono-Bold.ttf",
+        "DejaVuSansMono-Oblique.ttf",
+        "DejaVuSansMono-BoldOblique.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "DejaVuSansMono.ttf",
+          "label": "Book",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": []
+        },
+        {
+          "file": "DejaVuSansMono-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": []
+        },
+        {
+          "file": "DejaVuSansMono-Oblique.ttf",
+          "label": "Oblique",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1120,
+              "bottom": -286,
+              "xHeight": 1120
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl SRB)",
+            "add-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSansMono-BoldOblique.ttf",
+          "label": "Bold Oblique",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": false,
+            "want": "printed",
+            "engineLabel": "upright form (printed д standing on a flat bar)",
+            "engineKind": "printed",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1120,
+              "bottom": -286,
+              "xHeight": 1120
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "not-needed",
+          "actions": [
+            "cmap-remap б (locl SRB)",
+            "add-langsys"
+          ]
+        }
+      ],
+      "engineVersion": "88e3598ea304",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-10",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "dejavu-sans-mono-kmk"
+    },
+    {
+      "dir": "dejavu/dejavuserif",
+      "name": "DejaVu Serif",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "BITSTREAM_VERA",
+      "files": [
+        "DejaVuSerif.ttf",
+        "DejaVuSerif-Bold.ttf",
+        "DejaVuSerif-Italic.ttf",
+        "DejaVuSerif-BoldItalic.ttf"
+      ],
+      "allFontFiles": [
+        "DejaVuSerif.ttf",
+        "DejaVuSerif-Bold.ttf",
+        "DejaVuSerif-Italic.ttf",
+        "DejaVuSerif-BoldItalic.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "DejaVuSerif.ttf",
+          "label": "Book",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSerif-Bold.ttf",
+          "label": "Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSerif-Italic.ttf",
+          "label": "Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1093,
+              "bottom": -455,
+              "xHeight": 1063
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 2101 units, above the font's Windows ascent (1901). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.",
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSerif-BoldItalic.ttf",
+          "label": "Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1092,
+              "bottom": -455,
+              "xHeight": 1063
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 2138 units, above the font's Windows ascent (1923). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.",
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ]
+        }
+      ],
+      "engineVersion": "88e3598ea304",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-10",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "dejavu-serif-kmk"
+    },
+    {
+      "dir": "dejavu/dejavuserifcondensed",
+      "name": "DejaVu Serif Condensed",
+      "category": "serif",
+      "metaCategory": "SERIF",
+      "categoryOverride": null,
+      "licence": "BITSTREAM_VERA",
+      "files": [
+        "DejaVuSerifCondensed.ttf",
+        "DejaVuSerifCondensed-Bold.ttf",
+        "DejaVuSerifCondensed-Italic.ttf",
+        "DejaVuSerifCondensed-BoldItalic.ttf"
+      ],
+      "allFontFiles": [
+        "DejaVuSerifCondensed.ttf",
+        "DejaVuSerifCondensed-Bold.ttf",
+        "DejaVuSerifCondensed-Italic.ttf",
+        "DejaVuSerifCondensed-BoldItalic.ttf"
+      ],
+      "outcome": "rebuilt-mk",
+      "styles": [
+        {
+          "file": "DejaVuSerifCondensed.ttf",
+          "label": "Condensed",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSerifCondensed-Bold.ttf",
+          "label": "Condensed Bold",
+          "italic": false,
+          "decision": "as-published",
+          "fixError": null,
+          "de": null,
+          "viaReconstruct": false,
+          "reconstructed": [],
+          "reconFaults": null,
+          "warnings": [
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [],
+          "faultsAfter": [],
+          "italicBe": null,
+          "macedonianItalic": null,
+          "actions": [
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSerifCondensed-Italic.ttf",
+          "label": "Condensed Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1093,
+              "bottom": -455,
+              "xHeight": 1063
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 2101 units, above the font's Windows ascent (1901). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.",
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ]
+        },
+        {
+          "file": "DejaVuSerifCondensed-BoldItalic.ttf",
+          "label": "Condensed Bold Italic",
+          "italic": true,
+          "decision": "rebuilt",
+          "fixError": null,
+          "de": {
+            "cursive": true,
+            "want": "g-like",
+            "engineLabel": "g-like form with descender (Macedonian and Serbian italic)",
+            "engineKind": "g-like",
+            "geometry": {
+              "kind": "g-like",
+              "top": 1092,
+              "bottom": -455,
+              "xHeight": 1063
+            },
+            "mkSame": true,
+            "geoAgrees": true
+          },
+          "viaReconstruct": false,
+          "reconstructed": [
+            "ѓ"
+          ],
+          "reconFaults": null,
+          "warnings": [
+            "ѓ: the accent reaches 2138 units, above the font's Windows ascent (1923). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.",
+            "ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.",
+            "This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it."
+          ],
+          "faultsBefore": [
+            {
+              "code": "no-macedonian-italic",
+              "letters": "гпт"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "д",
+              "text": "Italic д should be the Macedonian g-like form (tail below the line); it is the round form with ascender (Russian italic)"
+            },
+            {
+              "code": "no-macedonian-italic",
+              "letters": "ѓ",
+              "text": "Italic ѓ should be the barred г with the accent above the bar; г has no bar"
+            }
+          ],
+          "faultsAfter": [],
+          "italicBe": "serbian-type",
+          "macedonianItalic": "yes",
+          "actions": [
+            "cmap-remap г (locl MKD)",
+            "cmap-remap д (locl MKD)",
+            "cmap-remap п (locl MKD)",
+            "cmap-remap т (locl MKD)",
+            "cmap-remap б (locl MKD)",
+            "reconstruct ѓ",
+            "keep-langsys"
+          ]
+        }
+      ],
+      "engineVersion": "88e3598ea304",
+      "engineDir": "engine/",
+      "testedAt": "2026-12-10",
+      "reconVerdict": null,
+      "reservedFromNameTable": [],
+      "reservedFromLicence": [],
+      "slug": "dejavu-serif-condensed-kmk"
+    },
     {
       "dir": "ofl/notoserif",
       "name": "Noto Serif",

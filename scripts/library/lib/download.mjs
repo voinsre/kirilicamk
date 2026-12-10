@@ -1,10 +1,11 @@
-// Downloads unmodified files from github.com/google/fonts only:
+// Downloads unmodified files from github.com/google/fonts, and DejaVu from its own release (see ensureDejaVu):
 //   - the repo tree, once, from the GitHub API (api.github.com/repos/google/fonts/...)
 //   - files from raw.githubusercontent.com/google/fonts/main/...
 // A family folder is skipped when it already holds a `.complete` marker.
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { unzipSync } from 'fflate';
 
 const UA = { 'User-Agent': 'font-library-build' };
 const RAW = 'https://raw.githubusercontent.com/google/fonts/main/';
@@ -44,11 +45,55 @@ async function get(url) {
   }
 }
 
+// ---- DejaVu: not on Google Fonts. Files come unmodified from the project's own release archive.
+const DEJAVU_VERSION = '2.37';
+export const DEJAVU_URL = 'https://github.com/dejavu-fonts/dejavu-fonts';
+const DEJAVU_ZIP = `${DEJAVU_URL}/releases/download/version_${DEJAVU_VERSION.replace('.', '_')}/dejavu-fonts-ttf-${DEJAVU_VERSION}.zip`;
+// regular, bold and the two slanted styles of each family (the same four the library takes elsewhere)
+const four = (base, slant) => [`${base}.ttf`, `${base}-Bold.ttf`, `${base}-${slant}.ttf`, `${base}-Bold${slant}.ttf`];
+const DEJAVU = {
+  dejavusans: { name: 'DejaVu Sans', category: 'SANS_SERIF', files: four('DejaVuSans', 'Oblique'), all: [...four('DejaVuSans', 'Oblique'), 'DejaVuSans-ExtraLight.ttf'] },
+  dejavusanscondensed: { name: 'DejaVu Sans Condensed', category: 'SANS_SERIF', files: four('DejaVuSansCondensed', 'Oblique') },
+  dejavusansmono: { name: 'DejaVu Sans Mono', category: 'MONOSPACE', files: four('DejaVuSansMono', 'Oblique') },
+  dejavuserif: { name: 'DejaVu Serif', category: 'SERIF', files: four('DejaVuSerif', 'Italic') },
+  dejavuserifcondensed: { name: 'DejaVu Serif Condensed', category: 'SERIF', files: four('DejaVuSerifCondensed', 'Italic') },
+};
+
+let dejavuArchive = null;
+async function ensureDejaVu(srcRoot, repoDir) {
+  const key = path.basename(repoDir);
+  const fam = DEJAVU[key];
+  if (!fam) throw new Error(`unknown DejaVu family: ${repoDir}`);
+  const folder = path.join(srcRoot, key);
+  const marker = path.join(folder, '.complete');
+  if (existsSync(marker)) return { dir: folder, ...JSON.parse(await readFile(marker, 'utf8')), downloaded: 0 };
+  let downloaded = 0;
+  if (!dejavuArchive) {
+    const bytes = await get(DEJAVU_ZIP);
+    downloaded = bytes.length;
+    dejavuArchive = unzipSync(bytes);
+  }
+  const entry = (name) => {
+    const hit = Object.keys(dejavuArchive).find((k) => k.endsWith('/' + name));
+    if (!hit) throw new Error(`${name} is not in the DejaVu ${DEJAVU_VERSION} archive`);
+    return dejavuArchive[hit];
+  };
+  await mkdir(folder, { recursive: true });
+  for (const n of fam.files) await writeFile(path.join(folder, n), entry(n));
+  await writeFile(path.join(folder, 'LICENSE.txt'), entry('LICENSE'));
+  // the same few fields the build reads from a google/fonts METADATA.pb
+  await writeFile(path.join(folder, 'METADATA.pb'), `name: "${fam.name}"\ndesigner: "DejaVu fonts team, Bitstream, Tavmjong Bah"\nlicense: "BITSTREAM_VERA"\ncategory: "${fam.category}"\n`);
+  const info = { fontFiles: fam.files, allFontFiles: fam.all ?? fam.files, licenceFile: 'LICENSE.txt' };
+  await writeFile(marker, JSON.stringify(info));
+  return { dir: folder, ...info, downloaded };
+}
+
 /**
  * Make sure fonts-src/google/<folder>/ holds the family's chosen font files, METADATA.pb and licence.
  * Returns { dir, fontFiles, licenceFile, downloaded }.
  */
 export async function ensureFamily(srcRoot, repoDir) {
+  if (repoDir.startsWith('dejavu/')) return ensureDejaVu(srcRoot, repoDir);
   const folder = path.join(srcRoot, path.basename(repoDir));
   const marker = path.join(folder, '.complete');
   const prefix = repoDir + '/';

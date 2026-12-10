@@ -1,24 +1,24 @@
 # Font library build report
 
-Generated 2026-12-09T18:11:04.102Z by `node scripts/library/build.mjs` (`npm run library`). Test date on every entry: 2026-12-09.
+Generated 2026-12-10T16:04:17.120Z by `node scripts/library/build.mjs` (`npm run library`). Test date on every entry: 2026-12-09.
 
 ## Totals
 
 | | Count |
 |---|---|
-| Families downloaded and tested | 65 (63.1 MB in `fonts-src/google/`) |
+| Families downloaded and tested | 70 (72.0 MB in `fonts-src/google/`) |
 | Offered, every offered file as published | 22 |
-| Offered, rebuilt (at least one file changed; named "<original> KMK", or "KMK <Category> <n>" when the original reserves its name) | 35 |
+| Offered, rebuilt (at least one file changed; named "<original> KMK", or "KMK <Category> <n>" when the original reserves its name) | 40 |
 | Offered but partly (some styles excluded for a reason; counted in the two rows above) | 5 |
 | Failed (listed publicly in `failed`) | 8 |
-| Styles offered | 101 (75 rebuilt) |
-| Size of `public/fonts/` | 114.0 MB |
+| Styles offered | 121 (95 rebuilt) |
+| Size of `public/fonts/` | 130.9 MB |
 
 | Category | Offered | Failed |
 |---|---|---|
-| serif | 17 | 0 |
-| sans-serif | 24 | 0 |
-| monospace | 7 | 0 |
+| serif | 19 | 0 |
+| sans-serif | 26 | 0 |
+| monospace | 8 | 0 |
 | display | 5 | 2 |
 | cursive | 4 | 6 |
 
@@ -36,6 +36,11 @@ Generated 2026-12-09T18:11:04.102Z by `node scripts/library/build.mjs` (`npm run
 
 | Family | Category | Outcome | Styles offered | Excluded (why) | Rebuilt: what changed | Italic б |
 |---|---|---|---|---|---|---|
+| DejaVu Sans KMK (from DejaVu Sans) | sans-serif | rebuilt-mk | Book*, Bold*, Oblique*, Bold Oblique* | Extra Light: other | Book: renamed only / Bold: renamed only / Oblique: Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. / Bold Oblique: Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type (slanted upright), serbian-type (slanted upright) |
+| DejaVu Sans Condensed KMK (from DejaVu Sans Condensed) | sans-serif | rebuilt-mk | Condensed*, Condensed Bold*, Condensed Oblique*, Condensed Bold Oblique* | - | Condensed: renamed only / Condensed Bold: renamed only / Condensed Oblique: Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. / Condensed Bold Oblique: Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type (slanted upright), serbian-type (slanted upright) |
+| DejaVu Sans Mono KMK (from DejaVu Sans Mono) | monospace | rebuilt-mk | Book*, Bold*, Oblique*, Bold Oblique* | - | Book: renamed only / Bold: renamed only / Oblique: Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. Added a Macedonian language entry, so text marked as Macedonian shows the same forms. / Bold Oblique: Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. Added a Macedonian language entry, so text marked as Macedonian shows the same forms. | serbian-type (slanted upright), serbian-type (slanted upright) |
+| DejaVu Serif KMK (from DejaVu Serif) | serif | rebuilt-mk | Book*, Bold*, Italic*, Bold Italic* | - | Book: renamed only / Bold: renamed only / Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. / Bold Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type, serbian-type |
+| DejaVu Serif Condensed KMK (from DejaVu Serif Condensed) | serif | rebuilt-mk | Condensed*, Condensed Bold*, Condensed Italic*, Condensed Bold Italic* | - | Condensed: renamed only / Condensed Bold: renamed only / Condensed Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. / Condensed Bold Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type, serbian-type |
 | Noto Serif KMK (from Noto Serif) | serif | rebuilt-mk | Regular (var)*, Italic (var)* | - | Regular: renamed only / Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type |
 | Noto Serif Display KMK (from Noto Serif Display) | display | rebuilt-mk | Regular (var)*, Italic (var)* | - | Regular: renamed only / Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type |
 | KMK Serif 7 (from Source Serif 4) | serif | rebuilt-mk | Regular (var)*, Italic (var)* | - | Regular: renamed only / Italic: ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer. Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules). Italic б now shows the font's own Serbian-type form (like a Greek delta) by default. | serbian-type |
@@ -179,6 +184,10 @@ Numbers are kept in scripts/library/names.json and never reused; a new family ge
 |---|---|---|
 | Alegreya KMK (Alegreya) | Italic | ѓ |
 | Cormorant KMK (Cormorant) | Italic | ѓ |
+| DejaVu Serif Condensed KMK (DejaVu Serif Condensed) | Condensed Italic | ѓ |
+| DejaVu Serif Condensed KMK (DejaVu Serif Condensed) | Condensed Bold Italic | ѓ |
+| DejaVu Serif KMK (DejaVu Serif) | Italic | ѓ |
+| DejaVu Serif KMK (DejaVu Serif) | Bold Italic | ѓ |
 | EB Garamond KMK (EB Garamond) | Italic | г п т ѓ д |
 | KMK Serif 1 (IBM Plex Serif) | Italic | г п т ѓ д |
 | KMK Serif 1 (IBM Plex Serif) | Bold Italic | г п т ѓ д |
@@ -209,7 +218,7 @@ Numbers are kept in scripts/library/names.json and never reused; a new family ge
 | KMK Mono 1 (IBM Plex Mono) | Bold Italic | г п т ѓ д |
 | Noto Serif Display KMK (Noto Serif Display) | Italic | ѓ |
 
-Compared with the previous catalog: 57 offered and 8 failed before, 57 and 8 now. Newly offered families: none. Newly offered italics: none.
+Compared with the previous catalog: 62 offered and 8 failed before, 62 and 8 now. Newly offered families: none. Newly offered italics: none.
 
 ## Overrides and judgement calls
 
@@ -223,48 +232,58 @@ Compared with the previous catalog: 57 offered and 8 failed before, 57 and 8 now
 
 ## Verification
 
-3717 checks, 0 failures. Italic shaping checks ran at 156 file/instance combinations (shipped .ttf and decompressed .woff2; default instance plus wght min and max of variable italics).
+4262 checks, 0 failures. Italic shaping checks ran at 176 file/instance combinations (shipped .ttf and decompressed .woff2; default instance plus wght min and max of variable italics).
 
-**Italics.** Offered: 36 (31 with `macedonianItalic: "yes"`, 5 slanted uprights with "not-needed"), every one verified on the files actually written to public/fonts. Excluded because г д п т stay Russian after the default fix (no-macedonian-italic): 4 (IBM Plex Sans Italic, Rubik Italic, JetBrains Mono Italic, Source Code Pro Italic). Excluded while waiting for a new name (the fix would work): 0 (none). Excluded for other reasons: 0 (none).
+**Italics.** Offered: 46 (35 with `macedonianItalic: "yes"`, 11 slanted uprights with "not-needed"), every one verified on the files actually written to public/fonts. Excluded because г д п т stay Russian after the default fix (no-macedonian-italic): 4 (IBM Plex Sans Italic, Rubik Italic, JetBrains Mono Italic, Source Code Pro Italic). Excluded while waiting for a new name (the fix would work): 0 (none). Excluded for other reasons: 0 (none).
 
 **Italic д per offered italic style.** Cursive italics (`yes`) need the g-like д, printed italics (`not-needed`) the printed д on its foot bar. Checked on the shipped .ttf and the decompressed .woff2: the engine reads the default instance, mk-tagged and untagged must match at every tested instance, and the geometry (descends more than 15% of the x-height and stays under 1.1 x-height = g-like; rises above 1.1 x-height = round) is shown as a second opinion:
 
 | Style | Italic kind | д result per file and instance |
 |---|---|---|
-| kmk-serif-2/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 700: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 700: ok, engine g-like, geometry g-like, mk same |
+| alegreya-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| cormorant-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 300: ok, engine g-like, geometry g-like, mk same; ttf @wght 700: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 300: ok, engine g-like, geometry g-like, mk same; woff2 @wght 700: ok, engine g-like, geometry g-like, mk same |
+| dejavu-serif-condensed-kmk/condensed-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
+| dejavu-serif-condensed-kmk/condensed-bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
+| dejavu-serif-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
+| dejavu-serif-kmk/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | kmk-serif-1/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | kmk-serif-1/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
-| alegreya-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| kmk-serif-2/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 700: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 700: ok, engine g-like, geometry g-like, mk same |
+| eb-garamond-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 800: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 800: ok, engine g-like, geometry g-like, mk same |
+| kmk-serif-5/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | kmk-serif-6/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | kmk-serif-6/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
-| kmk-serif-5/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
-| cormorant-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 300: ok, engine g-like, geometry g-like, mk same; ttf @wght 700: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 300: ok, engine g-like, geometry g-like, mk same; woff2 @wght 700: ok, engine g-like, geometry g-like, mk same |
-| eb-garamond-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 800: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 800: ok, engine g-like, geometry g-like, mk same |
+| kmk-serif-7/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 200: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 200: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| kmk-serif-3/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 300: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 300: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | literata-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 200: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 200: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | old-standard-tt-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
-| kmk-serif-7/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 200: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 200: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | spectral-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | spectral-kmk/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
-| exo-2-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | vollkorn-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 400: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 400: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
-| kmk-serif-3/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 300: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 300: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
-| kmk-sans-2/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| noto-serif-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| dejavu-sans-condensed-kmk/condensed-oblique | not-needed | ttf: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same |
+| dejavu-sans-condensed-kmk/condensed-bold-oblique | not-needed | ttf: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same |
+| exo-2-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| dejavu-sans-kmk/oblique | not-needed | ttf: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same |
+| dejavu-sans-kmk/bold-oblique | not-needed | ttf: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same |
 | fira-sans-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | fira-sans-kmk/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | kmk-sans-1/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | kmk-sans-1/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
+| kmk-sans-2/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| inter/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 100: ok, engine printed, geometry g-like, mk same; ttf @wght 900: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 100: ok, engine printed, geometry g-like, mk same; woff2 @wght 900: ok, engine printed, geometry g-like, mk same |
 | montserrat-kmk/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 100: ok, engine printed, geometry g-like, mk same; ttf @wght 900: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 100: ok, engine printed, geometry g-like, mk same; woff2 @wght 900: ok, engine printed, geometry g-like, mk same |
 | open-sans-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 300: ok, engine g-like, geometry g-like, mk same; ttf @wght 800: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 300: ok, engine g-like, geometry g-like, mk same; woff2 @wght 800: ok, engine g-like, geometry g-like, mk same |
 | philosopher-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | philosopher-kmk/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
-| inter/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 100: ok, engine printed, geometry g-like, mk same; ttf @wght 900: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 100: ok, engine printed, geometry g-like, mk same; woff2 @wght 900: ok, engine printed, geometry g-like, mk same |
-| noto-serif-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | roboto/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 100: ok, engine printed, geometry g-like, mk same; ttf @wght 900: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 100: ok, engine printed, geometry g-like, mk same; woff2 @wght 900: ok, engine printed, geometry g-like, mk same |
+| noto-sans-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 | sofia-sans-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 1: ok, engine g-like, geometry g-like, mk same; ttf @wght 1000: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 1: ok, engine g-like, geometry g-like, mk same; woff2 @wght 1000: ok, engine g-like, geometry g-like, mk same |
-| roboto-mono/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 100: ok, engine printed, geometry g-like, mk same; ttf @wght 700: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 100: ok, engine printed, geometry g-like, mk same; woff2 @wght 700: ok, engine printed, geometry g-like, mk same |
 | kmk-mono-1/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
 | kmk-mono-1/bold-italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same |
-| noto-sans-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
+| dejavu-sans-mono-kmk/oblique | not-needed | ttf: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same |
+| dejavu-sans-mono-kmk/bold-oblique | not-needed | ttf: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same |
+| roboto-mono/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 100: ok, engine printed, geometry g-like, mk same; ttf @wght 700: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 100: ok, engine printed, geometry g-like, mk same; woff2 @wght 700: ok, engine printed, geometry g-like, mk same |
 | shantell-sans-kmk/italic | not-needed | ttf: ok, engine printed, geometry g-like, mk same; ttf @wght 300: ok, engine printed, geometry g-like, mk same; ttf @wght 800: ok, engine printed, geometry g-like, mk same; woff2: ok, engine printed, geometry g-like, mk same; woff2 @wght 300: ok, engine printed, geometry g-like, mk same; woff2 @wght 800: ok, engine printed, geometry g-like, mk same |
 | noto-serif-display-kmk/italic | yes | ttf: ok, engine g-like, geometry g-like, mk same; ttf @wght 100: ok, engine g-like, geometry g-like, mk same; ttf @wght 900: ok, engine g-like, geometry g-like, mk same; woff2: ok, engine g-like, geometry g-like, mk same; woff2 @wght 100: ok, engine g-like, geometry g-like, mk same; woff2 @wght 900: ok, engine g-like, geometry g-like, mk same |
 
@@ -274,44 +293,64 @@ Engine and geometry disagree on д: nowhere.
 
 **Italic ѓ** (cursive italics: the barred г plus the font's acute, above the bar and not touching it, the same untagged and tagged mk):
 
-- kmk-serif-2/italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-2/italic (ttf @wght 400): ok, accent gap 80 units above the bar
-- kmk-serif-2/italic (ttf @wght 700): ok, accent gap 93 units above the bar
-- kmk-serif-2/italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-2/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
-- kmk-serif-2/italic (woff2 @wght 700): ok, accent gap 93 units above the bar
-- kmk-serif-1/italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-1/italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-1/bold-italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-1/bold-italic (woff2): ok, accent gap 80 units above the bar
 - alegreya-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - alegreya-kmk/italic (ttf @wght 400): ok, accent gap 80 units above the bar
 - alegreya-kmk/italic (ttf @wght 900): ok, accent gap 100 units above the bar
 - alegreya-kmk/italic (woff2): ok, accent gap 80 units above the bar
 - alegreya-kmk/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
 - alegreya-kmk/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
-- kmk-serif-6/italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-6/italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-6/bold-italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-6/bold-italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-5/italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-5/italic (ttf @wght 400): ok, accent gap 80 units above the bar
-- kmk-serif-5/italic (ttf @wght 900): ok, accent gap 80 units above the bar
-- kmk-serif-5/italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-5/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
-- kmk-serif-5/italic (woff2 @wght 900): ok, accent gap 80 units above the bar
 - cormorant-kmk/italic (ttf): ok, accent gap 78 units above the bar
 - cormorant-kmk/italic (ttf @wght 300): ok, accent gap 78 units above the bar
 - cormorant-kmk/italic (ttf @wght 700): ok, accent gap 98 units above the bar
 - cormorant-kmk/italic (woff2): ok, accent gap 78 units above the bar
 - cormorant-kmk/italic (woff2 @wght 300): ok, accent gap 78 units above the bar
 - cormorant-kmk/italic (woff2 @wght 700): ok, accent gap 98 units above the bar
+- dejavu-serif-condensed-kmk/condensed-italic (ttf): ok, accent gap 199 units above the bar
+- dejavu-serif-condensed-kmk/condensed-italic (woff2): ok, accent gap 199 units above the bar
+- dejavu-serif-condensed-kmk/condensed-bold-italic (ttf): ok, accent gap 199 units above the bar
+- dejavu-serif-condensed-kmk/condensed-bold-italic (woff2): ok, accent gap 199 units above the bar
+- dejavu-serif-kmk/italic (ttf): ok, accent gap 199 units above the bar
+- dejavu-serif-kmk/italic (woff2): ok, accent gap 199 units above the bar
+- dejavu-serif-kmk/bold-italic (ttf): ok, accent gap 199 units above the bar
+- dejavu-serif-kmk/bold-italic (woff2): ok, accent gap 199 units above the bar
+- kmk-serif-1/italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-1/italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-1/bold-italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-1/bold-italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-2/italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-2/italic (ttf @wght 400): ok, accent gap 80 units above the bar
+- kmk-serif-2/italic (ttf @wght 700): ok, accent gap 93 units above the bar
+- kmk-serif-2/italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-2/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
+- kmk-serif-2/italic (woff2 @wght 700): ok, accent gap 93 units above the bar
 - eb-garamond-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - eb-garamond-kmk/italic (ttf @wght 400): ok, accent gap 80 units above the bar
 - eb-garamond-kmk/italic (ttf @wght 800): ok, accent gap 86 units above the bar
 - eb-garamond-kmk/italic (woff2): ok, accent gap 80 units above the bar
 - eb-garamond-kmk/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
 - eb-garamond-kmk/italic (woff2 @wght 800): ok, accent gap 86 units above the bar
+- kmk-serif-5/italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-5/italic (ttf @wght 400): ok, accent gap 80 units above the bar
+- kmk-serif-5/italic (ttf @wght 900): ok, accent gap 80 units above the bar
+- kmk-serif-5/italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-5/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
+- kmk-serif-5/italic (woff2 @wght 900): ok, accent gap 80 units above the bar
+- kmk-serif-6/italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-6/italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-6/bold-italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-6/bold-italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-7/italic (ttf): ok, accent gap 80 units above the bar
+- kmk-serif-7/italic (ttf @wght 200): ok, accent gap 80 units above the bar
+- kmk-serif-7/italic (ttf @wght 900): ok, accent gap 86 units above the bar
+- kmk-serif-7/italic (woff2): ok, accent gap 80 units above the bar
+- kmk-serif-7/italic (woff2 @wght 200): ok, accent gap 80 units above the bar
+- kmk-serif-7/italic (woff2 @wght 900): ok, accent gap 86 units above the bar
+- kmk-serif-3/italic (ttf): ok, accent gap 160 units above the bar
+- kmk-serif-3/italic (ttf @wght 300): ok, accent gap 160 units above the bar
+- kmk-serif-3/italic (ttf @wght 900): ok, accent gap 200 units above the bar
+- kmk-serif-3/italic (woff2): ok, accent gap 160 units above the bar
+- kmk-serif-3/italic (woff2 @wght 300): ok, accent gap 160 units above the bar
+- kmk-serif-3/italic (woff2 @wght 900): ok, accent gap 200 units above the bar
 - literata-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - literata-kmk/italic (ttf @wght 200): ok, accent gap 80 units above the bar
 - literata-kmk/italic (ttf @wght 900): ok, accent gap 100 units above the bar
@@ -320,40 +359,28 @@ Engine and geometry disagree on д: nowhere.
 - literata-kmk/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
 - old-standard-tt-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - old-standard-tt-kmk/italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-7/italic (ttf): ok, accent gap 80 units above the bar
-- kmk-serif-7/italic (ttf @wght 200): ok, accent gap 80 units above the bar
-- kmk-serif-7/italic (ttf @wght 900): ok, accent gap 86 units above the bar
-- kmk-serif-7/italic (woff2): ok, accent gap 80 units above the bar
-- kmk-serif-7/italic (woff2 @wght 200): ok, accent gap 80 units above the bar
-- kmk-serif-7/italic (woff2 @wght 900): ok, accent gap 86 units above the bar
 - spectral-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - spectral-kmk/italic (woff2): ok, accent gap 80 units above the bar
 - spectral-kmk/bold-italic (ttf): ok, accent gap 80 units above the bar
 - spectral-kmk/bold-italic (woff2): ok, accent gap 80 units above the bar
-- exo-2-kmk/italic (ttf): ok, accent gap 80 units above the bar
-- exo-2-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
-- exo-2-kmk/italic (ttf @wght 900): ok, accent gap 100 units above the bar
-- exo-2-kmk/italic (woff2): ok, accent gap 80 units above the bar
-- exo-2-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
-- exo-2-kmk/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
 - vollkorn-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - vollkorn-kmk/italic (ttf @wght 400): ok, accent gap 80 units above the bar
 - vollkorn-kmk/italic (ttf @wght 900): ok, accent gap 81 units above the bar
 - vollkorn-kmk/italic (woff2): ok, accent gap 80 units above the bar
 - vollkorn-kmk/italic (woff2 @wght 400): ok, accent gap 80 units above the bar
 - vollkorn-kmk/italic (woff2 @wght 900): ok, accent gap 81 units above the bar
-- kmk-serif-3/italic (ttf): ok, accent gap 160 units above the bar
-- kmk-serif-3/italic (ttf @wght 300): ok, accent gap 160 units above the bar
-- kmk-serif-3/italic (ttf @wght 900): ok, accent gap 200 units above the bar
-- kmk-serif-3/italic (woff2): ok, accent gap 160 units above the bar
-- kmk-serif-3/italic (woff2 @wght 300): ok, accent gap 160 units above the bar
-- kmk-serif-3/italic (woff2 @wght 900): ok, accent gap 200 units above the bar
-- kmk-sans-2/italic (ttf): ok, accent gap 126 units above the bar
-- kmk-sans-2/italic (ttf @wght 100): ok, accent gap 126 units above the bar
-- kmk-sans-2/italic (ttf @wght 900): ok, accent gap 100 units above the bar
-- kmk-sans-2/italic (woff2): ok, accent gap 126 units above the bar
-- kmk-sans-2/italic (woff2 @wght 100): ok, accent gap 126 units above the bar
-- kmk-sans-2/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
+- noto-serif-kmk/italic (ttf): ok, accent gap 80 units above the bar
+- noto-serif-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
+- noto-serif-kmk/italic (ttf @wght 900): ok, accent gap 94 units above the bar
+- noto-serif-kmk/italic (woff2): ok, accent gap 80 units above the bar
+- noto-serif-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
+- noto-serif-kmk/italic (woff2 @wght 900): ok, accent gap 94 units above the bar
+- exo-2-kmk/italic (ttf): ok, accent gap 80 units above the bar
+- exo-2-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
+- exo-2-kmk/italic (ttf @wght 900): ok, accent gap 100 units above the bar
+- exo-2-kmk/italic (woff2): ok, accent gap 80 units above the bar
+- exo-2-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
+- exo-2-kmk/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
 - fira-sans-kmk/italic (ttf): ok, accent gap 111 units above the bar
 - fira-sans-kmk/italic (woff2): ok, accent gap 111 units above the bar
 - fira-sans-kmk/bold-italic (ttf): ok, accent gap 100 units above the bar
@@ -362,6 +389,12 @@ Engine and geometry disagree on д: nowhere.
 - kmk-sans-1/italic (woff2): ok, accent gap 80 units above the bar
 - kmk-sans-1/bold-italic (ttf): ok, accent gap 92 units above the bar
 - kmk-sans-1/bold-italic (woff2): ok, accent gap 92 units above the bar
+- kmk-sans-2/italic (ttf): ok, accent gap 126 units above the bar
+- kmk-sans-2/italic (ttf @wght 100): ok, accent gap 126 units above the bar
+- kmk-sans-2/italic (ttf @wght 900): ok, accent gap 100 units above the bar
+- kmk-sans-2/italic (woff2): ok, accent gap 126 units above the bar
+- kmk-sans-2/italic (woff2 @wght 100): ok, accent gap 126 units above the bar
+- kmk-sans-2/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
 - open-sans-kmk/italic (ttf): ok, accent gap 164 units above the bar
 - open-sans-kmk/italic (ttf @wght 300): ok, accent gap 164 units above the bar
 - open-sans-kmk/italic (ttf @wght 800): ok, accent gap 205 units above the bar
@@ -372,12 +405,12 @@ Engine and geometry disagree on д: nowhere.
 - philosopher-kmk/italic (woff2): ok, accent gap 80 units above the bar
 - philosopher-kmk/bold-italic (ttf): ok, accent gap 85 units above the bar
 - philosopher-kmk/bold-italic (woff2): ok, accent gap 85 units above the bar
-- noto-serif-kmk/italic (ttf): ok, accent gap 80 units above the bar
-- noto-serif-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
-- noto-serif-kmk/italic (ttf @wght 900): ok, accent gap 94 units above the bar
-- noto-serif-kmk/italic (woff2): ok, accent gap 80 units above the bar
-- noto-serif-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
-- noto-serif-kmk/italic (woff2 @wght 900): ok, accent gap 94 units above the bar
+- noto-sans-kmk/italic (ttf): ok, accent gap 80 units above the bar
+- noto-sans-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
+- noto-sans-kmk/italic (ttf @wght 900): ok, accent gap 100 units above the bar
+- noto-sans-kmk/italic (woff2): ok, accent gap 80 units above the bar
+- noto-sans-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
+- noto-sans-kmk/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
 - sofia-sans-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - sofia-sans-kmk/italic (ttf @wght 1): ok, accent gap 84 units above the bar
 - sofia-sans-kmk/italic (ttf @wght 1000): ok, accent gap 100 units above the bar
@@ -388,12 +421,6 @@ Engine and geometry disagree on д: nowhere.
 - kmk-mono-1/italic (woff2): ok, accent gap 80 units above the bar
 - kmk-mono-1/bold-italic (ttf): ok, accent gap 100 units above the bar
 - kmk-mono-1/bold-italic (woff2): ok, accent gap 100 units above the bar
-- noto-sans-kmk/italic (ttf): ok, accent gap 80 units above the bar
-- noto-sans-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
-- noto-sans-kmk/italic (ttf @wght 900): ok, accent gap 100 units above the bar
-- noto-sans-kmk/italic (woff2): ok, accent gap 80 units above the bar
-- noto-sans-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
-- noto-sans-kmk/italic (woff2 @wght 900): ok, accent gap 100 units above the bar
 - noto-serif-display-kmk/italic (ttf): ok, accent gap 80 units above the bar
 - noto-serif-display-kmk/italic (ttf @wght 100): ok, accent gap 80 units above the bar
 - noto-serif-display-kmk/italic (ttf @wght 900): ok, accent gap 83 units above the bar
@@ -401,14 +428,18 @@ Engine and geometry disagree on д: nowhere.
 - noto-serif-display-kmk/italic (woff2 @wght 100): ok, accent gap 80 units above the bar
 - noto-serif-display-kmk/italic (woff2 @wght 900): ok, accent gap 83 units above the bar
 
-Italic contact sheet: scripts/library/italic-sheet.html and italic-sheet.png (36 italics, 36 web fonts loaded), from the shipped woff2 files. Close-up of ѓ next to г at about 200 px: scripts/library/gje-sheet.png (47 cursive italic weights).
+Italic contact sheet: scripts/library/italic-sheet.html and italic-sheet.png (46 italics, 46 web fonts loaded), from the shipped woff2 files. Close-up of ѓ next to г at about 200 px: scripts/library/gje-sheet.png (51 cursive italic weights).
 
-**ѓ in rendered pixels** (canvas, 200 px, white between the accent and the rest of the letter, shortest distance; at least 13 px required): 47 of 47 pass; smallest 15 px in KMK Serif 1 Bold Italic at weight 700.
+**ѓ in rendered pixels** (canvas, 200 px, white between the accent and the rest of the letter, shortest distance; at least 13 px required): 51 of 51 pass; smallest 15 px in KMK Serif 1 Bold Italic at weight 700.
 
 - Alegreya KMK Italic @400: 17 px
 - Alegreya KMK Italic @900: 20 px
 - Cormorant KMK Italic @400: 19 px
 - Cormorant KMK Italic @700: 23 px
+- DejaVu Serif Condensed KMK Condensed Italic @400: 20 px
+- DejaVu Serif Condensed KMK Condensed Bold Italic @700: 21 px
+- DejaVu Serif KMK Italic @400: 20 px
+- DejaVu Serif KMK Bold Italic @700: 21 px
 - EB Garamond KMK Italic @400: 16 px
 - EB Garamond KMK Italic @800: 17 px
 - KMK Serif 1 Italic @400: 16 px
@@ -455,6 +486,24 @@ Italic contact sheet: scripts/library/italic-sheet.html and italic-sheet.png (36
 
 **Engine warnings on shipped files** (do not block):
 
+- DejaVu Sans Oblique: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Sans Bold Oblique: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Sans Condensed Condensed Oblique: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Sans Condensed Condensed Bold Oblique: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Sans Mono Oblique: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Sans Mono Bold Oblique: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Serif Italic: ѓ: the accent reaches 2101 units, above the font's Windows ascent (1901). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.
+- DejaVu Serif Italic: ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.
+- DejaVu Serif Italic: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Serif Bold Italic: ѓ: the accent reaches 2138 units, above the font's Windows ascent (1923). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.
+- DejaVu Serif Bold Italic: ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.
+- DejaVu Serif Bold Italic: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Serif Condensed Condensed Italic: ѓ: the accent reaches 2101 units, above the font's Windows ascent (1901). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.
+- DejaVu Serif Condensed Condensed Italic: ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.
+- DejaVu Serif Condensed Condensed Italic: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
+- DejaVu Serif Condensed Condensed Bold Italic: ѓ: the accent reaches 2138 units, above the font's Windows ascent (1923). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.
+- DejaVu Serif Condensed Condensed Bold Italic: ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.
+- DejaVu Serif Condensed Condensed Bold Italic: This font does not declare the SIL Open Font License. A modified copy may only be used within the terms of its own licence; do not redistribute it.
 - Noto Serif Italic: ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.
 - Noto Serif Display Italic: ѓ was composed by this tool from the font's own barred г and its own acute; the font's designer did not draw it that way. Check the accent at text and display sizes.
 - Source Serif 4 Italic: ѓ: the accent reaches 1030 units, above the font's Windows ascent (1009). Some Windows applications may clip its tip; the font's vertical metrics were left unchanged.
@@ -495,7 +544,7 @@ Italic contact sheet: scripts/library/italic-sheet.html and italic-sheet.png (36
 - IBM Plex Mono Bold Italic: Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing.
 - IBM Plex Mono Italic: Reconstructed letters (г п т ѓ д) were drawn by this tool to match the font, not by its designer. Look at them at text and display sizes before publishing.
 
-**Uprights.** 65 offered upright styles checked on .ttf and .woff2 for Bulgarian default forms (untagged and tagged mk against the font's own ru output) and for an m-like т: none found (any hit would be listed under failures).
+**Uprights.** 75 offered upright styles checked on .ttf and .woff2 for Bulgarian default forms (untagged and tagged mk against the font's own ru output) and for an m-like т: none found (any hit would be listed under failures).
 
 Checked: every catalog file exists with the catalog size; loads in HarfBuzz and shapes Macedonian text with no missing glyph; the cmap has all 31 letters upper and lower plus ѐ ѝ; every woff2 decompresses to the same character set; unchanged files are byte-identical to the download; rebuilt files carry no Reserved Font Name in name IDs 1, 3, 4, 6, 16, 17, 18, 21, 25 and their family name equals the catalog name; every offered italic with `macedonianItalic: "yes"`, in BOTH the shipped .ttf and the decompressed .woff2, shows г п т untagged equal to the original's own `mk` or `sr` output, identical when tagged `mk`, with the barred Macedonian outline (an outline test independent of the engine), and the engine sees them as Macedonian; every "not-needed" italic passes the engine's stem test (no cursive structure, no Russian italic г п т) in both files; д is g-like in every cursive italic and the printed form in every printed italic by the engine's outline reading of the shipped file, identical untagged and tagged mk, with geometry as a second opinion; offered uprights show no Bulgarian default forms and no m-like т in both files; every zip holds the fonts, licence and README; slugs and cssFamily values are unique.
 

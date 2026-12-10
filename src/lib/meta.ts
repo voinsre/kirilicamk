@@ -37,7 +37,7 @@ export const SEO = {
     licences: {
       title: "Лиценци на фонтовите: OFL 1.1 и Apache 2.0",
       description:
-        "Сите фонтови се под SIL Open Font License 1.1 или Apache 2.0, бесплатни за лична и комерцијална работа. Што значат преименуваните KMK верзии и заштитените имиња.",
+        "Сите фонтови имаат отворена лиценца (OFL 1.1, Apache 2.0 или Bitstream Vera) и се бесплатни за лична и комерцијална работа. Што значат преименуваните KMK верзии.",
     },
     submit: {
       title: "Предложи фонт за библиотеката",
@@ -75,7 +75,7 @@ export const SEO = {
     licences: {
       title: "Font licences: OFL 1.1 and Apache 2.0",
       description:
-        "Every font is under the SIL Open Font License 1.1 or Apache 2.0, free for personal and commercial work. What the renamed KMK builds and Reserved Font Names mean.",
+        "Every font carries an open licence (OFL 1.1, Apache 2.0 or Bitstream Vera) and is free for personal and commercial work. What the renamed KMK builds mean.",
     },
     submit: {
       title: "Suggest a font for the library",

@@ -16,6 +16,7 @@ export const mapCategory = (c) => CATEGORY[c] ?? null;
 export function licenceId(metaLicense) {
   if (metaLicense === 'OFL') return 'OFL-1.1';
   if (metaLicense === 'APACHE2') return 'Apache-2.0';
+  if (metaLicense === 'BITSTREAM_VERA') return 'Bitstream-Vera';
   return null;
 }
 

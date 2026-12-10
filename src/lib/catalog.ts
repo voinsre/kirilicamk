@@ -52,6 +52,11 @@ export interface FontStyle {
   italicBe: ItalicBe | null;
 }
 
+/** Licences the library accepts. Bitstream Vera is the licence of the DejaVu fonts. */
+export type Licence = 'OFL-1.1' | 'Apache-2.0' | 'Bitstream-Vera';
+export const LICENCE_SHORT: Record<Licence, string> = { 'OFL-1.1': 'OFL 1.1', 'Apache-2.0': 'Apache 2.0', 'Bitstream-Vera': 'Bitstream Vera' };
+export const LICENCE_LONG: Record<Licence, string> = { 'OFL-1.1': 'SIL Open Font License 1.1', 'Apache-2.0': 'Apache License 2.0', 'Bitstream-Vera': 'Bitstream Vera Licence' };
+
 export interface LibraryFont {
   /** URL slug, lowercase ASCII with hyphens. */
   slug: string;
@@ -62,7 +67,7 @@ export interface LibraryFont {
   category: FontCategory;
   /** "as-published": files are untouched. "rebuilt-mk": at least one file was changed by the fixer. */
   status: 'as-published' | 'rebuilt-mk';
-  licence: 'OFL-1.1' | 'Apache-2.0';
+  licence: Licence;
   /** Public URL of the licence text shipped with the font. */
   licenceFile: string;
   /** Copyright line from the font or its licence file. */

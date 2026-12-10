@@ -29,7 +29,7 @@ export default async function SubmitPage({ params }: PageProps<"/[lang]/submit">
         <>
           <p>Пиши ни кој фонт е, каде може да се преземе и под која лиценца е. Ќе го провериме со истата алатка како сите други и ќе го додадеме ако поминува, или ќе го ставиме на листата на фонтови што не поминале, со причината.</p>
           <ul>
-            <li>Само фонтови со отворена лиценца (OFL 1.1 или Apache 2.0).</li>
+            <li>Само фонтови со отворена лиценца (на пример OFL 1.1 или Apache 2.0).</li>
             <li>Врска до официјалниот извор, не до копија.</li>
             <li>Ако си авторот, кажи ни: побрзо ќе одговориме на прашања за името или облиците.</li>
           </ul>
@@ -38,7 +38,7 @@ export default async function SubmitPage({ params }: PageProps<"/[lang]/submit">
         <>
           <p>Tell us which font it is, where to get it and under which licence. We check it with the same tool as every other font, and add it if it passes, or put it on the list of fonts that failed, with the reason.</p>
           <ul>
-            <li>Open-licence fonts only (OFL 1.1 or Apache 2.0).</li>
+            <li>Open-licence fonts only (for example OFL 1.1 or Apache 2.0).</li>
             <li>A link to the official source, not a copy.</li>
             <li>If you are the designer, say so: questions about the name or the shapes get answered faster.</li>
           </ul>

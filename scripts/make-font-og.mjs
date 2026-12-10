@@ -24,7 +24,7 @@ function html(font) {
   const s = [...pool].sort((p, q) => Math.abs(near(p) - 400) - Math.abs(near(q) - 400))[0];
   const w = axis(s);
   const weight = near(s);
-  const licence = font.licence === 'OFL-1.1' ? 'OFL 1.1' : 'Apache 2.0';
+  const licence = { 'OFL-1.1': 'OFL 1.1', 'Apache-2.0': 'Apache 2.0', 'Bitstream-Vera': 'Bitstream Vera' }[font.licence];
   return `<!doctype html><html lang="mk"><meta charset="utf-8"><style>
 @font-face{font-family:"face";src:url("${pub(s.webFile)}") format("woff2");font-weight:${w ? `${w.min} ${w.max}` : s.weight};font-style:${s.italic ? 'italic' : 'normal'}}
 @font-face{font-family:"ui";src:url("${pub(ui.webFile)}") format("woff2");font-weight:400 900}

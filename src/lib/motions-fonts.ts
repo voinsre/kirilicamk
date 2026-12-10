@@ -2,7 +2,7 @@
 // plain MotionFont data read from the catalog. No font path is written anywhere else.
 
 import { getFont, getFonts } from "./fonts";
-import type { FontStyle, LibraryFont } from "./catalog";
+import { LICENCE_LONG, type FontStyle, type LibraryFont } from "./catalog";
 import type { FontNeed, FontRef, Motion, MotionFont } from "./motions";
 
 const axis = (s: FontStyle, tag: string): [number, number] | null => {
@@ -42,7 +42,7 @@ function toMotionFont(font: LibraryFont, s: FontStyle, weight?: number): MotionF
     wdth: axis(s, "wdth"),
     webFile: s.webFile,
     licenceFile: font.licenceFile,
-    licence: font.licence === "OFL-1.1" ? "SIL Open Font License 1.1" : "Apache License 2.0",
+    licence: LICENCE_LONG[font.licence],
     copyright: font.copyright,
     fallback: FALLBACK[font.category],
   };

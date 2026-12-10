@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:11:04.102Z",
+  "generatedAt": "2026-12-10T16:04:17.120Z",
   "fonts": [
     {
       "slug": "alegreya-kmk",
@@ -208,6 +208,228 @@
       "excludedStyles": [],
       "zipFile": "/fonts/cormorant-kmk/cormorant-kmk.zip",
       "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "dejavu-serif-condensed-kmk",
+      "name": "DejaVu Serif Condensed KMK",
+      "originalName": "DejaVu Serif Condensed",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "Bitstream-Vera",
+      "licenceFile": "/fonts/dejavu-serif-condensed-kmk/LICENSE.txt",
+      "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\n",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "dejavu-fonts/dejavu-fonts",
+        "path": "dejavu/dejavuserifcondensed",
+        "url": "https://github.com/dejavu-fonts/dejavu-fonts"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "condensed",
+          "label": "Condensed",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK.ttf",
+          "webFile": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK.woff2",
+          "cssFamily": "kmk-dejavu-serif-condensed-kmk-condensed",
+          "bytes": 342396,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Serif Condensed KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "condensed-bold",
+          "label": "Condensed Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-Bold.ttf",
+          "webFile": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-Bold.woff2",
+          "cssFamily": "kmk-dejavu-serif-condensed-kmk-condensed-bold",
+          "bytes": 327276,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Serif Condensed KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "condensed-italic",
+          "label": "Condensed Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-Italic.ttf",
+          "webFile": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-Italic.woff2",
+          "cssFamily": "kmk-dejavu-serif-condensed-kmk-condensed-italic",
+          "bytes": 339560,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Serif Condensed KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "condensed-bold-italic",
+          "label": "Condensed Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-BoldItalic.ttf",
+          "webFile": "/fonts/dejavu-serif-condensed-kmk/DejaVuSerifCondensedKMK-BoldItalic.woff2",
+          "cssFamily": "kmk-dejavu-serif-condensed-kmk-condensed-bold-italic",
+          "bytes": 340680,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Serif Condensed KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/dejavu-serif-condensed-kmk/dejavu-serif-condensed-kmk.zip",
+      "testedAt": "2026-12-10"
+    },
+    {
+      "slug": "dejavu-serif-kmk",
+      "name": "DejaVu Serif KMK",
+      "originalName": "DejaVu Serif",
+      "category": "serif",
+      "status": "rebuilt-mk",
+      "licence": "Bitstream-Vera",
+      "licenceFile": "/fonts/dejavu-serif-kmk/LICENSE.txt",
+      "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\n",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "dejavu-fonts/dejavu-fonts",
+        "path": "dejavu/dejavuserif",
+        "url": "https://github.com/dejavu-fonts/dejavu-fonts"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": true,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "book",
+          "label": "Book",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK.ttf",
+          "webFile": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK.woff2",
+          "cssFamily": "kmk-dejavu-serif-kmk-book",
+          "bytes": 375728,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Serif KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-Bold.ttf",
+          "webFile": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-Bold.woff2",
+          "cssFamily": "kmk-dejavu-serif-kmk-bold",
+          "bytes": 352092,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Serif KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-Italic.ttf",
+          "webFile": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-Italic.woff2",
+          "cssFamily": "kmk-dejavu-serif-kmk-italic",
+          "bytes": 340356,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Serif KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold Italic",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-BoldItalic.ttf",
+          "webFile": "/fonts/dejavu-serif-kmk/DejaVuSerifKMK-BoldItalic.woff2",
+          "cssFamily": "kmk-dejavu-serif-kmk-bold-italic",
+          "bytes": 341740,
+          "rebuilt": true,
+          "changes": [
+            "ѓ built from the font's own letters and accents, because the font has no correct Macedonian italic form for it. Made by kirilicamk.com, not by the font's designer.",
+            "Macedonian italic forms of г, д, п, т made the default, so they show in every app with no language setting (the font's own designs, from its Macedonian rules).",
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Serif KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [
+            "ѓ"
+          ],
+          "macedonianItalic": "yes",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/dejavu-serif-kmk/dejavu-serif-kmk.zip",
+      "testedAt": "2026-12-10"
     },
     {
       "slug": "eb-garamond-kmk",
@@ -1556,6 +1778,218 @@
       "excludedStyles": [],
       "zipFile": "/fonts/commissioner/commissioner.zip",
       "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "dejavu-sans-condensed-kmk",
+      "name": "DejaVu Sans Condensed KMK",
+      "originalName": "DejaVu Sans Condensed",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "Bitstream-Vera",
+      "licenceFile": "/fonts/dejavu-sans-condensed-kmk/LICENSE.txt",
+      "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "dejavu-fonts/dejavu-fonts",
+        "path": "dejavu/dejavusanscondensed",
+        "url": "https://github.com/dejavu-fonts/dejavu-fonts"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "condensed",
+          "label": "Condensed",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK.ttf",
+          "webFile": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK.woff2",
+          "cssFamily": "kmk-dejavu-sans-condensed-kmk-condensed",
+          "bytes": 672672,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Sans Condensed KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "condensed-bold",
+          "label": "Condensed Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-Bold.ttf",
+          "webFile": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-Bold.woff2",
+          "cssFamily": "kmk-dejavu-sans-condensed-kmk-condensed-bold",
+          "bytes": 657732,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Sans Condensed KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "condensed-oblique",
+          "label": "Condensed Oblique",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-Oblique.ttf",
+          "webFile": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-Oblique.woff2",
+          "cssFamily": "kmk-dejavu-sans-condensed-kmk-condensed-oblique",
+          "bytes": 592544,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Sans Condensed KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "condensed-bold-oblique",
+          "label": "Condensed Bold Oblique",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-BoldOblique.ttf",
+          "webFile": "/fonts/dejavu-sans-condensed-kmk/DejaVuSansCondensedKMK-BoldOblique.woff2",
+          "cssFamily": "kmk-dejavu-sans-condensed-kmk-condensed-bold-oblique",
+          "bytes": 605268,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Sans Condensed KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/dejavu-sans-condensed-kmk/dejavu-sans-condensed-kmk.zip",
+      "testedAt": "2026-12-10"
+    },
+    {
+      "slug": "dejavu-sans-kmk",
+      "name": "DejaVu Sans KMK",
+      "originalName": "DejaVu Sans",
+      "category": "sans-serif",
+      "status": "rebuilt-mk",
+      "licence": "Bitstream-Vera",
+      "licenceFile": "/fonts/dejavu-sans-kmk/LICENSE.txt",
+      "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain\n",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "dejavu-fonts/dejavu-fonts",
+        "path": "dejavu/dejavusans",
+        "url": "https://github.com/dejavu-fonts/dejavu-fonts"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "book",
+          "label": "Book",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-sans-kmk/DejaVuSansKMK.ttf",
+          "webFile": "/fonts/dejavu-sans-kmk/DejaVuSansKMK.woff2",
+          "cssFamily": "kmk-dejavu-sans-kmk-book",
+          "bytes": 749376,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-sans-kmk/DejaVuSansKMK-Bold.ttf",
+          "webFile": "/fonts/dejavu-sans-kmk/DejaVuSansKMK-Bold.woff2",
+          "cssFamily": "kmk-dejavu-sans-kmk-bold",
+          "bytes": 698232,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Sans KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "oblique",
+          "label": "Oblique",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-sans-kmk/DejaVuSansKMK-Oblique.ttf",
+          "webFile": "/fonts/dejavu-sans-kmk/DejaVuSansKMK-Oblique.woff2",
+          "cssFamily": "kmk-dejavu-sans-kmk-oblique",
+          "bytes": 628536,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Sans KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "bold-oblique",
+          "label": "Bold Oblique",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-sans-kmk/DejaVuSansKMK-BoldOblique.ttf",
+          "webFile": "/fonts/dejavu-sans-kmk/DejaVuSansKMK-BoldOblique.woff2",
+          "cssFamily": "kmk-dejavu-sans-kmk-bold-oblique",
+          "bytes": 636628,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Family renamed to \"DejaVu Sans KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [
+        {
+          "label": "Extra Light",
+          "reason": "Not included yet: for families published as separate weight files the library offers Regular, Bold, Italic and Bold Italic.",
+          "reasonCode": "other"
+        }
+      ],
+      "zipFile": "/fonts/dejavu-sans-kmk/dejavu-sans-kmk.zip",
+      "testedAt": "2026-12-10"
     },
     {
       "slug": "exo-2-kmk",
@@ -3336,6 +3770,111 @@
       "excludedStyles": [],
       "zipFile": "/fonts/unbounded/unbounded.zip",
       "testedAt": "2026-12-09"
+    },
+    {
+      "slug": "dejavu-sans-mono-kmk",
+      "name": "DejaVu Sans Mono KMK",
+      "originalName": "DejaVu Sans Mono",
+      "category": "monospace",
+      "status": "rebuilt-mk",
+      "licence": "Bitstream-Vera",
+      "licenceFile": "/fonts/dejavu-sans-mono-kmk/LICENSE.txt",
+      "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\n",
+      "reservedFontNames": [],
+      "source": {
+        "repo": "dejavu-fonts/dejavu-fonts",
+        "path": "dejavu/dejavusansmono",
+        "url": "https://github.com/dejavu-fonts/dejavu-fonts"
+      },
+      "weights": "multiple",
+      "hasItalic": true,
+      "hasMacedonianItalic": false,
+      "italicBe": "serbian-type",
+      "styles": [
+        {
+          "id": "book",
+          "label": "Book",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK.ttf",
+          "webFile": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK.woff2",
+          "cssFamily": "kmk-dejavu-sans-mono-kmk-book",
+          "bytes": 336324,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Sans Mono KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "italic": false,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-Bold.ttf",
+          "webFile": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-Bold.woff2",
+          "cssFamily": "kmk-dejavu-sans-mono-kmk-bold",
+          "bytes": 327672,
+          "rebuilt": true,
+          "changes": [
+            "Family renamed to \"DejaVu Sans Mono KMK\" so it installs together with the rebuilt styles of this family. No letters were changed."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": null,
+          "italicBe": null
+        },
+        {
+          "id": "oblique",
+          "label": "Oblique",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 400,
+          "file": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-Oblique.ttf",
+          "webFile": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-Oblique.woff2",
+          "cssFamily": "kmk-dejavu-sans-mono-kmk-oblique",
+          "bytes": 248356,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"DejaVu Sans Mono KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        },
+        {
+          "id": "bold-oblique",
+          "label": "Bold Oblique",
+          "italic": true,
+          "variable": false,
+          "axes": [],
+          "weight": 700,
+          "file": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-BoldOblique.ttf",
+          "webFile": "/fonts/dejavu-sans-mono-kmk/DejaVuSansMonoKMK-BoldOblique.woff2",
+          "cssFamily": "kmk-dejavu-sans-mono-kmk-bold-oblique",
+          "bytes": 249984,
+          "rebuilt": true,
+          "changes": [
+            "Italic б now shows the font's own Serbian-type form (like a Greek delta) by default.",
+            "Added a Macedonian language entry, so text marked as Macedonian shows the same forms.",
+            "Family renamed to \"DejaVu Sans Mono KMK\". Copyright, designer and licence details are unchanged."
+          ],
+          "reconstructedLetters": [],
+          "macedonianItalic": "not-needed",
+          "italicBe": "serbian-type"
+        }
+      ],
+      "excludedStyles": [],
+      "zipFile": "/fonts/dejavu-sans-mono-kmk/dejavu-sans-mono-kmk.zip",
+      "testedAt": "2026-12-10"
     },
     {
       "slug": "fira-code",

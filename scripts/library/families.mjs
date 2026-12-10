@@ -1,4 +1,4 @@
-// Candidate families for the library, all from github.com/google/fonts.
+// Candidate families for the library, from github.com/google/fonts unless marked otherwise.
 // `dir` is the folder in that repo. Category comes from each family's METADATA.pb
 // unless `category` is set here (an override, noted in REPORT.md).
 //
@@ -10,6 +10,14 @@
 // `italicRussian`: slanted-upright italics (no cursive т) that still draw some of г п т in a Russian
 // italic shape, found by eye on the rendered files. Those italics are excluded.
 export const FAMILIES = [
+  // DejaVu: not on Google Fonts; taken from the project's own release (lib/download.mjs).
+  // Bitstream Vera licence with public-domain DejaVu changes: free to use, change and share,
+  // a changed font must not be named "Bitstream" or "Vera".
+  { dir: 'dejavu/dejavusans' },
+  { dir: 'dejavu/dejavusanscondensed' },
+  { dir: 'dejavu/dejavusansmono' },
+  { dir: 'dejavu/dejavuserif' },
+  { dir: 'dejavu/dejavuserifcondensed' },
   // serif
   { dir: 'ofl/notoserif' },
   { dir: 'ofl/notoserifdisplay' },

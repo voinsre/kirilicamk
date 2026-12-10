@@ -14,7 +14,7 @@ Macedonian uses 31 letters. Seven of them (Ѓ, Ќ, Ѕ, Љ, Њ, Џ, Ј) are missi
 
 - [Library](https://kirilicamk.com/en/fonts): all fonts, with filters for category, italic forms, weights and whether the font is as published or rebuilt. Each font has its own page at /en/fonts/{slug} (or /mk/fonts/{slug}) with a live specimen, the full Macedonian alphabet, what was changed if the font was rebuilt, and the downloads.
 - [Fonts that did not pass](https://kirilicamk.com/en/fonts/failed): tested fonts that are not offered, each with the reason.
-- [Licences](https://kirilicamk.com/en/licences): every font is under the SIL Open Font License 1.1 or Apache 2.0 and is free for personal and commercial work. The licence text ships in every zip.
+- [Licences](https://kirilicamk.com/en/licences): every font carries an open licence (the SIL Open Font License 1.1, Apache 2.0, or the Bitstream Vera licence for the DejaVu families) and is free for personal and commercial work. The licence text ships in every zip.
 
 A font whose name ends in "KMK" (or is named "KMK Serif 1" and similar) was rebuilt by this project from an open-licence original so that Macedonian text renders correctly by default. The original name is given on its page and in the catalog as originalName. Font files are served from /fonts/{slug}/ and may be downloaded directly.
 

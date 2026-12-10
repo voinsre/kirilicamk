@@ -17,7 +17,7 @@ const mk = {
   footer: {
     big: "Секоја буква на свое место.",
     licences:
-      "Сите фонтови се со отворена лиценца (OFL или Apache 2.0). Слободни за лична и комерцијална работа.",
+      "Сите фонтови се со отворена лиценца (OFL, Apache 2.0 или Bitstream Vera). Слободни за лична и комерцијална работа.",
     about: "За проектот",
     licencesLink: "Лиценци",
     submit: "Предложи фонт",
@@ -365,7 +365,7 @@ const en: Dict = {
   footer: {
     big: "Every letter in its place.",
     licences:
-      "All fonts here carry an open licence (OFL or Apache 2.0). Free for personal and commercial work.",
+      "All fonts here carry an open licence (OFL, Apache 2.0 or Bitstream Vera). Free for personal and commercial work.",
     about: "About",
     licencesLink: "Licences",
     submit: "Submit a font",

@@ -70,5 +70,5 @@ export const REASON = {
   awaitingName:'Needs a fix, and the font reserves its name: waiting for a new name for the fixed copy',
   bulgarian: (letters, alsoTagged) => `Upright ${list(letters)} show Bulgarian shapes by default${alsoTagged ? ', also when text is marked as Macedonian' : ''}`,
   cursive: (letters) => `Script letters ${list(letters)} have Russian handwritten shapes and the font has no Macedonian forms`,
-  licence: 'The licence is not OFL 1.1 or Apache 2.0',
+  licence: 'The licence is not OFL 1.1, Apache 2.0 or the Bitstream Vera (DejaVu) licence',
 };

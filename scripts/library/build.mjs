@@ -25,7 +25,7 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { zipSync } from 'fflate';
 import { FAMILIES } from './families.mjs';
-import { ensureFamily } from './lib/download.mjs';
+import { ensureFamily, DEJAVU_URL } from './lib/download.mjs';
 import { loadLibraryEngine } from './lib/engine.mjs';
 import { shape, deShape, gjeShape, nonStandardDefaults, BULGARIAN_PROBE_UPRIGHT, BULGARIAN_PROBE_ITALIC, clearShapeCache } from './lib/shape.mjs';
 import { parseMetadata, mapCategory, licenceId, reservedNamesFromLicence, slugify } from './lib/meta.mjs';
@@ -201,7 +201,8 @@ async function processFamily(fam, engine) {
     const licenceText = dl.licenceFile ? await readFile(path.join(dl.dir, dl.licenceFile), 'utf8') : '';
     const category = fam.category ?? mapCategory(meta.category);
     const licence = licenceId(meta.license);
-    const sourceUrl = `https://github.com/${REPO}/tree/main/${fam.dir}`;
+    const dejavu = fam.dir.startsWith('dejavu/');
+    const sourceUrl = dejavu ? DEJAVU_URL : `https://github.com/${REPO}/tree/main/${fam.dir}`;
     const famAudit = { dir: fam.dir, name: meta.name, category, metaCategory: meta.category, categoryOverride: fam.category ?? null,
       licence: meta.license, files: dl.fontFiles, allFontFiles: dl.allFontFiles ?? dl.fontFiles, outcome: null, styles: [],
       engineVersion: engine.version, engineDir: engine.dir, testedAt: TESTED_AT };
@@ -458,7 +459,7 @@ async function processFamily(fam, engine) {
       status: catalogStyles.some((s) => s.rebuilt) ? 'rebuilt-mk' : 'as-published',
       licence, licenceFile: `/fonts/${slug}/${licName}`,
       copyright, reservedFontNames: reserved,
-      source: { repo: REPO, path: fam.dir, url: sourceUrl },
+      source: { repo: dejavu ? 'dejavu-fonts/dejavu-fonts' : REPO, path: fam.dir, url: sourceUrl },
       weights: catalogStyles.some((s) => s.variable) ? 'variable' : weightsSet.size > 1 ? 'multiple' : 'single',
       hasItalic: italics.length > 0,
       hasMacedonianItalic: italics.some((s) => s.macedonianItalic === 'yes'),
@@ -706,8 +707,8 @@ function makeReadme({ name, meta, licence, licName, sourceUrl, copyright, reserv
   L.push(name, '='.repeat(name.length), '');
   L.push(`Macedonian Cyrillic font from kirilicamk.com, tested ${TESTED_AT}.`, '');
   L.push(`Original font: ${meta.name}${meta.designer ? ` by ${meta.designer}` : ''}`);
-  L.push(`Source: ${sourceUrl} (Google Fonts repository)`);
-  L.push(`Licence: ${licence === 'OFL-1.1' ? 'SIL Open Font License 1.1' : 'Apache License 2.0'}, see ${licName}`);
+  L.push(`Source: ${sourceUrl} (${sourceUrl === DEJAVU_URL ? 'DejaVu fonts project' : 'Google Fonts repository'})`);
+  L.push(`Licence: ${{ 'OFL-1.1': 'SIL Open Font License 1.1', 'Apache-2.0': 'Apache License 2.0', 'Bitstream-Vera': 'Bitstream Vera licence (DejaVu changes are in the public domain)' }[licence]}, see ${licName}`);
   if (copyright) L.push(`Copyright: ${copyright}`);
   if (reserved.length) L.push(`Reserved Font Names: ${reserved.join(', ')}`);
   L.push('');

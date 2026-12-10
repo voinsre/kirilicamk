@@ -4,6 +4,7 @@
 // preset. Generated from the same data as the pages, so it changes only on deploy.
 // The short index is public/llms.txt.
 import { getFailed, getFonts } from "@/lib/fonts";
+import { LICENCE_SHORT } from "@/lib/catalog";
 import { SITE } from "@/lib/meta";
 import { motions } from "@/lib/motions";
 
@@ -33,7 +34,7 @@ export function GET() {
     "",
     "Every font is checked letter by letter for all 31 letters in both cases and, where it has italics, for the Macedonian italic forms. The test date is published on each font page. A font whose name ends in \"KMK\", or is named like \"KMK Serif 1\", was rebuilt by this project from an open-licence original so that Macedonian text is correct by default; the original name is given with it. Fonts that could not be made correct are listed with the reason and are not offered.",
     "",
-    "All fonts are under the SIL Open Font License 1.1 or Apache 2.0 and are free for personal and commercial work. The licence text ships in every zip.",
+    "All fonts carry an open licence and are free for personal and commercial work: the SIL Open Font License 1.1, Apache 2.0, or (the DejaVu families) the Bitstream Vera licence. The licence text ships in every zip.",
     "",
     `## Fonts (${fonts.length})`,
     "",
@@ -44,7 +45,7 @@ export function GET() {
       f.status === "rebuilt-mk" ? `rebuilt from ${f.originalName}` : "as published",
       `${f.styles.length} ${f.styles.length === 1 ? "style" : "styles"}`,
       f.hasMacedonianItalic ? "Macedonian italic forms" : f.hasItalic ? "italic without Macedonian forms offered" : "no italic",
-      f.licence === "OFL-1.1" ? "OFL 1.1" : "Apache 2.0",
+      LICENCE_SHORT[f.licence],
       `tested ${f.testedAt.slice(0, 10)}`,
     ];
     lines.push(`- [${f.name}](${SITE}/en/fonts/${f.slug}): ${parts.join(", ")}. Download: ${abs(f.zipFile)}`);

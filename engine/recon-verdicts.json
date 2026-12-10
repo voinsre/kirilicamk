@@ -103,7 +103,12 @@
       "Open Sans",
       "Noto Serif Display",
       "Raleway (with reconstruct)"
-    ]
+    ],
+    "ownGjeKeptRussianBase": [
+      "DejaVu Serif",
+      "DejaVu Serif Condensed"
+    ],
+    "ownGjeKeptRussianBaseNote": "Added 2026-12-10. The fonts' own Macedonian г п т д are correct, but their ѓ kept the Russian cursive г under the bar. The default fix composes ѓ from the barred г and the acute; checked by eye at 230 px in all four italics (gap 20 to 21 px at 200 px)."
   },
   "localTestOnly": {
     "Times New Roman": {

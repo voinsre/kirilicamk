@@ -22,6 +22,22 @@ const NAME_IDS = [1, 2, 3, 4, 6, 16, 17, 18, 21, 25];
 const ITALIC_TEST = 'бгдпт ѓќѕљњџј';
 
 
+/**
+ * The same drawing, allowing the whole glyph to sit up to 2 font units left or right. Saving a font
+ * recalculates each glyph's left edge; where the original's stored edge was off by a unit (DejaVu
+ * Serif Bold Italic), the unchanged glyph lands one unit over, which is 1/2048 of the type size.
+ */
+function sameOutline(a, b) {
+  if (a === b) return true;
+  const shapeOf = (d) => d.replace(/-?\d+(\.\d+)?/g, '#');
+  if (shapeOf(a) !== shapeOf(b)) return false;
+  const na = a.match(/-?\d+(\.\d+)?/g).map(Number), nb = b.match(/-?\d+(\.\d+)?/g).map(Number);
+  const dx = na[0] - nb[0];
+  if (Math.abs(dx) > 2) return false;
+  // coordinates come in x,y pairs: every x moves by the same amount, no y moves
+  return na.every((v, i) => (i % 2 === 0 ? v - nb[i] === dx : v === nb[i]));
+}
+
 export async function dirSize(dir) {
   let total = 0;
   for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -157,7 +173,7 @@ export async function verifyCatalog({ root, engine, slugs = null, global = true 
                 for (const ch of 'гпт') {
                   const i = [...ITALIC_TEST].indexOf(ch);
                   // a letter the tool built has no counterpart in the original; the outline and engine tests judge it
-                  if (!s.reconstructedLetters.includes(ch)) ok(F0[i].path === Omk[i].path || F0[i].path === Osr[i].path, `${tag}: untagged ${ch} equals the original's own Macedonian/Serbian form (${at})`);
+                  if (!s.reconstructedLetters.includes(ch)) ok(sameOutline(F0[i].path, Omk[i].path) || sameOutline(F0[i].path, Osr[i].path), `${tag}: untagged ${ch} equals the original's own Macedonian/Serbian form (${at})`);
                   ok(F0[i].path === Fmk[i].path, `${tag}: ${ch} tagged mk equals untagged (${at})`);
                   // independent outline test: г п т carry a bar above the x-height
                   const b = bbox(F0[i].path);
