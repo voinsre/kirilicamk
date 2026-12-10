@@ -14,6 +14,9 @@ const test = {
   be: (f, v) => (v === 'serbian' ? f.italicBe === 'serbian-type' : f.italicBe === 'standard'),
   weights: (f, v) => f.weights === v,
 };
+// same table as src/lib/search.ts: a query typed on a Macedonian keyboard also finds Latin names
+const TR = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', ѓ: 'gj', е: 'e', ж: 'zh', з: 'z', ѕ: 'dz', и: 'i', ј: 'j', к: 'k', л: 'l', љ: 'lj', м: 'm', н: 'n', њ: 'nj', о: 'o', п: 'p', р: 'r', с: 's', т: 't', ќ: 'kj', у: 'u', ф: 'f', х: 'h', ц: 'c', ч: 'ch', џ: 'dzh', ш: 'sh' };
+const latin = (s) => [...s].map((ch) => TR[ch] ?? ch).join('');
 const expected = (q) => {
   const sp = new URLSearchParams(q);
   return fonts.filter((f) => {
@@ -21,8 +24,8 @@ const expected = (q) => {
       const vs = (sp.get(g) || '').split(',').filter(Boolean);
       if (vs.length && !vs.some((v) => test[g](f, v))) return false;
     }
-    const s = (sp.get('q') || '').toLowerCase();
-    return !s || f.name.toLowerCase().includes(s) || f.originalName.toLowerCase().includes(s);
+    const hay = `${f.name} ${f.originalName}`.toLowerCase();
+    return (sp.get('q') || '').toLowerCase().split(/\s+/).filter(Boolean).every((w) => hay.includes(w) || hay.includes(latin(w)));
   }).map((f) => f.name).sort();
 };
 
@@ -31,7 +34,7 @@ const cases = [
   'form=upright', 'form=italic', 'form=upright,italic', 'status=published', 'status=rebuilt',
   'be=serbian', 'be=standard', 'weights=single', 'weights=multiple', 'weights=variable',
   'style=serif&form=italic', 'style=sans-serif&weights=variable&status=published', 'form=italic&be=standard',
-  'style=serif&form=italic&status=rebuilt&be=serbian&weights=variable', 'q=noto', 'q=lora', 'q=pt serif', 'q=kmk', 'q=mono&style=monospace', 'style=cursive&form=italic',
+  'style=serif&form=italic&status=rebuilt&be=serbian&weights=variable', 'q=noto', 'q=ното', 'q=робото моно', 'q=sans noto', 'q=lora', 'q=pt serif', 'q=kmk', 'q=mono&style=monospace', 'style=cursive&form=italic',
 ];
 const browser = await puppeteer.launch({ executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', headless: true });
 const page = await browser.newPage();

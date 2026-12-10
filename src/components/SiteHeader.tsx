@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import LangSwitch from "./LangSwitch";
+import SiteSearch from "./SiteSearch";
 import Reveal from "./Reveal";
 import { getDict, type Locale } from "@/lib/i18n";
 
@@ -30,6 +31,7 @@ export default function SiteHeader({ lang }: { lang: Locale }) {
             </Link>
           ))}
         </nav>
+        <SiteSearch lang={lang} />
         <LangSwitch lang={lang} />
       </header>
       <Reveal />

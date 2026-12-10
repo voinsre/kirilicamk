@@ -11,6 +11,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { LICENCE_SHORT, type LibraryFont } from "@/lib/catalog";
 import { fontCount, listLetters, type Dict, type Locale } from "@/lib/i18n";
+import { score } from "@/lib/search";
 import { hasUpright, previewStyle, specimenText, weightRange } from "@/lib/fonts";
 import { LikeButton, StatBadge, trackDownload, useEngageStats, type EngageStats } from "@/components/engage";
 import { useItalicGuard, useLazyFace } from "./useFace";
@@ -37,10 +38,7 @@ function matches(f: LibraryFont, flt: Filters, q: string, skip?: Group) {
     if (g === skip || !flt[g].length) continue;
     if (!flt[g].some((v) => test[g](f, v))) return false;
   }
-  if (q) {
-    const n = q.toLowerCase();
-    if (!f.name.toLowerCase().includes(n) && !f.originalName.toLowerCase().includes(n)) return false;
-  }
+  if (q && !score(q, f.name, f.originalName)) return false;
   return true;
 }
 

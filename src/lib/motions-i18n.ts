@@ -15,6 +15,9 @@ const mk = {
   lead: "{n} пресети за кинетичка типографија, секој сложен со фонт од библиотеката. Отвори еден, напиши свој текст и копирај го: како код, како промпт за ВИ, или како зип со фонтот.",
   facts: ["HTML и CSS, без библиотеки", "Копирај за ВИ", "Зип со фонтот", "Бесплатно, без наведување"],
   filter: "Вид",
+  search: "Барај движење", // new
+  none: "Нема движење што одговара.", // new
+  clear: "Исчисти", // new
   all: "Сите",
   count: (n: number) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? "пресет" : "пресети"}`,
   cat: {
@@ -81,6 +84,9 @@ const en: typeof mk = {
   lead: "{n} kinetic type presets, each one set in a font from the library. Open one, type your own text and take it: as code, as a prompt for AI, or as a zip with the font.",
   facts: ["HTML and CSS, no libraries", "Copy for AI", "Zip with the font", "Free, no credit needed"],
   filter: "Kind",
+  search: "Search motions",
+  none: "No motion matches.",
+  clear: "Clear",
   all: "All",
   count: (n: number) => `${n} ${n === 1 ? "preset" : "presets"}`,
   cat: {

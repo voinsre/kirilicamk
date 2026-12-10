@@ -722,3 +722,55 @@ footer.site p { margin: 0 0 var(--s2); max-width: 44ch }
   *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important }
   .engine-state .meter { animation: none; transform: none }
 }
+
+/* ---------- site search (components/SiteSearch.tsx) ---------- */
+.sbtn { -webkit-appearance: none; appearance: none; display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 500; cursor: pointer; touch-action: manipulation }
+.sbtn svg, .s-head > svg { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5 }
+.sbtn kbd, .s-foot kbd { display: inline-block; min-width: 18px; padding: 0 5px; border: var(--rule) solid var(--ink); font: 500 11px/16px var(--sans); text-align: center }
+html:has(.sdlg[open]) { overflow: hidden }
+.sdlg { width: min(680px, calc(100vw - 2 * var(--s3))); max-width: none; max-height: min(76dvh, 720px); margin: 12vh auto auto; padding: 0; border: var(--rule) solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); overflow: hidden }
+.sdlg[open] { display: flex; flex-direction: column }
+.sdlg::backdrop { background: rgb(22 19 15 / .55) }
+.s-head { position: relative; flex: none; display: flex; align-items: center; gap: var(--s3); padding: 0 var(--s2) 0 var(--s3); border-bottom: var(--rule) solid var(--ink) }
+.s-head::before { content: ""; position: absolute; left: -1px; top: -1px; width: 112px; height: var(--bar); background: var(--red) }
+.s-head:focus-within { box-shadow: inset 0 calc(-1 * var(--bar)) 0 var(--red) }
+.s-head input { flex: 1; min-width: 0; min-height: 64px; padding: 0; border: 0; background: transparent; font-size: 19px; outline: 0; caret-color: var(--red) }
+.s-head input:focus { border: 0 }
+.s-head input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none }
+.s-head .iconbtn { border-color: transparent }
+.s-head .iconbtn:hover, .s-head .iconbtn:focus-visible { border-color: var(--ink) }
+.s-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-bottom: var(--s2) }
+.s-label { margin: 0; padding: var(--s3) var(--s3) var(--s2); font: 600 var(--t-xs)/1.2 var(--sans); text-transform: uppercase; letter-spacing: .08em }
+.s-opt { display: flex; align-items: baseline; gap: var(--s3); min-height: 44px; padding: 11px var(--s3); border-left: var(--bar) solid transparent; color: inherit; text-decoration: none }
+.s-opt b { flex: none; max-width: 100%; font-size: var(--t-sm); font-weight: 600 }
+.s-opt small { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--t-ui); text-align: right }
+.s-opt[aria-selected="true"] { background: var(--ink); color: var(--paper); border-left-color: var(--red) }
+.s-msg { margin: 0; padding: var(--s4) var(--s3); font-size: var(--t-sm); line-height: 1.5 }
+.s-msg p { margin: 0 0 var(--s2) }
+.s-links { display: flex; flex-wrap: wrap; gap: var(--s2); padding-top: var(--s2) }
+.s-retry, .mnone button { -webkit-appearance: none; appearance: none; border-width: var(--rule) 0 0; background-color: transparent; color: inherit; font: inherit; cursor: pointer }
+.s-foot { flex: none; display: flex; gap: var(--s4); margin: 0; padding: var(--s2) var(--s3); border-top: var(--rule) solid var(--ink); font-size: var(--t-xs) }
+.s-foot span { display: inline-flex; align-items: center; gap: var(--s1) }
+.msearch { max-width: 420px; margin-top: var(--s3) }
+.mnone { margin-top: var(--s4) }
+@media (prefers-reduced-motion: no-preference) {
+  .sdlg[open] { animation: s-in 160ms var(--ease) }
+  @keyframes s-in { from { opacity: 0; transform: translateY(-8px) } }
+}
+/* the header row has no room for the word below 1000px: the button becomes its icon (it keeps its aria-label) */
+@media (max-width: 1000px) {
+  .sbtn { min-width: 44px; justify-content: center }
+  .sbtn span, .sbtn kbd { display: none }
+}
+@media (min-width: 861px) and (max-width: 1000px) { .top { gap: var(--s4) } }
+/* phones: logo, search and language stay on one row (the 44px tap area reaches 8px into each gap) */
+@media (max-width: 400px) {
+  .top { column-gap: var(--s3) }
+  .sbtn { margin-inline: -8px }
+}
+@media (max-width: 860px) {
+  .s-foot { display: none }
+  .sdlg { margin-top: var(--s3); max-height: calc(100dvh - 2 * var(--s3)) }
+  .s-opt { flex-direction: column; gap: 2px }
+  .s-opt small { flex: none; width: 100%; text-align: left }
+}
